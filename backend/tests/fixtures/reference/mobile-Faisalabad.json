@@ -1,0 +1,6 @@
+{
+  "url": "https://power.larc.nasa.gov/api/temporal/daily/point?parameters=T2M,T2M_MAX,T2M_MIN,PRECTOTCORR,GWETROOT&community=AG&latitude=31.5&longitude=73.0&start=20060101&end=20091231&format=JSON",
+  "utc": "2026-12-27T16:33:54.036513+00:00",
+  "status": 200,
+  "sha256": "b6471065ba13ed88d404e9259d2ab34a6c38a6c61c52de68574c6217b804d501"
+}

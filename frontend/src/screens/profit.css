@@ -1,0 +1,15 @@
+.profit,.outcomes,.profit fieldset,.profit-inputs>*{min-width:0;overflow-wrap:anywhere}
+.profit fieldset,.profit-item,.profit-rank article{border:1px solid var(--line);border-radius:18px;padding:clamp(12px,2vw,24px);margin:0;}
+.profit legend,.profit-item strong{font-weight:700;font-size:1.15rem}
+.profit-inputs,.profit-cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,175px),1fr));gap:16px}
+.profit-inputs :is(select,input){width:100%;min-width:0}
+.profit .inline,.outcomes .inline{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.profit [aria-pressed=true],.outcomes [aria-pressed=true]{background:var(--forest);color:var(--cream);border-color:var(--forest)}
+.profit-range{position:relative;background:var(--sand);height:10px;border-radius:10px;margin:26px 10px}
+.profit-range>*{position:absolute;background:var(--forest);border-radius:10px;height:100%;min-width:2px}
+.profit-range i{height:24px;top:-7px;background:var(--deep)}
+.profit-range b{width:18px;height:18px;transform:translate(-50%,-4px);border:3px solid var(--forest);background:var(--cream)}
+.profit-cols>div{display:grid;gap:4px}
+.profit-cols bdi{font-size:clamp(1rem,1.6vw,1.45rem);font-weight:600;font-variant-numeric:tabular-nums;direction:ltr}
+.profit-cols>div:nth-child(2){border-inline-start:3px solid var(--forest);padding-inline-start:12px}
+.outcomes summary,.profit summary{cursor:pointer;font-weight:600}

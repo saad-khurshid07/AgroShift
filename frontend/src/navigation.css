@@ -1,0 +1,51 @@
+/* The native modal keeps the rest of the workspace inert through exit. */
+html:has(.route-menu[open]),body:has(.route-menu[open]){overflow:hidden}
+html:has(.route-menu[open]){padding-right:var(--drawer-gutter,0px)}
+.workspace-shell{display:block}
+.work-area .toolbar{align-items:center;flex-wrap:wrap}
+.toolbar-brand,.drawer-heading a{display:flex;text-decoration:none}
+.toolbar-brand{color:var(--forest);margin-inline-end:.65rem}
+.toolbar .drawer-toggle,.route-menu .drawer-close{
+  display:grid;place-items:center;flex:none;padding:0;inline-size:44px;block-size:44px;
+  border-radius:.9rem;color:var(--cream);background:var(--forest)
+}
+dialog.route-menu,dialog.route-menu[open]{
+  border:none;padding:0;margin:0;inset:0 auto auto 0;inline-size:100vw;max-inline-size:none;
+  block-size:100dvh;max-block-size:none;overflow:hidden;background:transparent;
+  animation:none;box-shadow:none;color:var(--cream)
+}
+dialog.route-menu[open]::backdrop{background:transparent;backdrop-filter:none;animation:none}
+.drawer-layer,.drawer-shade{position:absolute;inset:0;overflow:hidden}
+.drawer-shade{background:#0d211890;backdrop-filter:blur(4px)}
+.drawer-panel{
+  position:relative;display:flex;flex-direction:column;gap:.9rem;
+  width:min(20rem,calc(100% - 3rem));height:100%;color:var(--cream);
+  
+  padding:max(1rem,env(safe-area-inset-top)) max(1rem,env(safe-area-inset-right)) max(1rem,env(safe-area-inset-bottom)) max(1rem,env(safe-area-inset-left))
+}
+.drawer-heading,.drawer-heading a,.drawer-panel nav a,.drawer-signout{display:flex;align-items:center;gap:.8rem;min-height:44px}
+.drawer-heading a,.drawer-panel nav a{color:inherit;text-decoration:none}
+.route-menu .drawer-close,.route-menu .drawer-signout{border:1px solid #ffffff55;background:transparent;color:inherit}
+.drawer-panel nav{flex:1;overflow-y:auto;overflow-x:hidden;overscroll-behavior:contain;padding:.15rem;scrollbar-width:thin;scrollbar-color:#ffffff60 transparent}
+.drawer-panel nav a,.route-menu .drawer-signout{justify-content:flex-start;border-radius:.65rem;padding:.56rem .8rem;font-size:.9rem;line-height:1.5}
+.drawer-panel nav a{margin-bottom:.2rem}
+.drawer-panel nav a:is([href="#planner"],[href="#records"],[href="#chat"]){margin-block-start:.65rem}
+.drawer-panel nav a[aria-current]{background:#ffffff1c;box-shadow:inset 0 0 0 1px #ffffff36;border-inline-start:3px solid var(--sand);font-weight:650}
+.drawer-panel nav a:hover,.route-menu button:hover{background:#ffffff24}
+.drawer-panel :focus-visible{outline:2px solid var(--sand);outline-offset:-2px}
+.drawer-panel svg{flex:none;stroke-width:1.65}
+.drawer-signout{flex:none}
+[dir=rtl] .drawer-panel nav a{line-height:1.85}
+@media(max-width:980px){
+ .toolbar-brand{margin-inline-end:auto}
+ .toolbar .context-pickers{order:5;flex:1 1 100%;max-inline-size:none}
+}
+@media(max-width:640px){
+ .toolbar .toolbar-brand{display:none}
+ .toolbar .drawer-toggle{margin-inline-end:auto}
+ .toolbar .context-pickers label{min-inline-size:0}
+ .toolbar .context-pickers select{inline-size:100%}
+ .toolbar .locale-tools small{max-inline-size:6rem;text-align:center}
+}
+@media(max-height:400px){.drawer-panel{gap:.25rem;padding-block:.4rem}}
+@media(prefers-reduced-transparency:reduce){.drawer-shade{backdrop-filter:none}}

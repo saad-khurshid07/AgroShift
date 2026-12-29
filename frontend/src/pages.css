@@ -1,0 +1,160 @@
+/* Route layout. Optical levels live in glass.css. */
+:root {--gutter:clamp(1rem,2.7vw,3.25rem);--surface:#fffcf3;}
+body {background:linear-gradient(116deg,#eee6d4,var(--cream) 50%,#ece4d0);background-attachment:fixed}
+.eyebrow {font:650 .72rem/1.6 var(--ui);letter-spacing:.14em;text-transform:uppercase}
+:lang(ur) .eyebrow {font:600 .85rem/1.9 'Noto Sans Arabic';letter-spacing:normal}
+.auth-layout {background:var(--sand);padding:clamp(.5rem,1.8vw,2rem);gap:1rem}
+.auth-layout .auth-landscape {border-radius:var(--radius-lg)}
+.auth-landscape > img {object-position:42% 56%}
+.auth-landscape h1 {margin-top:1rem;font-size:clamp(3rem,6.1vw,7.5rem)}
+.auth-landscape .eyebrow {color:var(--cream)}
+.auth-landscape::after {background:linear-gradient(160deg,#102b21c7,#102b2199 50%,#102b21cc)}
+.auth-right {background:transparent}
+.auth-right .auth-card {border-radius:1.5rem;padding:clamp(1.2rem,3vw,3rem);gap:1.2rem}
+.auth-card h2 {font-size:clamp(2.5rem,4vw,4.6rem)}
+.auth-card .validation {min-height:1.5rem}
+.auth-card .validation:empty {min-height:0}
+.choices {display:flex;flex-wrap:wrap;gap:.5rem;list-style:none;padding:0;margin-block:1.6rem 0}
+.choices li {font-size:.8rem;border:1px solid #efe5cb88;border-radius:2rem;padding:.4rem .75rem;background:#102b2180}
+.work-area .toolbar {padding:1rem var(--gutter);border-bottom:1px solid var(--line)}
+.toolbar select {border-color:var(--control-line);background:var(--surface);border-radius:.85rem}
+.work-area .page {max-width:96rem;margin-inline:auto;padding:var(--gutter) var(--gutter) 7rem}
+.route-view>.stack,.route-view>.journal {gap:clamp(1rem,1.8vw,2rem)}
+.page-heading {border-bottom:1px solid #b8b390;padding-block:.35rem 1.35rem;align-items:center}
+.page-heading .eyebrow,.draft>.eyebrow {color:#57634b;display:flex;gap:.6rem;align-items:center;margin-bottom:.55rem}
+.page-heading .eyebrow::before {content:"";width:1.7rem;height:2px;background:var(--ochre)}
+.page-heading h1 {font-size:clamp(2.8rem,4.6vw,5.65rem);overflow-wrap:anywhere}
+.page-heading>div {min-width:0}
+.page-heading p {overflow-wrap:anywhere}
+.page .panel {border:1px solid #dcd4bf;border-radius:1.25rem;padding:clamp(1rem,1.8vw,2rem)}
+.page .panel h2 {display:flex;gap:.5rem;align-items:center;flex-wrap:wrap}
+.page .panel :is(h2,h3) {overflow-wrap:anywhere}
+.page .expert {margin-block:1rem;max-width:65ch}
+.page :is(.empty,.empty-book) {display:grid;justify-items:start;gap:.8rem;padding:1.5rem;border-inline-start:4px solid var(--forest);border-radius:1rem}
+.page .notice {border-inline-start:4px solid var(--ochre)}
+.dashboard-hero {min-height:clamp(18rem,25vw,25rem);border-radius:var(--radius-lg);padding:var(--gutter);align-items:end;background:var(--night)}
+.dashboard-hero::before {background:linear-gradient(100deg,#102b21e8,#102b2173 70%,#102b2177),url('/ahmedpur-wheat.webp') center 55%/cover}
+[dir=rtl] .dashboard-hero::before {transform:scaleX(-1)}
+.dashboard-hero .hero-weather.liquid {color:var(--cream);padding:1.35rem;align-self:start;gap:.35rem}
+.hero-place {flex-wrap:wrap}
+.calendar-months {display:flex;gap:.35rem;overflow:auto;scroll-snap-type:x proximity;padding:.45rem .3rem}
+.calendar-months button {flex:1 0 3.6rem;color:var(--deep);min-height:3.7rem;scroll-snap-align:start;border:1px solid var(--control-line);font-size:.84rem;padding:.3rem}
+.calendar-months button:hover:enabled {color:white}
+.calendar-months button.active {background:var(--forest);color:var(--cream)}
+.forecast-strip {scroll-snap-type:x proximity}
+.forecast-strip article {border:0;scroll-snap-align:start;padding:.8rem .45rem}
+
+.field-grid {grid-template-columns:minmax(18rem,.82fr) minmax(0,1.5fr);align-items:start}
+.field-grid .leaflet-container {height:clamp(24rem,55vh,42rem);border-radius:1rem}
+.map-lead {display:flex;justify-content:space-between;align-items:center;gap:.5rem;flex-wrap:wrap}
+.map-lead bdi {font-size:.83rem;overflow-wrap:anywhere}
+.field-grid>section:first-child {border-top:4px solid var(--forest)}
+.page .draft {border-inline-start:.4rem solid #768763}
+.slot-grid label {padding:.6rem;border-radius:.8rem}
+.explanation .algorithm {border:0;border-block-start:1px solid var(--line);border-radius:0;padding-block:.65rem}
+.page .risk-card {border-inline-start:4px solid var(--ochre);padding:1.25rem;border-radius:.85rem}
+[data-route=whatif] form.panel {display:flex;align-items:center;gap:1.2rem;flex-wrap:wrap}
+[data-route=whatif] .scenario-option {border:0;border-radius:1rem;padding:1rem}
+.guide-grid {align-items:start;grid-template-columns:minmax(14rem,.48fr) minmax(0,1.52fr)}
+.guide-grid .guide-list {max-height:56vh;overflow:auto;padding:.4rem}
+.guide-list .quiet[aria-pressed=true] {background:var(--forest);color:white}
+.guide-list button.quiet:hover:enabled {color:var(--deep)}
+.wheat {margin:0;position:relative;overflow:hidden;border-radius:1rem}
+.wheat img {width:100%;height:11rem;object-fit:cover;display:block}
+.wheat figcaption {position:absolute;bottom:0;padding:.5rem .9rem;background:var(--night);color:var(--cream);font-size:.75rem}
+.crop-facts {border-radius:1rem;padding:1.15rem}
+.guide-grid .stage-list {border-inline-start:2px solid var(--sage);padding-inline-start:1rem}
+.guide-grid .stage-active {background:var(--forest);color:var(--cream)}
+.guide-grid .stage-active span {color:var(--sand)}
+.page .template-grid {display:flex;overflow:auto;scroll-snap-type:x mandatory;padding:.5rem;gap:1rem}
+.page .template-grid article {flex:0 0 min(85%,18rem);scroll-snap-align:start;padding:1.15rem;display:grid;gap:.8rem}
+.year-strip,.task-links {display:flex;gap:.6rem;flex-wrap:wrap;list-style:none;padding:0}
+.year-strip li {padding:.65rem;border-radius:.6rem;flex:1 0 6rem}
+.year-strip small {display:block}
+.compare-tray {padding:1rem;border-inline-start:4px solid var(--forest);}
+.journal .ledger-totals {padding:var(--gutter);margin-block:1rem;gap:1rem}
+.journal .ledger-totals>div:last-child {order:-1;flex:1 1 15rem}
+.journal .ledger-totals>div:last-child dd {font-size:clamp(1.6rem,3vw,3rem)}
+.journal .entry {padding-block:1.3rem}
+[data-route=market] .journal>section:first-of-type {border-top:4px solid var(--ochre)}
+[data-route=market] .sale-bar span {height:.9rem}
+[data-route=market] .sale-bar i {height:100%;transform-origin:left}
+[dir=rtl] .sale-bar i {transform-origin:right}
+.page .countdown {color:var(--cream);border-radius:1rem;padding:1.6rem}
+.page .countdown small {color:var(--sand)}
+[data-route=water] .facts>div {padding-block:.8rem;border-bottom:1px solid var(--line)}
+.page .chat-layout {grid-template-columns:minmax(0,1fr);box-shadow:none;margin-top:1.2rem}
+.page .chat-controls {grid-template-columns:repeat(3,minmax(0,1fr));align-items:start}
+.chat-controls summary {cursor:pointer;font-weight:600}
+.chat-controls details label {margin-top:.4rem}
+.chat-room .chat-log {min-height:clamp(14rem,35vh,26rem);padding:1rem}
+.chat-room form {position:sticky;bottom:0;background:var(--surface);padding-block:.8rem}
+.page .chat-room .chat-question {border-end-end-radius:3px}
+.support-copy {max-width:72ch}
+.support-copy summary {font-family:var(--display);font-size:1.65rem;cursor:pointer}
+.support-copy details p {margin-block-start:.8rem}
+[data-route=settings] .panel {max-width:46rem;justify-items:start;border-inline-start:4px solid #708563}
+[data-route=settings] p {max-width:100%}
+[dir=rtl] :is(.page,.auth-card) .lucide-arrow-right {transform:scaleX(-1)}
+[dir=rtl] :is(.calendar-months,.slot-grid,.forecast-strip,.stage-list) {line-height:1.9}
+[dir=rtl] .auth-landscape h1 {font-size:clamp(2.2rem,4vw,4.6rem);max-inline-size:18ch}
+@media(prefers-reduced-motion:no-preference){
+ .auth-landscape>img {animation:drift .55s ease-out}
+ .chat-log article,.compare-tray,.journal .entry {animation:stage .35s ease-out}
+ .risk-card {animation:route-enter .38s backwards}
+ .risk-card:nth-of-type(even) {animation-delay:35ms}
+ .sale-bar i {animation:grow .4s ease-out}
+}
+@keyframes grow {from{transform:scaleX(0)}}
+@media(max-width:1150px){
+ .field-grid,.page .chat-controls {grid-template-columns:minmax(0,1fr)}
+ .field-grid>section:last-child {grid-row:1}
+ .field-grid .leaflet-container {height:20rem}
+}
+@media(min-width:641px) and (max-width:820px){
+ 
+.guide-grid {grid-template-columns:1fr}
+}
+@media(max-width:640px){
+ :root {scroll-padding-bottom:9rem}
+ .work-area .page {padding-bottom:10rem}
+ .chat-orb,.toast {bottom:calc(5.8rem + env(safe-area-inset-bottom))}
+ .chat-room form {position:static}
+ .page .chat-controls,.guide-grid,.field-grid {grid-template-columns:minmax(0,1fr)}
+ .guide-grid .guide-list {max-height:10.5rem}
+ .page .dashboard-hero {display:flex;align-items:start;flex-direction:column;gap:1.2rem;min-height:auto}
+ .dashboard-hero .hero-weather.liquid {display:flex;align-items:center;gap:.85rem;flex-wrap:wrap;padding:.9rem}
+ .page .page-heading h1 {font-size:2.6rem}
+ [dir=rtl] .page .page-heading h1 {font-size:2rem}
+ .auth-landscape-content {gap:1.3rem;padding:1.3rem}
+ .auth-layout {gap:0}
+ .auth-right {padding-inline:.3rem}
+ .auth-landscape h1 {max-inline-size:14ch}
+ .choices li {font-size:.75rem}
+ .toolbar .locale-tools {flex-wrap:wrap}
+}
+.auth-layout .auth-right {padding-block-start:6.2rem}
+.auth-top {z-index:1;color:var(--deep)}
+.hero-weather strong,.hero-weather strong span {font-size:clamp(1.7rem,3vw,3.1rem);font-family:var(--ui);font-weight:500;line-height:1.15;white-space:nowrap}
+.hero-weather strong {direction:ltr}
+.forecast-strip article span.count {display:inline}
+.forecast-strip article .forecast-temps {direction:ltr}
+.page .calendar-months button:not(.active):not(:hover) {box-shadow:none}
+.page .calendar-months button[aria-current=date] {text-decoration:underline;text-underline-offset:.32rem}
+.month-data {padding:1rem;border-radius:1rem}
+[data-route=water] .dash-grid .panel:first-child {border-top:4px solid #647c65}
+
+[data-route=water] .dash-grid form {border-block-start:1px solid #c2c7af;padding-block-start:1.3rem;flex-wrap:wrap}
+[data-route=studio] .saved-option:has(input:checked) {border:2px solid var(--forest)}
+[data-route=chat] .chat-controls>small {grid-column:1/-1}
+.toolbar .chat-link {display:none}
+@media(max-width:1150px) {
+ .workspace-shell+.chat-orb {display:none}
+ .toolbar .chat-link {display:inline-flex;align-items:center;justify-content:center;border-radius:50%;width:2.7rem;height:2.7rem;background:var(--forest);color:var(--cream)}
+}
+@media(max-width:640px){
+ .auth-top {display:flex;align-items:center;gap:.6rem}
+ .auth-layout .auth-right {padding-block-start:4.8rem}
+ .toolbar .locale-tools small {font-size:.65rem}
+ .work-area .toolbar {gap:.55rem}
+}

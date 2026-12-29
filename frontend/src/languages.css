@@ -1,0 +1,5 @@
+.language-switch.language-switch{display:inline-grid;position:relative;max-width:100%;background:transparent;border:none;padding:0;align-items:center;justify-items:center;gap:0}
+.language-switch.language-switch select{width:7rem;min-width:0;max-width:100%;padding:.2rem .45rem;min-height:44px;color:#193723;background:#faf5e9;border:1px solid #819781;border-radius:1rem;font-size:1rem;line-height:1.7}
+.language-switch.language-switch small{display:block;font:600 11px/1.45 sans-serif;color:#183822;background:#f2e3bb;border-radius:.4rem;padding:0 .25rem;white-space:nowrap}
+[dir=rtl] input[type=email],[dir=rtl] input[type=number]{direction:ltr;text-align:right}
+[dir=rtl] .auth-form svg.lucide-arrow-right{transform:scaleX(-1)}

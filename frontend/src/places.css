@@ -1,0 +1,15 @@
+.place-search{position:relative;flex:1 1 20rem;min-width:0}
+.place-search form{display:grid;grid-template-columns:minmax(0,1fr) auto auto;align-items:end;gap:.5rem}
+.place-search :is(label,input,select){min-width:0;width:100%}
+.place-search small,.place-search [role=status]{font-size:.8rem;color:var(--forest)}
+.place-search button{min-height:44px}
+.geo-options{position:absolute;top:100%;inset-inline:0;z-index:10;list-style:none;padding:.4rem;margin:0;border-radius:1rem;border:1px solid var(--sage);max-height:17rem;overflow:auto}
+.geo-options button{width:100%;text-align:start;justify-content:flex-start;background:transparent;color:var(--deep);border:0;box-shadow:none;white-space:normal;overflow-wrap:anywhere}
+.geo-options button:is(:hover,:focus-visible){background:var(--forest);color:var(--cream)}
+.geo-options svg{flex-shrink:0}
+.guide-location .leaflet-container{height:clamp(19rem,38vh,26rem)}
+.guide-location,.place-search{container-type:inline-size}
+@container(max-width:430px){.place-search form{grid-template-columns:1fr auto}.place-search label{grid-column:1/-1}}
+@media(prefers-reduced-motion:no-preference){
+.field-map-marker span{transform-origin:bottom left;animation:pin-land .42s ease-out both}
+@keyframes pin-land{0%{transform:translateY(-32px) scale(.8,1.22) rotate(-45deg)}65%{transform:scale(1.24,.78) rotate(-45deg)}100%{transform:rotate(-45deg)}}}

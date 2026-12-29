@@ -1,0 +1,1157 @@
+[
+  {
+    "model": "farms.crop",
+    "pk": "wheat",
+    "fields": {
+      "catalog": {
+        "slug": "wheat",
+        "family": "grass",
+        "role": "cash",
+        "water_need_mm": 500,
+        "drought_tolerance": 3,
+        "heat_tolerance": 2,
+        "frost_tolerance": 4,
+        "nitrogen_fixing": false,
+        "root_depth": "deep",
+        "ground_cover": 4,
+        "residue": 3,
+        "erosion_protection": 4,
+        "income_level": 4,
+        "special_equipment": false,
+        "sow_month": 11,
+        "harvest_month": 4,
+        "stages": [
+          {
+            "key": "establishment",
+            "start_month_offset": 0,
+            "end_month_offset": 1,
+            "hazards": []
+          },
+          {
+            "key": "tillering",
+            "start_month_offset": 1,
+            "end_month_offset": 3,
+            "hazards": [
+              "frost"
+            ]
+          },
+          {
+            "key": "heading",
+            "start_month_offset": 3,
+            "end_month_offset": 4,
+            "hazards": [
+              "heat"
+            ]
+          },
+          {
+            "key": "grain_fill",
+            "start_month_offset": 4,
+            "end_month_offset": 5,
+            "hazards": [
+              "heat",
+              "drought"
+            ]
+          }
+        ],
+        "season": "rabi"
+      }
+    }
+  },
+  {
+    "model": "farms.crop",
+    "pk": "cotton",
+    "fields": {
+      "catalog": {
+        "slug": "cotton",
+        "family": "malvaceae",
+        "role": "cash",
+        "water_need_mm": 900,
+        "drought_tolerance": 3,
+        "heat_tolerance": 5,
+        "frost_tolerance": 1,
+        "nitrogen_fixing": false,
+        "root_depth": "deep",
+        "ground_cover": 2,
+        "residue": 2,
+        "erosion_protection": 2,
+        "income_level": 5,
+        "special_equipment": false,
+        "sow_month": 5,
+        "harvest_month": 11,
+        "stages": [
+          {
+            "key": "establishment",
+            "start_month_offset": 0,
+            "end_month_offset": 1,
+            "hazards": []
+          },
+          {
+            "key": "vegetative",
+            "start_month_offset": 1,
+            "end_month_offset": 2,
+            "hazards": []
+          },
+          {
+            "key": "flowering_boll_set",
+            "start_month_offset": 2,
+            "end_month_offset": 4,
+            "hazards": [
+              "heat",
+              "drought",
+              "waterlogging"
+            ]
+          },
+          {
+            "key": "boll_opening",
+            "start_month_offset": 4,
+            "end_month_offset": 6,
+            "hazards": []
+          }
+        ],
+        "season": "kharif"
+      }
+    }
+  },
+  {
+    "model": "farms.crop",
+    "pk": "rice",
+    "fields": {
+      "catalog": {
+        "slug": "rice",
+        "family": "grass",
+        "role": "cash",
+        "water_need_mm": 1200,
+        "drought_tolerance": 1,
+        "heat_tolerance": 4,
+        "frost_tolerance": 1,
+        "nitrogen_fixing": false,
+        "root_depth": "shallow",
+        "ground_cover": 3,
+        "residue": 3,
+        "erosion_protection": 2,
+        "income_level": 4,
+        "special_equipment": true,
+        "sow_month": 7,
+        "harvest_month": 11,
+        "stages": [
+          {
+            "key": "transplant_establishment",
+            "start_month_offset": 0,
+            "end_month_offset": 1,
+            "hazards": []
+          },
+          {
+            "key": "tillering",
+            "start_month_offset": 1,
+            "end_month_offset": 2,
+            "hazards": [
+              "drought"
+            ]
+          },
+          {
+            "key": "flowering",
+            "start_month_offset": 2,
+            "end_month_offset": 3,
+            "hazards": [
+              "heat",
+              "drought"
+            ]
+          },
+          {
+            "key": "grain_fill",
+            "start_month_offset": 3,
+            "end_month_offset": 4,
+            "hazards": []
+          }
+        ],
+        "season": "kharif"
+      }
+    }
+  },
+  {
+    "model": "farms.crop",
+    "pk": "sorghum",
+    "fields": {
+      "catalog": {
+        "slug": "sorghum",
+        "family": "grass",
+        "role": "cash",
+        "water_need_mm": 500,
+        "drought_tolerance": 5,
+        "heat_tolerance": 5,
+        "frost_tolerance": 1,
+        "nitrogen_fixing": false,
+        "root_depth": "deep",
+        "ground_cover": 4,
+        "residue": 4,
+        "erosion_protection": 4,
+        "income_level": 3,
+        "special_equipment": false,
+        "sow_month": 7,
+        "harvest_month": 10,
+        "stages": [
+          {
+            "key": "establishment",
+            "start_month_offset": 0,
+            "end_month_offset": 1,
+            "hazards": []
+          },
+          {
+            "key": "vegetative",
+            "start_month_offset": 1,
+            "end_month_offset": 2,
+            "hazards": []
+          },
+          {
+            "key": "flowering",
+            "start_month_offset": 2,
+            "end_month_offset": 3,
+            "hazards": [
+              "drought"
+            ]
+          }
+        ],
+        "season": "kharif"
+      }
+    }
+  },
+  {
+    "model": "farms.crop",
+    "pk": "chickpea",
+    "fields": {
+      "catalog": {
+        "slug": "chickpea",
+        "family": "legume",
+        "role": "legume_rotation",
+        "water_need_mm": 350,
+        "drought_tolerance": 5,
+        "heat_tolerance": 3,
+        "frost_tolerance": 3,
+        "nitrogen_fixing": true,
+        "root_depth": "deep",
+        "ground_cover": 2,
+        "residue": 2,
+        "erosion_protection": 2,
+        "income_level": 3,
+        "special_equipment": false,
+        "sow_month": 11,
+        "harvest_month": 4,
+        "stages": [
+          {
+            "key": "establishment",
+            "start_month_offset": 0,
+            "end_month_offset": 1,
+            "hazards": []
+          },
+          {
+            "key": "vegetative",
+            "start_month_offset": 1,
+            "end_month_offset": 3,
+            "hazards": []
+          },
+          {
+            "key": "flowering",
+            "start_month_offset": 3,
+            "end_month_offset": 4,
+            "hazards": [
+              "frost",
+              "heat"
+            ]
+          },
+          {
+            "key": "pod_fill",
+            "start_month_offset": 4,
+            "end_month_offset": 5,
+            "hazards": [
+              "heat",
+              "drought"
+            ]
+          }
+        ],
+        "season": "rabi"
+      }
+    }
+  },
+  {
+    "model": "farms.crop",
+    "pk": "mungbean",
+    "fields": {
+      "catalog": {
+        "slug": "mungbean",
+        "family": "legume",
+        "role": "legume_rotation",
+        "water_need_mm": 350,
+        "drought_tolerance": 4,
+        "heat_tolerance": 4,
+        "frost_tolerance": 1,
+        "nitrogen_fixing": true,
+        "root_depth": "medium",
+        "ground_cover": 3,
+        "residue": 2,
+        "erosion_protection": 3,
+        "income_level": 3,
+        "special_equipment": false,
+        "sow_month": 4,
+        "harvest_month": 6,
+        "stages": [
+          {
+            "key": "establishment",
+            "start_month_offset": 0,
+            "end_month_offset": 1,
+            "hazards": []
+          },
+          {
+            "key": "flowering_pod_fill",
+            "start_month_offset": 1,
+            "end_month_offset": 2,
+            "hazards": [
+              "heat",
+              "drought"
+            ]
+          }
+        ],
+        "season": "kharif"
+      }
+    }
+  },
+  {
+    "model": "farms.crop",
+    "pk": "berseem",
+    "fields": {
+      "catalog": {
+        "slug": "berseem",
+        "family": "legume",
+        "role": "forage",
+        "water_need_mm": 700,
+        "drought_tolerance": 2,
+        "heat_tolerance": 2,
+        "frost_tolerance": 3,
+        "nitrogen_fixing": true,
+        "root_depth": "medium",
+        "ground_cover": 5,
+        "residue": 3,
+        "erosion_protection": 5,
+        "income_level": 3,
+        "special_equipment": false,
+        "sow_month": 10,
+        "harvest_month": 4,
+        "stages": [
+          {
+            "key": "establishment",
+            "start_month_offset": 0,
+            "end_month_offset": 2,
+            "hazards": []
+          },
+          {
+            "key": "cutting_season",
+            "start_month_offset": 2,
+            "end_month_offset": 6,
+            "hazards": [
+              "frost"
+            ]
+          }
+        ],
+        "season": "rabi"
+      }
+    }
+  },
+  {
+    "model": "farms.crop",
+    "pk": "maize",
+    "fields": {
+      "catalog": {
+        "slug": "maize",
+        "family": "grass",
+        "role": "cash",
+        "water_need_mm": 650,
+        "drought_tolerance": 2,
+        "heat_tolerance": 3,
+        "frost_tolerance": 1,
+        "nitrogen_fixing": false,
+        "root_depth": "deep",
+        "ground_cover": 3,
+        "residue": 4,
+        "erosion_protection": 3,
+        "income_level": 4,
+        "special_equipment": false,
+        "sow_month": 7,
+        "harvest_month": 11,
+        "stages": [
+          {
+            "key": "establishment",
+            "start_month_offset": 0,
+            "end_month_offset": 1,
+            "hazards": [
+              "waterlogging"
+            ]
+          },
+          {
+            "key": "vegetative",
+            "start_month_offset": 1,
+            "end_month_offset": 2,
+            "hazards": []
+          },
+          {
+            "key": "flowering",
+            "start_month_offset": 2,
+            "end_month_offset": 3,
+            "hazards": [
+              "heat",
+              "drought"
+            ]
+          },
+          {
+            "key": "grain_fill",
+            "start_month_offset": 3,
+            "end_month_offset": 4,
+            "hazards": [
+              "drought"
+            ]
+          }
+        ],
+        "season": "kharif"
+      }
+    }
+  },
+  {
+    "model": "farms.crop",
+    "pk": "mustard",
+    "fields": {
+      "catalog": {
+        "slug": "mustard",
+        "family": "brassica",
+        "role": "cash",
+        "water_need_mm": 400,
+        "drought_tolerance": 4,
+        "heat_tolerance": 3,
+        "frost_tolerance": 4,
+        "nitrogen_fixing": false,
+        "root_depth": "deep",
+        "ground_cover": 3,
+        "residue": 2,
+        "erosion_protection": 3,
+        "income_level": 3,
+        "special_equipment": false,
+        "sow_month": 10,
+        "harvest_month": 3,
+        "stages": [
+          {
+            "key": "establishment",
+            "start_month_offset": 0,
+            "end_month_offset": 1,
+            "hazards": []
+          },
+          {
+            "key": "vegetative",
+            "start_month_offset": 1,
+            "end_month_offset": 3,
+            "hazards": []
+          },
+          {
+            "key": "flowering",
+            "start_month_offset": 3,
+            "end_month_offset": 4,
+            "hazards": [
+              "frost"
+            ]
+          },
+          {
+            "key": "pod_fill",
+            "start_month_offset": 4,
+            "end_month_offset": 5,
+            "hazards": [
+              "heat"
+            ]
+          }
+        ],
+        "season": "rabi"
+      }
+    }
+  },
+  {
+    "model": "farms.crop",
+    "pk": "oats",
+    "fields": {
+      "catalog": {
+        "slug": "oats",
+        "family": "grass",
+        "role": "cash",
+        "water_need_mm": 450,
+        "drought_tolerance": 3,
+        "heat_tolerance": 2,
+        "frost_tolerance": 4,
+        "nitrogen_fixing": false,
+        "root_depth": "medium",
+        "ground_cover": 4,
+        "residue": 3,
+        "erosion_protection": 4,
+        "income_level": 2,
+        "special_equipment": false,
+        "sow_month": 11,
+        "harvest_month": 3,
+        "stages": [
+          {
+            "key": "establishment",
+            "start_month_offset": 0,
+            "end_month_offset": 1,
+            "hazards": []
+          },
+          {
+            "key": "growth_cuts",
+            "start_month_offset": 1,
+            "end_month_offset": 4,
+            "hazards": []
+          }
+        ],
+        "season": "rabi"
+      }
+    }
+  },
+  {
+    "model": "farms.crop",
+    "pk": "alfalfa",
+    "fields": {
+      "catalog": {
+        "slug": "alfalfa",
+        "family": "legume",
+        "role": "forage",
+        "water_need_mm": 900,
+        "drought_tolerance": 4,
+        "heat_tolerance": 3,
+        "frost_tolerance": 4,
+        "nitrogen_fixing": true,
+        "root_depth": "deep",
+        "ground_cover": 5,
+        "residue": 4,
+        "erosion_protection": 5,
+        "income_level": 3,
+        "special_equipment": true,
+        "sow_month": 10,
+        "harvest_month": 9,
+        "stages": [
+          {
+            "key": "establishment",
+            "start_month_offset": 0,
+            "end_month_offset": 2,
+            "hazards": []
+          },
+          {
+            "key": "cutting_season",
+            "start_month_offset": 2,
+            "end_month_offset": 11,
+            "hazards": [
+              "waterlogging"
+            ]
+          }
+        ],
+        "season": "year_round"
+      }
+    }
+  },
+  {
+    "model": "farms.plantemplate",
+    "pk": "cotton_wheat",
+    "fields": {
+      "cycle_years": 1,
+      "steps": [
+        {
+          "year": 1,
+          "crop_slug": "cotton",
+          "sow_month": 5,
+          "harvest_month": 11
+        },
+        {
+          "year": 1,
+          "crop_slug": "wheat",
+          "sow_month": 11,
+          "harvest_month": 4
+        }
+      ]
+    }
+  },
+  {
+    "model": "farms.plantemplate",
+    "pk": "custom:cotton:chickpea",
+    "fields": {
+      "cycle_years": 1,
+      "steps": [
+        {
+          "year": 1,
+          "crop_slug": "cotton",
+          "sow_month": 5,
+          "harvest_month": 11
+        },
+        {
+          "year": 1,
+          "crop_slug": "chickpea",
+          "sow_month": 11,
+          "harvest_month": 4
+        }
+      ]
+    }
+  },
+  {
+    "model": "farms.plantemplate",
+    "pk": "custom:cotton:berseem",
+    "fields": {
+      "cycle_years": 1,
+      "steps": [
+        {
+          "year": 1,
+          "crop_slug": "cotton",
+          "sow_month": 5,
+          "harvest_month": 11
+        },
+        {
+          "year": 1,
+          "crop_slug": "berseem",
+          "sow_month": 11,
+          "harvest_month": 4
+        }
+      ]
+    }
+  },
+  {
+    "model": "farms.plantemplate",
+    "pk": "custom:cotton:mustard",
+    "fields": {
+      "cycle_years": 1,
+      "steps": [
+        {
+          "year": 1,
+          "crop_slug": "cotton",
+          "sow_month": 5,
+          "harvest_month": 11
+        },
+        {
+          "year": 1,
+          "crop_slug": "mustard",
+          "sow_month": 11,
+          "harvest_month": 3
+        }
+      ]
+    }
+  },
+  {
+    "model": "farms.plantemplate",
+    "pk": "custom:cotton:oats",
+    "fields": {
+      "cycle_years": 1,
+      "steps": [
+        {
+          "year": 1,
+          "crop_slug": "cotton",
+          "sow_month": 5,
+          "harvest_month": 11
+        },
+        {
+          "year": 1,
+          "crop_slug": "oats",
+          "sow_month": 11,
+          "harvest_month": 3
+        }
+      ]
+    }
+  },
+  {
+    "model": "farms.plantemplate",
+    "pk": "rice_wheat",
+    "fields": {
+      "cycle_years": 1,
+      "steps": [
+        {
+          "year": 1,
+          "crop_slug": "rice",
+          "sow_month": 7,
+          "harvest_month": 11
+        },
+        {
+          "year": 1,
+          "crop_slug": "wheat",
+          "sow_month": 11,
+          "harvest_month": 4
+        }
+      ]
+    }
+  },
+  {
+    "model": "farms.plantemplate",
+    "pk": "custom:rice:chickpea",
+    "fields": {
+      "cycle_years": 1,
+      "steps": [
+        {
+          "year": 1,
+          "crop_slug": "rice",
+          "sow_month": 7,
+          "harvest_month": 11
+        },
+        {
+          "year": 1,
+          "crop_slug": "chickpea",
+          "sow_month": 11,
+          "harvest_month": 4
+        }
+      ]
+    }
+  },
+  {
+    "model": "farms.plantemplate",
+    "pk": "custom:rice:berseem",
+    "fields": {
+      "cycle_years": 1,
+      "steps": [
+        {
+          "year": 1,
+          "crop_slug": "rice",
+          "sow_month": 7,
+          "harvest_month": 11
+        },
+        {
+          "year": 1,
+          "crop_slug": "berseem",
+          "sow_month": 11,
+          "harvest_month": 4
+        }
+      ]
+    }
+  },
+  {
+    "model": "farms.plantemplate",
+    "pk": "custom:rice:mustard",
+    "fields": {
+      "cycle_years": 1,
+      "steps": [
+        {
+          "year": 1,
+          "crop_slug": "rice",
+          "sow_month": 7,
+          "harvest_month": 11
+        },
+        {
+          "year": 1,
+          "crop_slug": "mustard",
+          "sow_month": 11,
+          "harvest_month": 3
+        }
+      ]
+    }
+  },
+  {
+    "model": "farms.plantemplate",
+    "pk": "custom:rice:oats",
+    "fields": {
+      "cycle_years": 1,
+      "steps": [
+        {
+          "year": 1,
+          "crop_slug": "rice",
+          "sow_month": 7,
+          "harvest_month": 11
+        },
+        {
+          "year": 1,
+          "crop_slug": "oats",
+          "sow_month": 11,
+          "harvest_month": 3
+        }
+      ]
+    }
+  },
+  {
+    "model": "farms.plantemplate",
+    "pk": "custom:maize:wheat",
+    "fields": {
+      "cycle_years": 1,
+      "steps": [
+        {
+          "year": 1,
+          "crop_slug": "maize",
+          "sow_month": 7,
+          "harvest_month": 11
+        },
+        {
+          "year": 1,
+          "crop_slug": "wheat",
+          "sow_month": 11,
+          "harvest_month": 4
+        }
+      ]
+    }
+  },
+  {
+    "model": "farms.plantemplate",
+    "pk": "custom:maize:chickpea",
+    "fields": {
+      "cycle_years": 1,
+      "steps": [
+        {
+          "year": 1,
+          "crop_slug": "maize",
+          "sow_month": 7,
+          "harvest_month": 11
+        },
+        {
+          "year": 1,
+          "crop_slug": "chickpea",
+          "sow_month": 11,
+          "harvest_month": 4
+        }
+      ]
+    }
+  },
+  {
+    "model": "farms.plantemplate",
+    "pk": "custom:maize:berseem",
+    "fields": {
+      "cycle_years": 1,
+      "steps": [
+        {
+          "year": 1,
+          "crop_slug": "maize",
+          "sow_month": 7,
+          "harvest_month": 11
+        },
+        {
+          "year": 1,
+          "crop_slug": "berseem",
+          "sow_month": 11,
+          "harvest_month": 4
+        }
+      ]
+    }
+  },
+  {
+    "model": "farms.plantemplate",
+    "pk": "custom:maize:mustard",
+    "fields": {
+      "cycle_years": 1,
+      "steps": [
+        {
+          "year": 1,
+          "crop_slug": "maize",
+          "sow_month": 7,
+          "harvest_month": 11
+        },
+        {
+          "year": 1,
+          "crop_slug": "mustard",
+          "sow_month": 11,
+          "harvest_month": 3
+        }
+      ]
+    }
+  },
+  {
+    "model": "farms.plantemplate",
+    "pk": "custom:maize:oats",
+    "fields": {
+      "cycle_years": 1,
+      "steps": [
+        {
+          "year": 1,
+          "crop_slug": "maize",
+          "sow_month": 7,
+          "harvest_month": 11
+        },
+        {
+          "year": 1,
+          "crop_slug": "oats",
+          "sow_month": 11,
+          "harvest_month": 3
+        }
+      ]
+    }
+  },
+  {
+    "model": "farms.plantemplate",
+    "pk": "custom:sorghum:wheat",
+    "fields": {
+      "cycle_years": 1,
+      "steps": [
+        {
+          "year": 1,
+          "crop_slug": "sorghum",
+          "sow_month": 7,
+          "harvest_month": 10
+        },
+        {
+          "year": 1,
+          "crop_slug": "wheat",
+          "sow_month": 11,
+          "harvest_month": 4
+        }
+      ]
+    }
+  },
+  {
+    "model": "farms.plantemplate",
+    "pk": "custom:sorghum:chickpea",
+    "fields": {
+      "cycle_years": 1,
+      "steps": [
+        {
+          "year": 1,
+          "crop_slug": "sorghum",
+          "sow_month": 7,
+          "harvest_month": 10
+        },
+        {
+          "year": 1,
+          "crop_slug": "chickpea",
+          "sow_month": 11,
+          "harvest_month": 4
+        }
+      ]
+    }
+  },
+  {
+    "model": "farms.plantemplate",
+    "pk": "custom:sorghum:berseem",
+    "fields": {
+      "cycle_years": 1,
+      "steps": [
+        {
+          "year": 1,
+          "crop_slug": "sorghum",
+          "sow_month": 7,
+          "harvest_month": 10
+        },
+        {
+          "year": 1,
+          "crop_slug": "berseem",
+          "sow_month": 10,
+          "harvest_month": 4
+        }
+      ]
+    }
+  },
+  {
+    "model": "farms.plantemplate",
+    "pk": "custom:sorghum:mustard",
+    "fields": {
+      "cycle_years": 1,
+      "steps": [
+        {
+          "year": 1,
+          "crop_slug": "sorghum",
+          "sow_month": 7,
+          "harvest_month": 10
+        },
+        {
+          "year": 1,
+          "crop_slug": "mustard",
+          "sow_month": 10,
+          "harvest_month": 3
+        }
+      ]
+    }
+  },
+  {
+    "model": "farms.plantemplate",
+    "pk": "custom:sorghum:oats",
+    "fields": {
+      "cycle_years": 1,
+      "steps": [
+        {
+          "year": 1,
+          "crop_slug": "sorghum",
+          "sow_month": 7,
+          "harvest_month": 10
+        },
+        {
+          "year": 1,
+          "crop_slug": "oats",
+          "sow_month": 11,
+          "harvest_month": 3
+        }
+      ]
+    }
+  },
+  {
+    "model": "farms.plantemplate",
+    "pk": "custom:mungbean:wheat",
+    "fields": {
+      "cycle_years": 1,
+      "steps": [
+        {
+          "year": 1,
+          "crop_slug": "mungbean",
+          "sow_month": 4,
+          "harvest_month": 6
+        },
+        {
+          "year": 1,
+          "crop_slug": "wheat",
+          "sow_month": 11,
+          "harvest_month": 4
+        }
+      ]
+    }
+  },
+  {
+    "model": "farms.plantemplate",
+    "pk": "custom:mungbean:chickpea",
+    "fields": {
+      "cycle_years": 1,
+      "steps": [
+        {
+          "year": 1,
+          "crop_slug": "mungbean",
+          "sow_month": 4,
+          "harvest_month": 6
+        },
+        {
+          "year": 1,
+          "crop_slug": "chickpea",
+          "sow_month": 11,
+          "harvest_month": 4
+        }
+      ]
+    }
+  },
+  {
+    "model": "farms.plantemplate",
+    "pk": "custom:mungbean:berseem",
+    "fields": {
+      "cycle_years": 1,
+      "steps": [
+        {
+          "year": 1,
+          "crop_slug": "mungbean",
+          "sow_month": 4,
+          "harvest_month": 6
+        },
+        {
+          "year": 1,
+          "crop_slug": "berseem",
+          "sow_month": 10,
+          "harvest_month": 4
+        }
+      ]
+    }
+  },
+  {
+    "model": "farms.plantemplate",
+    "pk": "custom:mungbean:mustard",
+    "fields": {
+      "cycle_years": 1,
+      "steps": [
+        {
+          "year": 1,
+          "crop_slug": "mungbean",
+          "sow_month": 4,
+          "harvest_month": 6
+        },
+        {
+          "year": 1,
+          "crop_slug": "mustard",
+          "sow_month": 10,
+          "harvest_month": 3
+        }
+      ]
+    }
+  },
+  {
+    "model": "farms.plantemplate",
+    "pk": "custom:mungbean:oats",
+    "fields": {
+      "cycle_years": 1,
+      "steps": [
+        {
+          "year": 1,
+          "crop_slug": "mungbean",
+          "sow_month": 4,
+          "harvest_month": 6
+        },
+        {
+          "year": 1,
+          "crop_slug": "oats",
+          "sow_month": 11,
+          "harvest_month": 3
+        }
+      ]
+    }
+  },
+  {
+    "model": "farms.plantemplate",
+    "pk": "custom:alfalfa:alfalfa",
+    "fields": {
+      "cycle_years": 1,
+      "steps": [
+        {
+          "year": 1,
+          "crop_slug": "alfalfa",
+          "sow_month": 10,
+          "harvest_month": 9
+        }
+      ]
+    }
+  },
+  {
+    "model": "farms.plantemplate",
+    "pk": "water_saver",
+    "fields": {
+      "cycle_years": 2,
+      "steps": [
+        {
+          "year": 1,
+          "crop_slug": "sorghum",
+          "sow_month": 7,
+          "harvest_month": 10
+        },
+        {
+          "year": 1,
+          "crop_slug": "chickpea",
+          "sow_month": 11,
+          "harvest_month": 4
+        },
+        {
+          "year": 2,
+          "crop_slug": "cotton",
+          "sow_month": 5,
+          "harvest_month": 11
+        },
+        {
+          "year": 2,
+          "crop_slug": "wheat",
+          "sow_month": 11,
+          "harvest_month": 4
+        }
+      ]
+    }
+  },
+  {
+    "model": "farms.plantemplate",
+    "pk": "soil_builder",
+    "fields": {
+      "cycle_years": 2,
+      "steps": [
+        {
+          "year": 1,
+          "crop_slug": "cotton",
+          "sow_month": 5,
+          "harvest_month": 11
+        },
+        {
+          "year": 1,
+          "crop_slug": "berseem",
+          "sow_month": 11,
+          "harvest_month": 4
+        },
+        {
+          "year": 2,
+          "crop_slug": "mungbean",
+          "sow_month": 7,
+          "harvest_month": 10
+        },
+        {
+          "year": 2,
+          "crop_slug": "wheat",
+          "sow_month": 11,
+          "harvest_month": 4
+        }
+      ]
+    }
+  }
+]

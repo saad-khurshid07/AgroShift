@@ -1,0 +1,27 @@
+/* Shared faces and scale are in public/fonts/type.css, also used by the review sheet. */
+html,body,[dir=rtl],textarea,.leaflet-container,.recharts-wrapper{font-family:var(--ui)}
+body{font-size:var(--base);line-height:1.52}
+body :is(h1,h2,h3,h4),.brand{
+ font-family:var(--display);font-optical-sizing:auto;font-weight:490;
+ line-height:var(--heading-leading);letter-spacing:var(--tracking);text-wrap:balance;
+}
+body h1,.page .page-heading h1,[dir=rtl] .page .page-heading h1{font-size:var(--type-h1)}
+body h2,.ledger .ledger-title h2{font-size:var(--type-h2)}
+body h3,.ledger .ledger-row h3{font-size:var(--type-h3)}
+body h4{font-size:var(--type-h4)}
+body .auth-landscape h1,[dir=rtl] .auth-landscape h1{font-size:var(--type-display);max-inline-size:16ch}
+body .auth-card h2{font-size:var(--type-h1)}
+body .brand{font-size:1.72rem}
+body :is(p,li){line-height:1.6}
+.page p,.auth-landscape p,.support-copy li{max-inline-size:var(--prose-width)}
+body .eyebrow{font-size:var(--caption)}
+body :is(input,button,select,textarea,table,output,.count,.metric,.gauge,.fi-brief dd,.score-ring b,.countdown strong,.chart-frame,.leaflet-container){font-variant-numeric:tabular-nums}
+body :is(.fi-brief dd,.countdown strong,.score-ring b,.gauge,.hero-weather strong){font-family:var(--ui)}
+[dir=rtl] :is(p,li,small,label,button,select,textarea,.brand){letter-spacing:normal;line-height:1.9}
+[dir=rtl] :is(h1,h2,h3,h4),[dir=rtl] .ledger :is(h2,h3),body .fi-paper[dir=rtl] h1{
+ line-height:var(--heading-leading);letter-spacing:normal;overflow:visible;
+}
+:lang(ur):is(h1,h2){padding-block:.12em .22em;font-weight:500}
+[dir=rtl] .brand{font-size:1.45rem;line-height:1.65}
+:lang(ur).eyebrow{letter-spacing:normal}
+@media print{.fi-paper h1,.fi-paper h2{letter-spacing:normal}.fi-paper :lang(ur):is(h1,h2){padding:0}}

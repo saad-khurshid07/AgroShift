@@ -1,0 +1,36 @@
+/* Local Fontsource variable subsets. Matching OFL notices accompany the files. */
+@font-face{font-family:Fraunces;src:url(./fraunces-latin-standard-normal.woff2) format('woff2');font-weight:100 900;font-display:swap;unicode-range:U+0000-002F,U+003A-00FF,U+0131,U+0152-0153,U+2000-206F}
+@font-face{font-family:Manrope;src:url(./manrope-latin-wght-normal.woff2) format('woff2');font-weight:200 800;font-display:swap}
+@font-face{font-family:'Noto Sans Arabic';src:url(./noto-sans-arabic-arabic-wght-normal.woff2) format('woff2');font-weight:100 900;font-display:swap;unicode-range:U+0600-06FF,U+0750-077F,U+0870-08FF,U+200C-200F,U+FB50-FDFF,U+FE70-FEFC}
+@font-face{font-family:'Noto Nastaliq Urdu';src:url(./noto-nastaliq-urdu-arabic-wght-normal.woff2) format('woff2');font-weight:400 700;font-display:swap;unicode-range:U+0600-06FF,U+0750-077F,U+0870-08FF,U+200C-200F,U+FB50-FDFF,U+FE70-FEFC}
+:root{
+ --ui:Manrope,'Noto Sans Arabic',sans-serif;
+ --display:Fraunces,Manrope,'Noto Sans Arabic',serif;
+ --type-display:clamp(2.55rem,5.2vw,6rem);
+ --type-h1:clamp(2.15rem,4vw,4.4rem);
+ --type-h2:clamp(1.55rem,2.35vw,2.15rem);
+ --type-h3:clamp(1.2rem,1.7vw,1.55rem);
+ --type-h4:1.0625rem;
+ --base:1rem;
+ --small:.84rem;
+ --caption:.76rem;
+ --prose-width:65ch;
+ --heading-leading:1.12;
+ --tracking:-.028em;
+ font-optical-sizing:auto;
+ font-variant-numeric:tabular-nums;
+}
+[lang]:is(:lang(ur),:lang(pa-Arab),:lang(sd),:lang(ps),:lang(skr),:lang(bal)){
+ --ui:'Noto Sans Arabic',Manrope,sans-serif;
+ --display:'Noto Sans Arabic',Manrope,sans-serif;
+ --type-display:clamp(1.9rem,3.25vw,3.5rem);
+ --type-h1:clamp(1.75rem,3.1vw,3.2rem);
+ --type-h2:clamp(1.35rem,2vw,1.95rem);
+ --type-h3:1.25rem;--type-h4:1.1rem;
+ --base:1.05rem;--small:.93rem;--caption:.86rem;
+ --prose-width:55ch;--heading-leading:1.75;--tracking:normal;
+}
+:lang(ur):is(h1,h2,.specimen-title){
+ --display:'Noto Nastaliq Urdu','Noto Sans Arabic',Manrope,sans-serif;
+ --heading-leading:2.25;
+}

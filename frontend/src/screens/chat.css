@@ -1,0 +1,13 @@
+.chat-layout { display:grid; grid-template-columns:minmax(14rem, 28%) minmax(0,1fr); gap:1rem; align-items:start }
+.chat-controls,.chat-room,.chat-room form { display:grid; gap:1rem; min-width:0; grid-template-columns:minmax(0,1fr) }
+.chat-controls select,.chat-room textarea { width:100%; min-width:0; max-width:100% }
+.chat-room textarea { padding:.8rem; background:var(--paper); color:var(--deep); font:inherit; border:1px solid var(--control-line); border-radius:12px; resize:vertical }
+.chat-log { overflow:auto; max-height:50vh; min-height:12rem; overflow-wrap:anywhere; padding:.4rem; scrollbar-gutter:stable }
+.chat-log p { white-space:pre-wrap; color:var(--forest); line-height:1.8 }
+.chat-log small { display:block; margin-block:.4rem }
+.chat-question { background:var(--forest); color:var(--paper); padding:.85rem 1rem; border-radius:16px; width:fit-content; max-width:90%; margin-inline-start:auto }
+.chat-room .inline { flex-wrap:wrap; justify-content:space-between }
+.chat-log article { margin-block-end:1.6rem }
+.chat-log > button { margin:.25rem; text-align:start; white-space:normal }
+@media(max-width:980px){.chat-layout {grid-template-columns:minmax(0,1fr)}}
+.chat-log article[data-status="refused"]>p {background:var(--pale-green);border-inline-start:4px solid var(--forest);border-radius:.75rem;padding:1rem;margin-block:.8rem;white-space:pre-line}

@@ -1,0 +1,92 @@
+
+@property --sweep {
+  syntax: "<angle>";
+  inherits: false;
+  initial-value: 0deg;
+}
+:root {
+  --mint: #8cffb0;
+  --lime: #c8ff7a;
+  --subtle: #8cffb061;
+  --active: var(--mint);
+  --alert: #efbc72;
+  --lift: inset 1px 1px 1px #ffffff94, inset -2px -3px 8px #102b2317, 0 8px 20px #081e1424;
+
+
+  --night: #102b21;
+  --measure: clamp(1.36rem,2vw,1.8rem);
+  --headline: clamp(2rem,3.6vw,3.7rem);
+  --inset: clamp(1rem,2.5vw,2.5rem);
+  --sweep-time: 1.35s;
+  font-variant-numeric: tabular-nums;
+}
+.liquid.rim:where(:not(dialog)) {position:relative;border-radius:var(--radius)}
+.rim::after {
+  content:""; position:absolute; inset:0; border-radius:inherit; padding:1px; pointer-events:none;
+  background:conic-gradient(from var(--sweep),var(--edge),transparent 30%,var(--edge) 56%,#ffffff88 78%,var(--lime) 87%,var(--edge));
+  -webkit-mask:linear-gradient(white 0 0) content-box,linear-gradient(white 0 0);
+  -webkit-mask-composite:xor;
+  mask-composite:exclude;
+}
+@keyframes sweep { to { --sweep:360deg; } }
+@media (hover:hover) and (prefers-reduced-motion:no-preference) {
+  .rim:is(:hover,:focus-within)::after { animation:sweep var(--sweep-time) ease-out 1; }
+}
+button:not(.quiet,.icon-button,.toolbar-button):enabled, a.button:not(.quiet), input:focus, select:focus {
+  box-shadow:inset 0 0 0 1px var(--active),0 0 12px #8cffb020;
+}
+.ledger {
+  
+  color:var(--cream); padding:var(--inset); border-radius:var(--radius-lg);
+  container-type:inline-size;
+}
+.ledger-top,.ledger-title,.ledger-top span {display:flex; align-items:center; gap:var(--space-2); flex-wrap:wrap}
+.ledger-top,.ledger-title {justify-content:space-between}
+.ledger-top,.ledger-source,.ledger>small {font-size:var(--small); color:var(--sand)}
+.ledger-top .button.quiet {color:var(--cream);border-color:var(--sage)}
+.ledger-top .button.quiet:hover {color:var(--deep)}
+.ledger-title {margin-block:var(--space-4) var(--space-2)}
+.ledger-title h2 {font-size:var(--headline);color:var(--cream);overflow-wrap:anywhere}
+.ledger-title span {color:var(--sage)}
+.ledger-title p {font-size:.9rem}
+.ledger-title strong {display:block;font-size:1.25rem}
+.ledger .rotation-grid {grid-template-columns:1fr; margin-block:var(--space-5)}
+.ledger .ledger-row {
+  display:grid; grid-template-columns:minmax(0,1.6fr) 1fr 1.1fr minmax(10rem,auto);
+  gap:var(--space-4); align-items:center; padding:var(--space-5);
+}
+.ledger-row>* {min-inline-size:0;width:100%}
+.ledger-row .plan-name {display:flex; gap:var(--space-3);align-items:center}
+.ledger-row h3 {font-size:clamp(1.55rem,2.3vw,2.2rem);overflow-wrap:anywhere}
+.ledger-row small {font-size:var(--small)}
+.ledger-row summary {color:var(--error);font-size:var(--small);margin-block-start:.35rem}
+.ledger-row ul {padding-inline-start:1rem;font-size:var(--small)}
+.ledger-row .metric {font-size:var(--measure);font-weight:600;line-height:1.45;text-align:match-parent}
+.ledger-row .gauge {height:5px;background:var(--sage);border-radius:1rem;max-width:8rem;margin-block-start:.4rem}
+.gauge div {height:100%;background:var(--forest);border-radius:inherit}
+.ledger-row .card-actions {display:grid;gap:var(--space-2)}
+.selected-card .gauge {background:#658471}
+.selected-card .gauge div,.selected-card button:not(.quiet):enabled {background:var(--sand);color:var(--deep)}
+.selected-card .quiet,.ledger .selected-card summary {color:var(--cream);border-color:var(--sage)}
+.selected-card .quiet:hover:enabled {color:var(--deep);background:var(--sand)}
+.ledger :focus-visible {outline-color:var(--ochre);box-shadow:0 0 0 3px white}
+.ledger-top :focus-visible,.selected-card :focus-visible {outline-color:white;box-shadow:0 0 0 3px var(--deep)}
+[dir=rtl] .ledger :is(h2,h3) {line-height:1.55;font-size:1.35rem}
+[dir=rtl] .ledger h2 {font-size:clamp(1.5rem,2.5vw,2.4rem)}
+[dir=rtl] .ledger-top a svg {transform:rotate(180deg)}
+[dir=rtl] .ledger .metric {text-align:right}
+[dir=rtl] .ledger .gauge {margin-inline-end:0}
+@container (max-width:50rem) {
+  .ledger .ledger-row {grid-template-columns:1fr 1fr;padding:var(--space-4)}
+  .ledger-row .plan-name,.ledger-row .card-actions {grid-column:1/-1}
+  .ledger-row .card-actions {display:flex;flex-wrap:wrap}
+}
+@container (max-width:19rem) {
+  .ledger .ledger-row {grid-template-columns:1fr}
+}
+@media (forced-colors:active),(prefers-reduced-transparency:reduce) {
+
+
+  .rim::after {display:none}
+  .rim.liquid {border:1px solid currentColor}
+}

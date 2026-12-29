@@ -1,0 +1,566 @@
+﻿namespace,source_key,en,ur,pa,sd,ps,skr,bal,reviewer,corrections,status
+alerts,A fresh forecast is needed to evaluate alerts.,A fresh forecast is needed to evaluate alerts.,انتباہات جانچنے کے لیے تازہ پیش گوئی درکار ہے۔,,,,,,,,unverified
+alerts,Acknowledged,Acknowledged,دیکھ لیا گیا,,,,,,,,unverified
+alerts,Alert decision tree,Alert decision tree,انتباہ کی وجوہات,,,,,,,,unverified
+alerts,Check past drought exposure in the rotation planner.,Check past drought exposure in the rotation planner.,پچھلی خشک سالی کا خطرہ فصلوں کی منصوبہ بندی میں دیکھیں۔,,,,,,,,unverified
+alerts,Forecast alerts,Forecast alerts,پیش گوئی کے انتباہات,موسم دیاں وارننگاں,اڳڪٿي جا چتاءَ,د هوا خبرتیاوې,موسم دیاں خبراں,موسم ءِ آگاہی,,,unverified
+alerts,No alerts were found in the available forecast fields. Some inputs are missing.,No alerts were found in the available forecast fields. Some inputs are missing.,دستیاب پیش گوئی میں کوئی انتباہ نہیں ملا۔ کچھ معلومات موجود نہیں ہیں۔,,,,,,,,unverified
+alerts,No forecast thresholds were exceeded.,No forecast thresholds were exceeded.,پیش گوئی میں خطرے کی کوئی حد پار نہیں ہوئی۔,,,,,,,,unverified
+auth,A rotation for your field.,A rotation for your field.,اپنے کھیت کے لیے فصلوں کی گردش چنیں۔,تہاڈے کھیت لئی فصلاں دی واری۔,توهان جي ٻنيءَ لاءِ فصلن جي ڦيرگهير.,ستاسې د پټي لپاره د فصلونو نوبت.,تہاݙے کھیت کیتے فصلاں دی واری۔,شمے زمین ءِ واستہ کشت ءِ وار۔,,,unverified
+auth,Compare four-year crop plans with two decades of climate evidence.,Compare four-year crop plans with two decades of climate evidence.,بیس سال کے موسمی شواہد سے چار سالہ فصل منصوبوں کا موازنہ کریں۔,ویہہ سالاں دے موسم نال چار سالاں دے منصوبے ویکھو۔,ويهن سالن جي موسم سان چئن سالن جون رٿائون ڀيٽيو.,د شلو کلونو د اقلیم له مخې څلور کلن پلانونه پرتله کړئ.,ویہہ سالاں دے موسم نال چار سالاں دے منصوبے ݙیکھو۔,بیست سال ءِ موسم ءَ گوں چار سال ءِ منصوبہ برابر کن۔,,,unverified
+auth,Create account,Create account,اکاؤنٹ بنائیں,کھاتہ بناؤ,کاتو ٺاهيو,ګڼون جوړ کړئ,کھاتہ بݨاؤ,حساب جوڑ کن,,,unverified
+auth,Create an account,Create an account,اکاؤنٹ بنائیں,کھاتہ بناؤ,کاتو ٺاهيو,ګڼون جوړ کړئ,کھاتہ بݨاؤ,حساب جوڑ کن,,,unverified
+auth,Create your account,Create your account,اپنا اکاؤنٹ بنائیں,اپنا کھاتہ بناؤ,پنهنجو کاتو ٺاهيو,خپل ګڼون جوړ کړئ,اپݨا کھاتہ بݨاؤ,وتی حساب جوڑ کن,,,unverified
+auth,Email,Email,ای میل,ای میل,اي ميل,برېښنالیک,ای میل,ای میل,,,unverified
+auth,Four years · Eight seasons,Four years · Eight seasons,چار سال · آٹھ موسم,چار سال · اَٹھ موسم,چار سال · اٺ موسم,څلور کاله · اته فصلونه,چار سال · اَٹھ موسم,چار سال · ہشت موسم,,,unverified
+auth,Hide password,Hide password,پاس ورڈ چھپائیں,پاس ورڈ لُکاؤ,ڳجهو لفظ لڪايو,پټنوم پټ کړئ,پاس ورڈ لُکاؤ,پاس ورڈ پٹ کن,,,unverified
+auth,Password,Password,پاس ورڈ,پاس ورڈ,ڳجهو لفظ,پټنوم,پاس ورڈ,پاس ورڈ,,,unverified
+auth,Show password,Show password,پاس ورڈ دکھائیں,پاس ورڈ وکھاؤ,ڳجهو لفظ ڏيکاريو,پټنوم ښکاره کړئ,پاس ورڈ ݙکھاؤ,پاس ورڈ پیش دار,,,unverified
+auth,Sign in,Sign in,داخل ہوں,اندر آؤ,داخل ٿيو,ننوتل,اندر آؤ,در کپ,,,unverified
+auth,Use an existing account,Use an existing account,موجودہ اکاؤنٹ استعمال کریں,پہلاں والا کھاتہ ورتو,موجوده کاتو استعمال ڪريو,شته ګڼون وکاروئ,پہلا کھاتہ ورتو,پیشی حساب کارمرز کن,,,unverified
+auth,Use at least eight characters.,Use at least eight characters.,کم از کم آٹھ حروف استعمال کریں۔,گھٹ توں گھٹ اَٹھ حرف ورتو۔,گهٽ ۾ گهٽ اٺ اکر لکو.,لږ تر لږه اته توري ولیکئ.,گھٹ توں گھٹ اَٹھ اکھر ورتو۔,کم از کم ہشت حرف بنویس۔,,,unverified
+chat,Are there any forecast alerts?,Are there any forecast alerts?,کیا موسم کی کوئی پیشگی تنبیہ ہے؟,کوئی موسمی الرٹ اے؟,موسم جا چتاءَ آهن؟,د هوا خبرتیاوې شته؟,کوئی موسمی الرٹ ہے؟,موسم ءِ ہوشداری ہست؟,,,unverified
+chat,Ask about this field,Ask about this field,اپنے کھیت کے بارے میں پوچھیں,ایس کھیت بارے پچھو,هن ٻني بابت پڇو,د دې پټي په اړه وپوښتئ,ایں کھیت بارے پچھو,اے زمین ءِ باروا بپرس,,,unverified
+chat,Chat limit reached. Try again later.,Chat limit reached. Try again later.,گفتگو کی حد پوری ہو گئی۔ بعد میں کوشش کریں۔,گل بات دی حد پوری ہو گئی۔ بعد وچ کوشش کرو۔,ڳالهه جي حد پوري ٿي۔ پوءِ ڪوشش ڪريو۔,د خبرو حد پوره شو۔ وروسته هڅه وکړئ۔,ڳالھ دی حد پوری تھی ڳئی۔ بعد وچ کوشش کرو۔,گپ ءِ حد پورا بوت۔ پدا کوشش بکن۔,,,unverified
+chat,Checking field evidence…,Checking field evidence…,کھیت کا ڈیٹا دیکھا جا رہا ہے…,کھیت دی معلومات ویکھی جا رہی اے۔,ٻني جي ڄاڻ جاچجي پئي۔,د پټي معلومات کتل کېږي۔,کھیت دی ڄاڻ ݙٹھی ویندی پئی اے۔,زمین ءِ مالومات چارگ بیت۔,,,unverified
+chat,Connection interrupted. Please retry.,Connection interrupted. Please retry.,رابطہ ٹوٹ گیا۔ دوبارہ کوشش کریں۔,رابطہ ٹٹ گیا۔ فیر کوشش کرو۔,رابطو ٽٽي ويو۔ ٻيهر ڪوشش ڪريو۔,اړیکه پرې شوه۔ بیا هڅه وکړئ۔,رابطہ ٹٹ ڳیا۔ ول کوشش کرو۔,رابطہ بند بوت۔ پدا کوشش بکن۔,,,unverified
+chat,Conversation,Conversation,گفتگو,گل بات,ڳالهه ٻولهه,خبرې,ڳالھ ٻولھ,گپ,,,unverified
+chat,Copy,Copy,نقل کریں,نقل کرو,نقل ڪريو,کاپي کړئ,نقل کرو,نقل کن,,,unverified
+chat,Delete chat,Delete chat,گفتگو حذف کریں,گل بات مٹاؤ,ڳالهه ٻولهه ڊاهيو,خبرې ړنګې کړئ,ڳالھ مٹاؤ,گپ پاک کن,,,unverified
+chat,Delete this conversation?,Delete this conversation?,یہ گفتگو حذف کریں؟,ایہہ گل بات مٹائیے؟,هي ڳالهه ٻولهه ڊاهجي؟,دا خبرې ړنګې شي؟,ایہ ڳالھ ٻولھ مٹاؤں؟,اے گپ ءَ پاک بکناں؟,,,unverified
+chat,Dictate,Dictate,بولیں,بول کے لکھاؤ,ڳالهائي لکو,په غږ ولیکئ,ٻول کے لکھاؤ,بگوش,,,unverified
+chat,"Gemini receives your question, recent context and field facts. Avoid personal details. Voice input may use a browser service.","Gemini receives your question, recent context and field facts. Avoid personal details. Voice input may use a browser service.",جیمنائی کو آپ کا سوال، حالیہ گفتگو کا سیاق اور کھیت کے حقائق ملیں گے۔ ذاتی معلومات نہ دیں۔ آواز کے لیے براؤزر کی سروس استعمال ہو سکتی ہے۔,تہاڈا سوال، پچھلی گل بات تے کھیت دے حقائق Gemini نوں ملدے نیں۔ ذاتی معلومات نہ دیو۔ آواز لئی براؤزر دی سروس ورتی جا سکدی اے۔,Gemini کي سوال، تازيون ڳالهيون ۽ ٻني جي ڄاڻ ملي ٿي۔ ذاتي تفصيل نه ڏيو۔ آواز لاءِ برائوزر جي خدمت استعمال ٿي سگهي ٿي۔,Gemini ته پوښتنه، وروستۍ خبرې او د پټي معلومات لېږل کېږي۔ شخصي معلومات مه ورکوئ۔ غږ د براوزر خدمت کارولی شي۔,تہاݙا سوال، پچھلی ڳالھ تے کھیت دی ڄاڻ Gemini کوں ملدی اے۔ ذاتی ڄاڻ نہ ݙیو۔ آواز کیتے براؤزر دی سروس ورتی ونڄ سڳدی اے۔,Gemini ءَ شُمے پرس، نوکیں گپ و زمین ءِ مالومات رسنت۔ ذاتی مالومات مدئے۔ آواز ءِ واستا براؤزر ءِ خدمت کارمرز بیت۔,,,unverified
+chat,Latest baseline plan,Latest baseline plan,تازہ بنیادی منصوبہ,تازہ بنیادی منصوبہ,تازي بنيادي رٿا,وروستی بنسټیز پلان,نویں بنیادی منصوبہ,نوکیں بنیادی منصوبہ,,,unverified
+chat,New chat,New chat,نئی گفتگو,نویں گل بات,نئين ڳالهه ٻولهه,نوې خبرې,نویں ڳالھ,نوکیں گپ,,,unverified
+chat,Pending,Pending,انتظار کریں,اڈیک,انتظار,په تمه,اُڈیک,انتظار,,,unverified
+chat,Read aloud,Read aloud,سنائیں,پڑھ کے سناؤ,پڙهي ٻڌايو,په لوړ غږ ولولئ,پڑھ کے سݨاؤ,بوان,,,unverified
+chat,Reply language,Reply language,جواب کی زبان,جواب دی بولی,جواب جي ٻولي,د ځواب ژبه,جواب دی زبان,جواب ءِ زبان,,,unverified
+chat,Retry,Retry,دوبارہ کوشش کریں,فیر کوشش کرو,ٻيهر ڪوشش ڪريو,بیا هڅه وکړئ,ول کوشش کرو,پدا کوشش بکن,,,unverified
+chat,Send,Send,بھیجیں,گھلو,موڪليو,ولېږئ,گھلو,دیم دی,,,unverified
+chat,Sign in again to continue.,Sign in again to continue.,جاری رکھنے کے لیے دوبارہ سائن ان کریں۔,فیر سائن ان کرو۔,ٻيهر سائن ان ڪريو۔,بیا ننوځئ۔,ول سائن ان کرو۔,پدا سائن ان بکن۔,,,unverified
+chat,Stop,Stop,روکیں,رکو,روڪيو,ودروئ,رکو,بایست,,,unverified
+chat,The assistant is temporarily unavailable.,The assistant is temporarily unavailable.,معاون عارضی طور پر دستیاب نہیں۔,مددگار ہن دستیاب نئیں۔,مددگار هن وقت موجود ناهي۔,مرستیال اوس نشته۔,مددگار ہݨ دستیاب کائنی۔,کمک کار نوں دسترس ءَ نیست۔,,,unverified
+chat,What is my water source?,What is my water source?,میرے پانی کا ذریعہ کیا ہے؟,میرے پانی دا ذریعہ کی اے؟,منهنجي پاڻي جو ذريعو ڇا آهي؟,د اوبو سرچینه څه ده؟,پاݨی دا ذریعہ کیا ہے؟,آپ ءِ سرچمگ چی انت؟,,,unverified
+chat,Why did my plan get this score?,Why did my plan get this score?,میرے منصوبے کو یہ اسکور کیوں ملا؟,میرے منصوبے نوں ایہ نمبر کیوں ملے؟,منهنجي رٿا کي هي نمبر ڇو مليا؟,زما پلان ته دا نمرې ولې ورکړل شوې؟,میݙے منصوبے کوں ایہ نمبر کیوں ملے؟,منی منصوبہ ءَ اے نمبر چیا رسیت؟,,,unverified
+chat,Your question,Your question,آپ کا سوال,تہاڈا سوال,توهان جو سوال,ستاسو پوښتنه,تہاݙا سوال,شمے جست,,,unverified
+climatereport,Historical measure,Historical measure,تاریخی پیمانہ,,,,,,,,unverified
+climatereport,Historical only. A dash means insufficient data. Monthly coverage must reach 90%.,Historical only. A dash means insufficient data. Monthly coverage must reach 90%.,صرف تاریخی ڈیٹا۔ لکیر ناکافی معلومات ظاہر کرتی ہے۔ کم از کم ۹۰ فیصد ماہانہ ڈیٹا ضروری ہے۔,,,,,,,,unverified
+climatereport,K-Means labels describe whole years. KNN distances appear only for matched season start years.,K-Means labels describe whole years. KNN distances appear only for matched season start years.,کے مینز پورے سال کا نمونہ ہے۔ کے این این فاصلے صرف ملتے جلتے موسم کے ابتدائی سال میں دکھائے گئے ہیں۔,,,,,,,,unverified
+climatereport,KNN distance,KNN distance,کے این این فاصلہ,,,,,,,,unverified
+climatereport,Rotation PDF (English),Rotation PDF (English),فصلوں کی گردش کی پی ڈی ایف (انگریزی),,,,,,,,unverified
+common,A dry spell touches this month for at least one day of a run of 10 or more days below 1 mm of daily rain.,A dry spell touches this month for at least one day of a run of 10 or more days below 1 mm of daily rain.,مسلسل دس یا زیادہ دن روزانہ ایک ملی میٹر سے کم بارش کا کم از کم ایک دن اس ماہ میں آیا۔,,,,,,,,unverified
+common,Account,Account,اکاؤنٹ,کھاتہ,کاتو,ګڼون,کھاتہ,حساب,,,unverified
+common,Acknowledge,Acknowledge,دیکھ لیا,,,,,,,,unverified
+common,AgroShift,AgroShift,ایگرو شفٹ,,,,,,,,unverified
+common,Alerts,Alerts,انتباہات,خبرداریاں,چتاءَ,خبرتیاوې,خبرداریاں,ہوشداری,,,unverified
+common,Allocate one full-field cost instead,Allocate one full-field cost instead,اس کی جگہ پورے کھیت کا ایک خرچ لگائیں,,,,,,,,unverified
+common,Allowed,Allowed,اجازت ہے,,,,,,,,unverified
+common,Ask first,Ask first,پہلے اجازت لیں,,,,,,,,unverified
+common,Back,Back,واپس,,,,,,,,unverified
+common,Barley,Barley,جو,,,,,,,,unverified
+common,Blocked,Blocked,بند ہے,,,,,,,,unverified
+common,Cancel,Cancel,منسوخ کریں,رہن دیو,رد ڪريو,لغوه کړئ,چھوڑ ݙیو,رد کن,,,unverified
+common,Choose a field,Choose a field,کھیت منتخب کریں,,,,,,,,unverified
+common,Close,Close,بند کریں,بند کرو,بند ڪريو,وتړئ,بند کرو,بند کن,,,unverified
+common,Complete,Complete,مکمل,پورا,مڪمل,بشپړ,پورا,پُر,,,unverified
+common,Copied,Copied,نقل ہو گئی,نقل ہو گئی,نقل ٿي وئي,کاپي شو,نقل تھی ڳئی,کاپی بوت,,,unverified
+common,Copy unavailable,Copy unavailable,نقل نہیں ہو سکی,,,,,,,,unverified
+common,Cost (PKR/acre),Cost (PKR/acre),لاگت (روپے فی ایکڑ),,,,,,,,unverified
+common,Crop,Crop,فصل,فصل,فصل,فصل,فصل,کشت,,,unverified
+common,Crop and market,Crop and market,فصل اور منڈی,,,,,,,,unverified
+common,Crop guide,Crop guide,فصلوں کی رہنمائی,فصلاں دی رہنمائی,فصلن جي رهنمائي,د فصلونو لارښود,فصلاں دی رہنمائی,کشت ءِ رہشونی,,,unverified
+common,Crop planning,Crop planning,فصلوں کی منصوبہ بندی,فصلاں دی منصوبہ بندی,فصلن جي رٿابندي,د فصلونو پلان,فصلاں دی منصوبہ بندی,کشت ءِ منصوبہ,,,unverified
+common,Current,Current,موجودہ منصوبہ,موجودہ,موجوده,اوسنی,موجودہ,نوں,,,unverified
+common,Cycle water cap,Cycle water cap,پانی کی مجموعی حد,,,,,,,,unverified
+common,Darker cells show more observed days. Counts may be low where days are missing.,Darker cells show more observed days. Counts may be low where days are missing.,گہرا رنگ زیادہ دن دکھاتا ہے۔ نامکمل ڈیٹا سے تعداد کم ہو سکتی ہے۔,,,,,,,,unverified
+common,Dashboard,Dashboard,ڈیش بورڈ,مکھ صفحہ,مکيه صفحو,کور پاڼه,مُکھ ورقہ,بُنیادی تاک,,,unverified
+common,Data confidence,Data confidence,ڈیٹا کا اعتماد,معلومات تے بھروسا,ڄاڻ تي ڀروسو,پر معلوماتو باور,ڄاڻ تے بھروسہ,مالومات ءَ باور,,,unverified
+common,Date,Date,تاریخ,تاریخ,تاريخ,نېټه,تاریخ,تاریخ,,,unverified
+common,Delete,Delete,حذف کریں,مٹاؤ,ڊاهيو,ړنګول,مٹاؤ,پاک کن,,,unverified
+common,Description,Description,تفصیل,,,,,,,,unverified
+common,Digits,Digits,ہندسے,ہندسے,انگ,شمېرې,ہندسے,ہندسے,,,unverified
+common,Disable reminders,Disable reminders,یاد دہانیاں بند کریں,,,,,,,,unverified
+common,Draft translation,Draft translation,ابتدائی ترجمہ,مسودہ ترجمہ,مسودو ترجمو,لومړنۍ ژباړه,مسودہ ترجمہ,اولی ترجُمہ,,,unverified
+common,"Dry spell present (1 = yes, 0 = no)","Dry spell present (1 = yes, 0 = no)",خشک دورانیہ (۱ ہاں، ۰ نہیں),,,,,,,,unverified
+common,Edit,Edit,ترمیم,بدلو,بدلايو,سمول,بدلو,بدل کن,,,unverified
+common,Edit field coordinates,Edit field coordinates,کھیت کے نقاط میں ترمیم کریں,,,,,,,,unverified
+common,Enable reminders,Enable reminders,یاد دہانیاں فعال کریں,,,,,,,,unverified
+common,Enter at least two characters,Enter at least two characters,کم از کم دو حروف درج کریں,,,,,,,,unverified
+common,Expert guidance,Check these results with a local agricultural expert.,ان نتائج کو مقامی زرعی ماہر سے ضرور جانچیں۔,مقامی کھیتی ماہر نال صلاح کرو۔,مقامي زرعي ماهر سان صلاح ڪريو.,له ځایي کرنیز متخصص سره مشوره وکړئ.,مقامی زرعی ماہر نال صلاح کرو۔,مقامی زرعی ماہر ءَ گوں مشورہ کن۔,,,unverified
+common,Faisalabad,Faisalabad,فیصل آباد,,,,,,,,unverified
+common,Farm,Farm,فارم,فارم,فارم,کرونده,فارم,فارم,,,unverified
+common,Farm business,Farm business,کھیت کا حساب,کھیتی دا کاروبار,زراعت جو ڪاروبار,کرنیز کاروبار,کھیتی دا کاروبار,کشت ءِ کاروبار,,,unverified
+common,Field,Field,کھیت,کھیت,ٻني,پټی,کھیت,زمین,,,unverified
+common,Field assistant,Field assistant,کھیت کا معاون,کھیت دا مددگار,ٻنيءَ جو مددگار,د پټي مرستیال,کھیت دا مددگار,زمین ءِ کمک کار,,,unverified
+common,Field conditions,Field conditions,کھیت کی صورت حال,کھیت دی حالت,ٻنيءَ جي حالت,د پټي حالت,کھیت دی حالت,زمین ءِ حال,,,unverified
+common,Field journal,Field journal,کھیت کی ڈائری,,,,,,,,unverified
+common,Field location map,Field location map,کھیت کے مقام کا نقشہ,,,,,,,,unverified
+common,Field management,Field management,کھیت کا انتظام,کھیت دا انتظام,ٻنيءَ جو انتظام,د پټي اداره,کھیت دا انتظام,زمین ءِ بندوبست,,,unverified
+common,Field setup,Field setup,کھیت کی ترتیب,کھیت دی ترتیب,ٻنيءَ جي ترتيب,د پټي تنظیم,کھیت دی ترتیب,زمین ءِ بندوبست,,,unverified
+common,"Fields, crops, or pages","Fields, crops, or pages",کھیت، فصلیں یا صفحات,,,,,,,,unverified
+common,Fit,Fit,موزونیت,,,,,,,,unverified
+common,Frost days at or below 0°C,Frost days at or below 0°C,صفر یا کم درجہ حرارت کے دن,,,,,,,,unverified
+common,Heat days above 35°C,Heat days above 35°C,۳۵ ڈگری سے زیادہ گرمی کے دن,,,,,,,,unverified
+common,Heat days above 40°C,Heat days above 40°C,۴۰ ڈگری سے زیادہ گرمی کے دن,,,,,,,,unverified
+common,Help,Help,مدد,مدد,مدد,مرسته,مدد,کمک,,,unverified
+common,High,High,زیادہ,ودھ,وڌيڪ,لوړ,ودھ,باز,,,unverified
+common,Historical risk,Historical risk,تاریخی خطرہ,پچھلا خطرہ,تاريخي خطرو,پخوانی خطر,پراݨا خطرہ,پیشیں خطر,,,unverified
+common,Insufficient complete crop seasons,Insufficient complete crop seasons,فصل کے مکمل موسم ناکافی ہیں,,,,,,,,unverified
+common,Language,Language,زبان,بولی,ٻولي,ژبه,زبان,زبان,,,unverified
+common,Loading…,Loading…,لوڈ ہو رہا ہے…,کھل ریا اے,کلي پيو,پرانیستل کېږي,کھلدا پئے,بوہگ ءَ انت,,,unverified
+common,Low,Low,کم,گھٹ,گهٽ,ټیټ,گھٹ,کم,,,unverified
+common,Market,Market,منڈی,منڈی,منڊي,بازار,منڈی,بازار,,,unverified
+common,Medium,Medium,درمیانہ,درمیانہ,وچولو,منځنی,وچولا,میانگین,,,unverified
+common,Millet,Millet,باجرہ,,,,,,,,unverified
+common,Missing aligned neighbors or climate groups,Missing aligned neighbors or climate groups,متعلقہ مماثل سال یا موسمی گروہ دستیاب نہیں,,,,,,,,unverified
+common,Missing days by year,Missing days by year,ہر سال کے نامکمل دن,,,,,,,,unverified
+common,Missing evidence,Missing evidence,شواہد دستیاب نہیں,,,,,,,,unverified
+common,New farm,New farm,نیا فارم,,,,,,,,unverified
+common,Next,Next,اگلا,اگلا,اڳيون,بل,اڳلا,دومی,,,unverified
+common,No data,No data,معلومات دستیاب نہیں,معلومات نئیں,ڄاڻ ناهي,معلومات نشته,معلومات کائنی,معلومات نیست,,,unverified
+common,No field selected,No field selected,کوئی کھیت منتخب نہیں,,,,,,,,unverified
+common,No missing days,No missing days,تمام دن موجود ہیں,,,,,,,,unverified
+common,No results,No results,کوئی نتیجہ نہیں,کوئی نتیجہ نئیں,ڪو نتيجو ناهي,پایله نشته,کوئی نتیجہ کائنی,نتیجہ نیست,,,unverified
+common,Okay,Okay,مناسب,,,,,,,,unverified
+common,Onion,Onion,پیاز,,,,,,,,unverified
+common,Partial,Partial,جزوی,ادھورا,اڻپورو,نیمګړی,ادھورا,ناتمام,,,unverified
+common,Per acre,Per acre,فی ایکڑ,,,,,,,,unverified
+common,Plan Studio,Plan Studio,منصوبہ سازی,منصوبہ بناؤ,رٿا ٺاهيو,پلان جوړول,منصوبہ بݨاؤ,منصوبہ جوڑ کن,,,unverified
+common,Please wait a second and search again.,Please wait a second and search again.,ایک سیکنڈ بعد دوبارہ تلاش کریں۔,,,,,,,,unverified
+common,Potato,Potato,آلو,,,,,,,,unverified
+common,Previous,Previous,پچھلا,پچھلا,پويون,تېر,پچھلا,پیشیں,,,unverified
+common,Price (PKR/unit),Price (PKR/unit),قیمت (روپے فی اکائی),,,,,,,,unverified
+common,Primary navigation,Primary navigation,مرکزی رہنمائی,مکھ مینیو,مکيه مينيو,اصلي لړلیک,مُکھ مینیو,بنیادی لِڑ,,,unverified
+common,Rank rotations by profit,Rank rotations by profit,منافع کے مطابق فصلوں کے چکر کی درجہ بندی,,,,,,,,unverified
+common,Ready,Ready,تیار,تیار,تيار,چمتو,تیار,تیار,,,unverified
+common,Record a local quote with its date and unit.,Record a local quote with its date and unit.,مقامی قیمت، تاریخ اور اکائی درج کریں۔,,,,,,,,unverified
+common,Records,Records,ریکارڈ,حساب کتاب,کاتو,ریکارډونه,حساب کتاب,حساب کتاب,,,unverified
+common,Rotation planner,Rotation planner,فصلوں کی گردش کا منصوبہ,فصلاں دی واری,فصلن جي ڦيرگهير,د فصلونو نوبت,فصلاں دی واری,کشت ءِ وار,,,unverified
+common,Save,Save,محفوظ کریں,سانبھ لو,محفوظ ڪريو,خوندي کړئ,محفوظ کرو,محفوظ کن,,,unverified
+common,Saved,Saved,محفوظ ہو گیا,سانبھ لیا,محفوظ ٿيو,خوندي شو,محفوظ تھی ڳیا,محفوظ بوت,,,unverified
+common,Search,Search,تلاش,لبھو,ڳوليو,لټون,ڳولو,شوهاز,,,unverified
+common,Settings,Settings,ترتیبات,ترتیباں,ترتيبون,تنظیمات,ترتیباں,بندوبست,,,unverified
+common,Sign out,Sign out,خروج,باہر نکلو,ٻاهر نڪرو,وتل,ٻاہر نکلو,دَر رو,,,unverified
+common,Skip to content,Skip to content,مواد پر جائیں,,,,,,,,unverified
+common,Soil builder four slot window,Soil builder four slot window,چار موسموں میں مٹی بہتر بنانے والی فصل شامل نہیں,,,,,,,,unverified
+common,Soil-building,Soil-building,مٹی کی بہتری,مٹی دی بہتری,مٽيءَ جي بهتري,د خاورې ښه والی,مٹی دی بہتری,زیم ءِ بہتری,,,unverified
+common,Source,Source,ماخذ,ماخذ,ذريعو,سرچینه,ذریعہ,سرچمگ,,,unverified
+common,Stale,Stale,پرانا,,,,,,,,unverified
+common,"Start with a task, cost, sale or note for this field.","Start with a task, cost, sale or note for this field.",اس کھیت کے لیے کام، خرچ، فروخت یا نوٹ درج کریں۔,,,,,,,,unverified
+common,Sugarcane,Sugarcane,گنا,,,,,,,,unverified
+common,Sunflower,Sunflower,سورج مکھی,,,,,,,,unverified
+common,Support,Support,رہنمائی,سہائتا,سهائتا,ملاتړ,مدد,کمک,,,unverified
+common,Temperature,Temperature,درجہ حرارت,درجہ حرارت,گرمي پد,تودوخه,گرمی دا درجہ,گرمی ءِ درجہ,,,unverified
+common,Tomato,Tomato,ٹماٹر,,,,,,,,unverified
+common,Unavailable,Unavailable,دستیاب نہیں,موجود نئیں,موجود ناهي,نشته,موجود کائنی,نیست,,,unverified
+common,Unknown,Unknown,نامعلوم,پتا نئیں,اڻڄاتل,نامعلوم,معلوم کائنی,نامعلوم,,,unverified
+common,Unknown coverage,Unknown coverage,ریکارڈ کی تکمیل نامعلوم,,,,,,,,unverified
+common,Voice input unavailable. Please type.,Voice input unavailable. Please type.,آواز دستیاب نہیں۔ لکھ کر پوچھیں۔,,,,,,,,unverified
+common,Voice unavailable,Voice unavailable,آواز دستیاب نہیں,آواز دستیاب نئیں,آواز موجود ناهي,غږ نشته,آواز کائنی,آواز نیست,,,unverified
+common,Water and canal,Water and canal,پانی اور نہر,پانی تے نہر,پاڻي ۽ واهه,اوبه او ویاله,پاݨی تے نہر,آپ ءُ نہر,,,unverified
+common,Water-saving,Water-saving,پانی کی بچت,پانی دی بچت,پاڻي جي بچت,د اوبو سپما,پاݨی دی بچت,آپ ءِ بچت,,,unverified
+common,What-If,What-If,اگر موسم بدلے,جے ایویں ہووے,جيڪڏهن ائين ٿئي,که داسې وشي,جے ایویں تھیوے,اگاں ایشی ببیت,,,unverified
+common,Why was I warned?,Why was I warned?,انتباہ کیوں دیا گیا؟,,,,,,,,unverified
+common,Wind,Wind,ہوا,ہوا,هوا,باد,ہوا,گوات,,,unverified
+common,Working…,Working…,کارروائی جاری ہے…,,,,,,,,unverified
+common,Year,Year,سال,سال,سال,کال,سال,سال,,,unverified
+common,Yield (kg/acre),Yield (kg/acre),پیداوار (کلو فی ایکڑ),,,,,,,,unverified
+common,dry,dry,خشک,,,,,,,,unverified
+common,kg per unit,kg per unit,کلو فی اکائی,,,,,,,,unverified
+common,mm,mm,ملی میٹر,,,,,,,,unverified
+common,mm vs current,mm vs current,ملی میٹر موجودہ منصوبے کے مقابلے میں,,,,,,,,unverified
+common,normal,normal,معمول,,,,,,,,unverified
+common,wet,wet,مرطوب,,,,,,,,unverified
+dashboard,Climate and soil,Climate and soil,آب و ہوا اور مٹی,موسم تے مٹی,موسم ۽ مٽي,اقلیم او خاوره,موسم تے مٹی,موسم ءُ زیم,,,unverified
+dashboard,Expired,Expired,مدت ختم,ویلا لنگھ گیا,مدو پورو ٿيو,وخت تېر شوی,ویلا لنگھ ڳیا,مدت سر بوت,,,unverified
+dashboard,Last cached weather,Last cached weather,آخری محفوظ موسم,پچھلا محفوظ موسم,آخري محفوظ موسم,وروستی خوندي موسم,پچھلا محفوظ موسم,آخری محفوظیں موسم,,,unverified
+dashboard,Monthly reference only,Monthly reference only,صرف ماہانہ حوالہ,,,,,,,,unverified
+dashboard,Rabi and Kharif,Rabi and Kharif,ربیع اور خریف,,,,,,,,unverified
+dashboard,Refresh data,Refresh data,ڈیٹا تازہ کریں,معلومات تازہ کرو,ڄاڻ تازي ڪريو,معلومات تازه کړئ,ڄاڻ نویں کرو,مالومات نوک بکن,,,unverified
+dashboard,Refresh forecast,Refresh forecast,پیش گوئی تازہ کریں,موسم تازہ کرو,اڳڪٿي تازو ڪريو,وړاندوینه تازه کړئ,موسم تازہ کرو,پیش بینی تازگ کن,,,unverified
+dashboard,Refresh to retrieve the forecast for this field.,Refresh to retrieve the forecast for this field.,اس کھیت کی پیش گوئی کے لیے معلومات تازہ کریں۔,,,,,,,,unverified
+dashboard,Seven-day forecast,Seven-day forecast,سات دن کی پیش گوئی,ست دناں دا موسم,ستن ڏينهن جي اڳڪٿي,د اوو ورځو وړاندوینه,ست ݙینھ دی پیش گوئی,ہپت روچ ءِ پیش بینی,,,unverified
+dashboard,Weather,Weather,موسم,موسم,موسم,هوا,موسم,موسم,,,unverified
+fields,Add farm,Add farm,فارم شامل کریں,فارم شامل کرو,فارم شامل ڪريو,کرونده زیاته کړئ,فارم شامل کرو,فارم گیش کن,,,unverified
+fields,Area (acres),Area (acres),رقبہ (ایکڑ),رقبہ ایکڑ وچ,ايراضي ايڪڙن ۾,مساحت په ایکړو,رقبہ ایکڑ وچ,زمین ایکڑ ءَ,,,unverified
+fields,Canal,Canal,نہری,نہر,واهه,ویاله,نہر,نہر,,,unverified
+fields,Choose a result,Choose a result,نتیجہ منتخب کریں,نتیجہ چُنو,نتيجو چونڊيو,پایله وټاکئ,نتیجہ چُݨو,نتیجہ گچین کن,,,unverified
+fields,Clear preview,Clear preview,پیش منظر ہٹائیں,جھلک ہٹاؤ,ڏيک هٽايو,کتنه لرې کړئ,جھلک ہٹاؤ,پیش دارگ پاک کن,,,unverified
+fields,Climate refresh queued,Climate refresh queued,موسمی ڈیٹا کی درخواست درج ہو گئی,,,,,,,,unverified
+fields,Farm name,Farm name,فارم کا نام,فارم دا ناں,فارم جو نالو,د کروندې نوم,فارم دا ناں,فارم ءِ نام,,,unverified
+fields,Field location,Field location,کھیت کا مقام,کھیت دی تھاں,ٻنيءَ جي جاءِ,د پټي ځای,کھیت دی جاء,زمین ءِ جاگہ,,,unverified
+fields,Field name,Field name,کھیت کا نام,کھیت دا ناں,ٻنيءَ جو نالو,د پټي نوم,کھیت دا ناں,زمین ءِ نام,,,unverified
+fields,GPS,GPS,موجودہ مقام,,,,,,,,unverified
+fields,Latitude,Latitude,عرض بلد,عرض البلد,ويڪرائي ڦاڪ,عرض البلد,عرض البلد,عرض البلد,,,unverified
+fields,Longitude,Longitude,طول بلد,طول البلد,ڊگهائي ڦاڪ,طول البلد,طول البلد,طول البلد,,,unverified
+fields,New field,New field,نیا کھیت,نواں کھیت,نئين ٻني,نوی پټی,نواں کھیت,نوکیں زمین,,,unverified
+fields,Pakistan,Pakistan,پاکستان,پاکستان,پاڪستان,پاکستان,پاکستان,پاکستان,,,unverified
+fields,Place search unavailable. Use the map or coordinates.,Place search unavailable. Use the map or coordinates.,تلاش دستیاب نہیں۔ نقشہ یا نقاط استعمال کریں۔,,,,,,,,unverified
+fields,Rainfed,Rainfed,بارانی,بارانی,برساتي,للمي,بارانی,بارانی,,,unverified
+fields,Satellite imagery,Satellite imagery,سیٹلائٹ تصویر,,,,,,,,unverified
+fields,Save field,Save field,کھیت محفوظ کریں,کھیت سانبھ لو,ٻني محفوظ ڪريو,پټی خوندي کړئ,کھیت محفوظ کرو,زمین محفوظ کن,,,unverified
+fields,Saving this pin starts a new climate history. Earlier comparisons remain archived.,Saving this pin starts a new climate history. Earlier comparisons remain archived.,نیا مقام محفوظ کرنے پر موسمی ریکارڈ دوبارہ حاصل ہوگا۔ پچھلے موازنے محفوظ رہیں گے۔,,,,,,,,unverified
+fields,Search a place,Search a place,جگہ تلاش کریں,تھاں لبھو,جاءِ ڳوليو,ځای ولټوئ,جاء ڳولو,جاگہ شوهاز کن,,,unverified
+fields,Search area,Search area,تلاش کا علاقہ,تلاش دا علاقہ,ڳولا جو علائقو,د لټون سیمه,تلاش دا علاقہ,شوهاز ءِ علاقہ,,,unverified
+fields,Search to preview a location. Reports use your saved field.,Search to preview a location. Reports use your saved field.,جگہ دیکھنے کے لیے تلاش کریں۔ رپورٹ محفوظ کھیت کی ہے۔,تھاں لبھو۔ رپورٹ تہاڈے محفوظ کھیت دی اے۔,جاءِ ڳوليو. رپورٽ محفوظ ٻنيءَ جي آهي.,ځای ولټوئ. راپور د خوندي پټي دی.,جاء ڳولو۔ رپورٹ محفوظ کھیت دی ہے۔,جاگہ شوهاز کن۔ رپورٹ محفوظیں زمین ءِ انت۔,,,unverified
+fields,Set up new field,Set up new field,نیا کھیت بنائیں,نواں کھیت بناؤ,نئين ٻني ٺاهيو,نوی پټی جوړ کړئ,نواں کھیت بݨاؤ,نوکیں زمین جوڑ کن,,,unverified
+fields,Tube well,Tube well,ٹیوب ویل,ٹیوب ویل,ٽيوب ويل,څاه,ٹیوب ویل,ٹیوب ویل,,,unverified
+fields,Water access,Water access,پانی کا ذریعہ,پانی دا ذریعہ,پاڻي جو ذريعو,د اوبو سرچینه,پاݨی دا ذریعہ,آپ ءِ سرچمگ,,,unverified
+fields,Worldwide,Worldwide,دنیا بھر میں,ساری دنیا,سڄي دنيا,ټوله نړۍ,ساری دنیا,گردیں دنیا,,,unverified
+guide,All seasons,All seasons,تمام موسم,سارے موسم,سڀ موسم,ټول موسمونه,سارے موسم,گردیں موسم,,,unverified
+guide,Growth stages,Growth stages,نشوونما کے مراحل,وادھے دے پڑاؤ,واڌ جا مرحلا,د ودې پړاوونه,وادھے دے مرحلے,رُست ءِ مرحلہ,,,unverified
+guide,Harvest,Harvest,کٹائی,وڈھی,لابارو,رېبل,وڈھی,درو,,,unverified
+guide,Historical exposure,Historical exposure,ماضی کے موسمی اثرات,پچھلا اثر,اڳيون اثر,پخوانی اغېز,پچھلا اثر,پیشی اثر,,,unverified
+guide,No sensitive hazards recorded,No sensitive hazards recorded,کوئی حساس خطرہ درج نہیں,,,,,,,,unverified
+guide,Outside the source crop calendar,Outside the source crop calendar,فصل کی عمومی مدت سے باہر,فصل دے عام ویلے توں باہر,فصل جي عام مدي کان ٻاهر,د فصل له عادي مودې بهر,فصل دی عام مدت توں باہر,کشت ءِ عام مدت ءَ در,,,unverified
+guide,Season timeline,Season timeline,موسمی ترتیب,موسم دا ویلا,موسم جو وقت,د فصل وخت,موسم دا ویلا,موسم ءِ وھد,,,unverified
+guide,Sowing,Sowing,بوائی,بیجائی,پوک,کرل,بیجائی,کشت,,,unverified
+guide,Stage stress,Stage stress,مرحلے کا دباؤ,پڑاؤ دا دباؤ,مرحلي جو دٻاءُ,د پړاو فشار,مرحلے دا دباؤ,مرحلہ ءِ دباؤ,,,unverified
+guide,Tolerance,Tolerance,برداشت,برداشت,سهپ,زغم,برداشت,برداشت,,,unverified
+guide,Water demand is an estimate for the growing season.,Water demand is an estimate for the growing season.,پانی کی ضرورت فصل کی نشوونما کے موسم کا تخمینہ ہے۔,,,,,,,,unverified
+guide,Year-round,Year-round,سال بھر,سارا سال,سڄو سال,ټول کال,سارا سال,گردیں سال,,,unverified
+market,A recorded cost replaces the manual cost each time that crop occurs. Tasks have no assumed price.,A recorded cost replaces the manual cost each time that crop occurs. Tasks have no assumed price.,ہر بار اس فصل کے لیے ذاتی اندازے کی جگہ محفوظ خرچ لیا جائے گا۔ کام کی قیمت فرض نہیں کی جاتی۔,,,,,,,,unverified
+market,Add crops for both seasons and a soil-builder.,Add crops for both seasons and a soil-builder.,دونوں موسموں کی فصلیں اور زمین کو بہتر بنانے والی فصل شامل کریں۔,,,,,,,,unverified
+market,Assumption date,Assumption date,مفروضوں کی تاریخ,,,,,,,,unverified
+market,Assumptions and evidence,Assumptions and evidence,مفروضے اور شواہد,,,,,,,,unverified
+market,Check input limits. Area and kg per unit must be positive. Sensitivity must be between 0 and 1.,Check input limits. Area and kg per unit must be positive. Sensitivity must be between 0 and 1.,اعداد کی حدیں دیکھیں۔ رقبہ اور فی اکائی وزن صفر سے زیادہ ہوں۔ حساسیت صفر سے ایک تک ہو۔,,,,,,,,unverified
+market,Choose crops and complete all inputs to preview.,Choose crops and complete all inputs to preview.,تخمینے کے لیے فصلیں منتخب کریں اور تمام اعداد درج کریں۔,,,,,,,,unverified
+market,Climate groups,Climate groups,موسمی گروہ,,,,,,,,unverified
+market,Enter manual assumptions per crop season. Use the full field area for each alternative.,Enter manual assumptions per crop season. Use the full field area for each alternative.,ہر فصل کے موسم کے لیے اپنا اندازہ درج کریں۔ ہر متبادل کے لیے پورے کھیت کا رقبہ استعمال کریں۔,,,,,,,,unverified
+market,Fitness,Fitness,موزونیت,,,,,,,,unverified
+market,Four-year ranking,Four-year ranking,چار سال کی درجہ بندی,,,,,,,,unverified
+market,Gap to best,Gap to best,بہترین سے فرق,,,,,,,,unverified
+market,Generations,Generations,نسلیں,,,,,,,,unverified
+market,KNN uses matching sowing years as a proxy. The range spans the expected value and three climate group means.,KNN uses matching sowing years as a proxy. The range spans the expected value and three climate group means.,کے این این بوائی کے مماثل سال استعمال کرتا ہے۔ حد میں متوقع قدر اور تین موسمی گروہوں کی اوسطیں شامل ہیں۔,,,,,,,,unverified
+market,Line = zero profit · dot = expected,Line = zero profit · dot = expected,لکیر صفر منافع اور نقطہ متوقع منافع ہے,,,,,,,,unverified
+market,"Low confidence · manual economics, modeled climate","Low confidence · manual economics, modeled climate",کم اعتماد · ذاتی مالی اعداد، موسمی ماڈل,,,,,,,,unverified
+market,Manual quote,Manual quote,خود درج کردہ نرخ,,,,,,,,unverified
+market,Mean stress,Mean stress,اوسط دباؤ,,,,,,,,unverified
+market,Oats and alfalfa lack modeled stage hazards. A dash means unavailable.,Oats and alfalfa lack modeled stage hazards. A dash means unavailable.,جئی اور لوسرن کے مراحل کے خطرات کا ماڈل دستیاب نہیں۔ لکیر کا مطلب ہے اعداد دستیاب نہیں۔,,,,,,,,unverified
+market,Original assumptions,Original assumptions,اصل مفروضے,,,,,,,,unverified
+market,Profit range,Profit range,منافع کی حد,,,,,,,,unverified
+market,Save estimate,Save estimate,تخمینہ محفوظ کریں,,,,,,,,unverified
+market,Seasons,Seasons,موسم,,,,,,,,unverified
+market,Sensitivity is a manual loss fraction per unit increase in stress. Zero disables climate adjustment.,Sensitivity is a manual loss fraction per unit increase in stress. Zero disables climate adjustment.,حساسیت دباؤ میں ایک اکائی اضافے پر نقصان کا تخمینہ ہے۔ صفر سے موسمی تبدیلی کا اثر ختم ہو جاتا ہے۔,,,,,,,,unverified
+market,Single year,Single year,ایک سال,,,,,,,,unverified
+market,Sowing year / distance / yield factor,Sowing year / distance / yield factor,بوائی کا سال / فاصلہ / پیداوار کا ضارب,,,,,,,,unverified
+market,Stress sensitivity (0–1),Stress sensitivity (0–1),موسمی دباؤ کی حساسیت (۰ تا ۱),,,,,,,,unverified
+market,"Weights are relative. Inputs repeat each season. Profit scales from 0 to 100 across eligible plans, ties score 50.","Weights are relative. Inputs repeat each season. Profit scales from 0 to 100 across eligible plans, ties score 50.",وزن نسبتی ہیں۔ ہر موسم کے لیے وہی اعداد استعمال ہوتے ہیں۔ اہل منصوبوں میں منافع کے نمبر صفر سے سو تک ہیں۔ سب برابر ہوں تو پچاس نمبر ہیں۔,,,,,,,,unverified
+market,Yield × price − cost per acre,Yield × price − cost per acre,پیداوار × قیمت − فی ایکڑ لاگت,,,,,,,,unverified
+market,excluded for missing crop inputs or climate evidence,excluded for missing crop inputs or climate evidence,فصل کے اعداد یا موسمی شواہد کی کمی کی وجہ سے خارج,,,,,,,,unverified
+planner,Archived comparison,Archived comparison,محفوظ شدہ پرانا موازنہ,,,,,,,,unverified
+planner,Climate-risk heatmap,Climate-risk heatmap,موسمی خطرات کا نقشہ,موسمی خطرے دا نقشہ,موسمي خطري جو نقشو,د اقلیمي خطر نقشه,موسمی خطرے دا نقشہ,موسم ءِ خطرہ ءِ نقشہ,,,unverified
+planner,Compare rotations,Compare rotations,منصوبوں کا موازنہ,واریاں دا مقابلہ,ڦيرگهير ڀيٽيو,نوبتونه پرتله کړئ,واریاں دا موازنہ,وار برابر کن,,,unverified
+planner,Complete coverage,Complete coverage,مکمل موسمی ریکارڈ,پوری معلومات,مڪمل ڄاڻ,بشپړ معلومات,پوری معلومات,پُریں معلومات,,,unverified
+planner,Constraints exceeded,Constraints exceeded,شرائط پوری نہیں ہوئیں,حد توں ودھ,حد کان وڌيڪ,له حده اوښتی,حد توں ودھ,حد ءَ گیش,,,unverified
+planner,Current rotation,Current rotation,موجودہ فصلوں کی گردش,,,,,,,,unverified
+planner,Editable inputs,Editable inputs,منصوبے کی ترتیبات,بدلن والے اندراج,بدلجندڙ انگ,د سمون وړ معلومات,بدلݨ آلے اندراج,بدل بوہگیں معلومات,,,unverified
+planner,Four-year limit,Four-year limit,چار سالہ حد,چار سال دی حد,چئن سالن جي حد,څلور کلن حد,چار سال دی حد,چار سال ءِ حد,,,unverified
+planner,How this works,How this works,طریقہ دیکھیں,ایہ کیویں کم کردا اے,هي ڪيئن ڪم ڪري ٿو,دا څنګه کار کوي,ایہ کین٘ویں کم کریندا ہے,اے چون کار کنت,,,unverified
+planner,Last crop,Last crop,آخری فصل,پچھلی فصل,پوئين فصل,تېر فصل,پچھلی فصل,پیشیں کشت,,,unverified
+planner,New comparison,New comparison,نیا موازنہ,نواں مقابلہ,نئين ڀيٽ,نوې پرتله,نواں موازنہ,نوکیں پرتل,,,unverified
+planner,Refresh climate history for this location.,Refresh climate history for this location.,اس مقام کا موسمی ریکارڈ تازہ کریں۔,,,,,,,,unverified
+planner,Rotation results,Rotation results,فصلوں کی گردش کا موازنہ,واری دے نتیجے,ڦيرگهير جا نتيجا,د نوبت پایلې,واری دے نتیجے,وار ءِ نتیجہ,,,unverified
+planner,Run comparison,Run comparison,موازنہ شروع کریں,موازنہ کرو,ڀيٽ ڪريو,پرتله وکړئ,موازنہ کرو,برابر کن,,,unverified
+planner,Save plan,Save plan,منصوبہ محفوظ کریں,منصوبہ سانبھ لو,رٿا محفوظ ڪريو,پلان خوندي کړئ,منصوبہ محفوظ کرو,منصوبہ محفوظ کن,,,unverified
+planner,Saved result,Saved result,محفوظ نتیجہ,محفوظ نتیجہ,محفوظ نتيجو,خوندي پایله,محفوظ نتیجہ,محفوظیں نتیجہ,,,unverified
+planner,Score,Score,اسکور,نمبر,نمبر,نمرې,نمبر,نمبر,,,unverified
+planner,Soil data unavailable,Soil data unavailable,مٹی کے اعداد و شمار دستیاب نہیں,مٹی دی معلومات نئیں,مٽيءَ جي ڄاڻ ناهي,د خاورې معلومات نشته,مٹی دی معلومات کائنی,زیم ءِ معلومات نیست,,,unverified
+planner,Start season,Start season,ابتدائی موسم,شروع دا موسم,شروعاتي مند,د پیل موسم,شروع دی رت,بندات ءِ موسم,,,unverified
+planner,View saved comparison,View saved comparison,محفوظ موازنہ دیکھیں,,,,,,,,unverified
+planner,Whole-cycle water cap (mm),Whole-cycle water cap (mm),پورے دور کی پانی کی حد (ملی میٹر),,,,,,,,unverified
+planner,Compare priorities,Compare priorities,ترجیحات کا موازنہ,ترجیحات دا مقابلہ,ترجيحن جي ڀيٽ,د لومړیتوبونو پرتله,ترجیحات دا موازنہ,ترجیحات ءِ پرتله,,,unverified
+planner,Reset priorities,Reset priorities,ترجیحات بحال کریں,ترجیحات واپس رکھو,ترجيحون بحال ڪريو,لومړیتوبونه بېرته وټاکئ,ترجیحات بحال کرو,ترجیحات پدا بہ کن,,,unverified
+planner,Water fit,Water fit,پانی کی موزونیت,پانی دی مناسبت,پاڻي جي مناسبت,د اوبو مناسبوالی,پانی دی مناسبت,آپ ءِ مناسبت,,,unverified
+planner,Climate safety,Climate safety,موسمی تحفظ,موسمی بچاؤ,موسمي تحفظ,اقلیمي خوندیتوب,موسمی بچاؤ,موسم ءِ حفاظت,,,unverified
+planner,Soil health,Soil health,مٹی کی صحت,مٹی دی صحت,مٽيءَ جي صحت,د خاورې روغتیا,مٹی دی صحت,زمیں ءِ صحت,,,unverified
+planner,Land protection,Land protection,زمین کا تحفظ,زمین دی راکھی,زمين جي حفاظت,د ځمکې ساتنه,زمین دی حفاظت,زمیں ءِ حفاظت,,,unverified
+planner,Pest break,Pest break,کیڑوں کے چکر میں وقفہ,کیڑیاں دے چکر چ وقفہ,جيتن جي چڪر ۾ وقفو,د آفتونو د دورې وقفه,کیڑیاں دے چکر وچ وقفہ,کیڑگانی چکر ءَ وقفہ,,,unverified
+planner,Income potential,Income potential,ممکنہ آمدنی,ممکنہ کمائی,امڪاني آمدني,احتمالي عاید,ممکنہ کمائی,ممکنیں آمدنی,,,unverified
+planner,Insufficient data,Insufficient data,ناکافی معلومات,گھٹ معلومات,اڻپوري ڄاڻ,ناکافي معلومات,گھٹ معلومات,کمیں معلومات,,,unverified
+planner,Missing scores with positive weights,Missing scores with positive weights,منتخب ترجیحات کے اسکور نامکمل ہیں,چُنی ترجیحات دے سکور پورے نئیں,چونڊيل ترجيحن جا اسڪور اڻپورا آهن,د ټاکلو لومړیتوبونو نمرې نیمګړې دي,چُݨیاں ترجیحات دے سکور ادھورے ہن,چنڈگیں ترجیحات ءِ اسکور ناکامل انت,,,unverified
+planner,Regional soil carbon benchmarks unavailable,Regional soil carbon benchmarks unavailable,مقامی مٹی کے کاربن کا معیار دستیاب نہیں,مقامی مٹی دے کاربن دا معیار نئیں لبھیا,مقامي مٽيءَ جي ڪاربان جو معيار موجود ناهي,د ځايي خاورې د کاربن معیار نشته,مقامی مٹی دے کاربن دا معیار موجود کائنی,زمیں ءِ کاربن ءِ علاقائی معیار نیست,,,unverified
+planner,Set missing weights to zero,Set missing weights to zero,نامکمل اسکور کا وزن صفر کریں,ادھورے سکور دا وزن صفر کرو,اڻپورن اسڪورن جو وزن ٻڙي ڪريو,د نیمګړو نمرو وزن صفر کړئ,ادھورے سکور دا وزن صفر کرو,ناکاملیں اسکور ءِ وزن صفر بہ کن,,,unverified
+planner,Best choice,Best choice,بہترین انتخاب,سب توں چنگی چُون,بهترين چونڊ,غوره انتخاب,سبھ توں چنگی چوݨ,گیشتریں انتخاب,,,unverified
+planner,Joint leaders,Joint leaders,برابر بہترین انتخاب,برابر اگے,برابر اڳواڻ,ګډ مخکښان,برابر اڳوں,برابر پیشیں,,,unverified
+planner,Lead in points,Lead in points,پوائنٹس کی برتری,پوائنٹاں دی برتری,پوائنٽن جي برتري,د نمرو توپیر,پوائنٹاں دی برتری,پوائنٹانی برتری,,,unverified
+planner,Low confidence,Low confidence,کم اعتماد,گھٹ بھروسا,گهٽ ڀروسو,لږ باور,گھٹ بھروسہ,کمیں بھروسہ,,,unverified
+planner,Moderate confidence,Moderate confidence,درمیانہ اعتماد,درمیانہ بھروسا,وچولو ڀروسو,منځنی باور,درمیانہ بھروسہ,درمیانی بھروسہ,,,unverified
+planner,Weighted points,Weighted points,وزن کے مطابق پوائنٹس,وزن مطابق پوائنٹ,وزن موجب پوائنٽ,وزن لرونکې نمرې,وزن مطابق پوائنٹ,وزن ءِ حساب ءَ پوائنٹ,,,unverified
+planner,Advantages,Advantages,فائدے,فائدے,فائدا,ګټې,فائدے,فائدگ,,,unverified
+planner,Trade-offs,Trade-offs,کمزور پہلو,کمزور پاسے,ڪمزور پاسا,کمزورې خواوې,کمزور پاسے,کمزوریں پہلو,,,unverified
+planner,Equal contributions,Equal contributions,برابر حصہ,برابر حصہ,برابر حصو,برابرې ونډې,برابر حصہ,برابر بہر,,,unverified
+planner,Try one priority,Try one priority,صرف ایک ترجیح آزمائیں,اک ترجیح آزما کے ویکھو,هڪ ترجيح آزمايو,یو لومړیتوب وازمویئ,ہک ترجیح ازماؤ,یک ترجیح آزمایش بہ کن,,,unverified
+planner,No single better alternative on available scores,No single better alternative on available scores,دستیاب اسکور میں کوئی بہتر متبادل نہیں,ملے سکوراں تے ہور چنگی چُون نئیں,موجود اسڪورن ۾ بهتر متبادل ناهي,په شته نمرو کې غوره بدیل نشته,موجود سکوراں وچ بہتر بدل کائنی,موجودیں اسکوراں بہتر بدل نیست,,,unverified
+planner,Expected net,Expected net,متوقع خالص منافع,متوقع خالص نفع,امڪاني خالص نفعو,تمه شوې خالصه ګټه,متوقع خالص نفع,متوقع خالص نفع,,,unverified
+planner,No matching estimate,No matching estimate,اس منصوبے کا تخمینہ نہیں,ایس منصوبے دا اندازہ نئیں,هن منصوبي جو اندازو ناهي,د دې پلان اټکل نشته,ایں منصوبے دا اندازہ کائنی,اے منصوبہ ءِ تخمینہ نیست,,,unverified
+planner,Select a saved estimate,Select a saved estimate,محفوظ تخمینہ منتخب کریں,سانبھیا اندازہ چنو,محفوظ اندازو چونڊيو,خوندي اټکل وټاکئ,محفوظ اندازہ چُݨو,محفوظیں تخمینہ چنڈ بہ کن,,,unverified
+planner,Highest score,Highest score,سب سے زیادہ اسکور,سب توں وڈا سکور,سڀ کان وڏو اسڪور,تر ټولو لوړې نمرې,سبھ توں وݙا سکور,گیشتریں اسکور,,,unverified
+planner,Weighted average,Weighted average,وزنی اوسط,وزنی اوسط,وزني سراسري,وزني اوسط,وزنی اوسط,وزنی اوسط,,,unverified
+planner,Score evidence,Score evidence,اسکور کی بنیاد,سکور دی بنیاد,اسڪور جو بنياد,د نمرو بنسټ,سکور دی بنیاد,اسکور ءِ بنیاد,,,unverified
+planner,Loss,Loss,نقصان,گھاٹا,نقصان,تاوان,گھاٹا,تاوان,,,unverified
+planner,Choose a positive weight,Choose a positive weight,کوئی وزن صفر سے زیادہ رکھیں,کوئی وزن صفر توں ودھ رکھو,ڪو وزن ٻڙي کان وڌيڪ رکو,له صفره زیات وزن وټاکئ,کوئی وزن صفر کنوں ودھ رکھو,وزن صفر چہ گیش بہ کن,,,unverified
+planner,Two feasible rotations required,Two feasible rotations required,دو قابل عمل منصوبے ضروری ہیں,دو چلن والے منصوبے چاہیدے نیں,ٻه قابل عمل منصوبا گهرجن,دوه عملي پلانونه پکار دي,ٻہ ممکن منصوبے ضروری ہن,دو عملی منصوبہ لوٹ اَنت,,,unverified
+planner,Missing drought history,Missing drought history,خشک سالی کا ریکارڈ نامکمل,سوکے دا ریکارڈ ادھورا,سوڪهڙي جي ڄاڻ اڻپوري,د وچکالۍ مخینه نیمګړې ده,سوکے دا ریکارڈ ادھورا,خشک سالی ءِ ریکارڈ ناکامل,,,unverified
+planner,Missing aligned seasons,Missing aligned seasons,ہم مدت موسم نامکمل,ملدے موسم ادھورے,ملندڙ موسمون اڻپوريون,برابر فصلونه نیمګړي دي,ملدے موسم ادھورے,ہم وقتیں موسم ناکامل,,,unverified
+planner,Missing crop costs or returns,Missing crop costs or returns,فصل کی لاگت یا آمدنی نامکمل,فصل دا خرچ یا کمائی ادھوری,فصل جو خرچ يا آمدني اڻپوري,د فصل لګښت یا عاید نیمګړی دی,فصل دا خرچ یا کمائی ادھوری,کشت ءِ خرچ یا آمدنی ناکامل,,,unverified
+planner,Missing rotation,Missing rotation,گردش دستیاب نہیں,گردش موجود نئیں,گردش موجود ناهي,د فصلونو نوبت نشته,گردش کائنی,گردش نیست,,,unverified
+planner,Missing calendar,Missing calendar,تقویم دستیاب نہیں,کیلنڈر نئیں,ڪئلينڊر ناهي,کلیز نشته,کیلنڈر کائنی,کیلنڈر نیست,,,unverified
+planner,Missing family,Missing family,فصل کا خاندان نامعلوم,فصل دا ٹبر نامعلوم,فصل جو خاندان اڻڄاتل,د فصل کورنۍ ناڅرګنده ده,فصل دا ٹبر نامعلوم,کشت ءِ خاندان نامعلوم,,,unverified
+planner,Budget fit,Budget fit,حد سے مطابقت,حد نال میل,حد سان مطابقت,له حد سره سمون,حد نال میل,حد ءَ مطابقت,,,unverified
+planner,Supply,Supply,فراہمی,رسد,فراهمي,رسونه,رسد,رسد,,,unverified
+planner,Sowing year proxy,Sowing year proxy,بوائی کے سال سے تناؤ کا اندازہ,بجائی دے ورھے دا اندازہ,پوک جي سال جو اندازو,د کرلو کال اټکل,بجائی دے سال دا اندازہ,کشت ءِ سال ءِ اندازہ,,,unverified
+planner,Sequence soil score,Sequence soil score,فصلوں کی ترتیب سے مٹی کا اسکور,فصلاں دے سلسلے دا مٹی سکور,فصلن جي ترتيب موجب مٽيءَ جو اسڪور,د لړۍ د خاورې نمرې,فصلاں دی ترتیب دا مٹی سکور,کشتانی ترتیب ءِ زمیں اسکور,,,unverified
+planner,Covered months,Covered months,ڈھکے مہینے,ڈھکے مہینے,ڍڪيل مهينا,پوښلې میاشتې,ڈھکے مہینے,پوشگیں ماہ,,,unverified
+planner,Family gaps,Family gaps,ایک خاندان کے درمیان وقفے,اک ٹبر دے وچ وقفے,ساڳئي خاندان جا وقفا,د کورنۍ تر منځ واټن,ہکو ٹبر دے وچ وقفے,خاندان ءِ وقفگ,,,unverified
+planner,No soil-builder in four seasons,No soil-builder in four seasons,چار موسموں میں مٹی بہتر بنانے والی فصل نہیں,چار موسماں چ مٹی سنوارن والی فصل نئیں,چئن موسمن ۾ مٽي سڌاريندڙ فصل ناهي,څلورو فصلونو کې خاوره ښه کوونکی کښت نشته,چار موسماں وچ مٹی سنوارݨ والی فصل کائنی,چار موسم ءَ زمیں بہتر کنوکیں کشت نیست,,,unverified
+planner,Cycle water limit exceeded,Cycle water limit exceeded,مکمل دور کی پانی کی حد سے تجاوز,پورے دور دی پانی دی حد ٹپ گئی,سڄي چڪر جي پاڻي جي حد وڌي وئي,د دورې د اوبو حد اوښتی,پورے دور دی پانی دی حد ودھ گئی,دور ءِ آپ ءِ حد چہ گیش,,,unverified
+planner,Unknown soil texture,Unknown soil texture,مٹی کی ساخت نامعلوم,مٹی دی بناوٹ نامعلوم,مٽيءَ جي بناوت اڻڄاتل,د خاورې جوړښت ناڅرګند دی,مٹی دی بناوٹ نامعلوم,زمیں ءِ ساخت نامعلوم,,,unverified
+planner,Manual estimate,Manual estimate,دستی تخمینہ,ہتھ دا اندازہ,هٿرادو اندازو,لاسي اټکل,دستی اندازہ,دستی تخمینہ,,,unverified
+planner,Original search score,Original search score,اصل تلاش کا اسکور,اصل کھوج دا سکور,اصل ڳولا جو اسڪور,د اصلي لټون نمرې,اصل ڳول دا سکور,اصل تلاش ءِ اسکور,,,unverified
+planner,Original search scores stay unchanged,Original search scores stay unchanged,اصل تلاش کے اسکور برقرار رہیں گے,اصل کھوج دے سکور اوہی رہن گے,اصل ڳولا جا اسڪور ساڳيا رهندا,د اصلي لټون نمرې نه بدلېږي,اصل ڳول دے سکور اوہی رہسن,اصل تلاش ءِ اسکور بدل نہ بنت,,,unverified
+planner,Usable days,Usable days,قابل استعمال دن,ورتن جوگ دن,استعمال لائق ڏينهن,د کار وړ ورځې,ورتݨ جوڳ ݙینہہ,کارآمدیں روچ,,,unverified
+planner,Shared days through observation date,Shared days through observation date,آخری مشاہدے تک مشترک دن,آخری مشاہدے تک سانجھے دن,آخري مشاهدي تائين گڏيل ڏينهن,تر وروستۍ مشاهدې ګډې ورځې,آخری مشاہدے تائیں سانجھے ݙینہہ,آخری مشاہدہ ءَ تاں مشترکیں روچ,,,unverified
+records,Add manual price,Add manual price,قیمت خود درج کریں,اپنا بھاؤ لکھو,پنهنجو اگهه لکو,بیه ولیکئ,اپݨا بھا لکھو,بہا بنویس,,,unverified
+records,Add record,Add record,ریکارڈ شامل کریں,اندراج کرو,داخلا ڪريو,ریکارډ زیات کړئ,اندراج کرو,ریکارڈ گیش کن,,,unverified
+records,All dates,All dates,تمام تاریخیں,,,,,,,,unverified
+records,Amount (PKR),Amount (PKR),رقم (روپے),,,,,,,,unverified
+records,Changes saved,Changes saved,تبدیلیاں محفوظ ہو گئیں,,,,,,,,unverified
+records,Completed,Completed,مکمل,,,,,,,,unverified
+records,Cost,Cost,خرچ,خرچ,خرچ,لګښت,خرچ,خرچ,,,unverified
+records,Costs,Costs,اخراجات,خرچے,خرچ,لګښتونه,خرچے,خرچ,,,unverified
+records,Delete this entry?,Delete this entry?,یہ اندراج حذف کریں؟,,,,,,,,unverified
+records,Expected,Expected,متوقع,متوقع,امڪاني,تمه شوی,متوقع,امید,,,unverified
+records,Field report PDF,Field report PDF,کھیت کی رپورٹ پی ڈی ایف,کھیت دی رپورٹ PDF,ٻنيءَ جي رپورٽ PDF,د پټي راپور PDF,کھیت دی رپورٹ PDF,زمین ءِ رپورٹ PDF,,,unverified
+records,From,From,سے,,,,,,,,unverified
+records,Manual,Manual,خود درج کردہ,ہتھ نال,هٿ سان,لاسي,ہتھ نال,دست ءَ,,,unverified
+records,Manual prices,Manual prices,خود درج کردہ قیمتیں,اپنے بھاؤ,هٿ سان درج اگهه,لاسي بیې,اپݨے بھا,دست ءِ بہا,,,unverified
+records,Manual prices are unverified. No live AMIS feed.,Manual prices are unverified. No live AMIS feed.,خود درج کردہ قیمتیں غیر تصدیق شدہ ہیں۔ براہ راست AMIS ڈیٹا دستیاب نہیں۔,,,,,,,,unverified
+records,No entries yet,No entries yet,ابھی کوئی اندراج نہیں,,,,,,,,unverified
+records,Note,Note,نوٹ,نوٹ,نوٽ,یادښت,نوٹ,نوٹ,,,unverified
+records,Optimistic,Optimistic,زیادہ تخمینہ,ودھ اندازہ,وڏو اندازو,لوړ اټکل,ودھ اندازہ,گیشیں اندازہ,,,unverified
+records,Pessimistic,Pessimistic,کم تخمینہ,گھٹ اندازہ,گهٽ اندازو,ټیټ اټکل,گھٹ اندازہ,کمیں اندازہ,,,unverified
+records,Price,Price,قیمت,بھاؤ,اگهه,بیه,بھاؤ,بہا,,,unverified
+records,Profit,Profit,منافع,منافع,نفعو,ګټه,منافع,گٹ,,,unverified
+records,Profit estimator,Profit estimator,منافع کا تخمینہ,منافع دا اندازہ,نفعي جو اندازو,د ګټې اټکل,منافع دا اندازہ,گٹ ءِ اندازہ,,,unverified
+records,Profit uses only recorded sales minus costs for these dates. Entries are self-reported.,Profit uses only recorded sales minus costs for these dates. Entries are self-reported.,منافع ان تاریخوں کی درج شدہ فروخت سے اخراجات منہا کر کے نکالا گیا ہے۔ ڈیٹا آپ نے درج کیا ہے۔,,,,,,,,unverified
+records,Recorded sales,Recorded sales,درج شدہ فروخت,,,,,,,,unverified
+records,Sale,Sale,فروخت,وِکری,وڪرو,پلور,وِکری,بہا,,,unverified
+records,Sales,Sales,فروخت,وِکری,وڪرو,پلور,وِکری,بہا,,,unverified
+records,Saved estimates,Saved estimates,محفوظ تخمینے,محفوظ اندازے,محفوظ اندازا,خوندي اټکلونه,محفوظ اندازے,محفوظیں اندازہ,,,unverified
+records,Task,Task,کام,کم,ڪم,کار,کم,کار,,,unverified
+records,"This is an estimate, not a guarantee. Actual prices, yields and costs vary. Confirm with a local expert.","This is an estimate, not a guarantee. Actual prices, yields and costs vary. Confirm with a local expert.",یہ تخمینہ ہے، ضمانت نہیں۔ اصل قیمت، پیداوار اور لاگت مختلف ہو سکتی ہے۔ مقامی ماہر سے تصدیق کریں۔,ایہ اندازہ اے، ضمانت نئیں۔ بھاؤ، پیداوار تے خرچے بدل سکدے نیں۔ مقامی ماہر نال صلاح کرو۔,هي اندازو آهي، ضمانت ناهي. اگهه، پيداوار ۽ خرچ بدلجن ٿا. مقامي ماهر سان صلاح ڪريو.,دا اټکل دی، تضمین نه دی. بیې، حاصل او لګښتونه بدلېږي. له ځایي متخصص سره مشوره وکړئ.,ایہ اندازہ ہے، ضمانت کائنی۔ بھا، پیداوار تے خرچ بدل سڳدن۔ مقامی ماہر نال صلاح کرو۔,اے اندازہ انت، ضمانت نہ انت۔ بہا، پیداوار ءُ خرچ بدل بنت۔ مقامی ماہر ءَ گوں مشورہ کن۔,,,unverified
+records,Through,Through,تک,,,,,,,,unverified
+records,Type,Type,قسم,,,,,,,,unverified
+records,Unit,Unit,اکائی,,,,,,,,unverified
+records,Yield,Yield,پیداوار,پیداوار,پيداوار,حاصل,پیداوار,پیداوار,,,unverified
+records,Your field sales through,Your field sales through,اس تاریخ تک کھیت کی فروخت,,,,,,,,unverified
+report,A dash marks an absent or expired layer. No values were imputed.,A dash marks an absent or expired layer. No values were imputed.,لکیر گم شدہ یا پرانی تہہ کی علامت ہے۔ اندازے نہیں لگائے گئے۔,لکیر دا مطلب تہہ غائب یا پرانی اے۔ کوئی اندازہ نئیں لایا۔,ليڪ معنيٰ تهه غائب يا پراڻو آهي۔ اندازو نه لڳايو ويو۔,کرښه ورکه یا زړه طبقه ښيي۔ اټکل نه دی شوی۔,لکیر یعنی تہہ کائنی یا پراݨی اے۔ اندازہ کائنی لایا۔,لکیر یعنی تہہ نیست یا کوہن انت۔ اندازگ نہ بوت۔,,,unverified
+report,A dash means unavailable. Confirm with a local agricultural expert.,A dash means unavailable. Confirm with a local agricultural expert.,لکیر کا مطلب معلومات دستیاب نہیں۔ مقامی زرعی ماہر سے تصدیق کریں۔,لکیر دا مطلب معلومات نئیں۔ مقامی زرعی ماہر توں پکا کرو۔,ليڪ جو مطلب ڄاڻ موجود ناهي۔ مقامي زرعي ماهر کان پڪ ڪريو۔,کرښه د معلوماتو نشتوالی ښيي۔ له ځايي کرنیز کارپوه سره یې تایید کړئ۔,لکیر دا مطلب ڄاڻ کائنی۔ مقامی زرعی ماہر توں پکا کرو۔,لکیر یعنی مالومات نیست۔ مقامی زرعی ماہر ءَ پرسان بکن۔,,,unverified
+report,Annual rain,Annual rain,سالانہ بارش,سال دا مینہ,ساليانو مينهن,کلنی باران,سال دی بارش,سال ءِ باران,,,unverified
+report,Annual solar energy,Annual solar energy,سالانہ شمسی توانائی,سال دی شمسی توانائی,سالياني شمسي توانائي,کلنۍ لمریزه انرژي,سال دی شمسی توانائی,سال ءِ روچ ءِ توانائی,,,unverified
+report,Archive retrieved · UTC,Archive retrieved · UTC,ریکارڈ کا حصول,ریکارڈ لیا · UTC,رڪارڊ ورتو · UTC,ثبت ترلاسه شو · UTC,ریکارڈ گھدا · UTC,ریکارڈ گپت · UTC,,,unverified
+report,Area,Area,رقبہ,رقبہ,ايراضي,مساحت,رقبہ,زمین ءِ گیش,,,unverified
+report,Area and climate change,Area and climate change,رقبہ اور موسمی تبدیلی,رقبہ تے موسم دی تبدیلی,ايراضي ۽ موسمي تبديلي,مساحت او اقلیمي بدلون,رقبہ تے موسم دی تبدیلی,رقبہ و موسم ءِ بدلی,,,unverified
+report,BFS · scored sequences,BFS · scored sequences,جانچے گئے سلسلے,BFS · نمبر والیاں ترتیباں,BFS · انگ ڏنل ترتيبون,BFS · نمره لرونکي ترتیبونه,BFS · نمبر والیاں ترتیباں,BFS · نمبر داریں ترتیب,,,unverified
+report,Break-even,Break-even,نہ نفع نہ نقصان,نفع نقصان برابر,نفعو نقصان برابر,ګټه او تاوان برابر,نفع نقصان برابر,سود و زیان برابر,,,unverified
+report,Bulk density · mass per volume,Bulk density · mass per volume,کثافت · فی حجم وزن,مٹی دی کثافت · فی حجم وزن,گهاٽائي · في مقدار وزن,کثافت · پر حجم کتله,مٹی دی کثافت · فی حجم وزن,گل ءِ کثافت · فی حجم وزن,,,unverified
+report,Catalog demand,Catalog demand,پانی کی ضرورت,جدول دی لوڑ,فهرست جي گهرج,د کتلاګ اړتیا,جدول دی لوڑ,فہرست ءِ لوٹ,,,unverified
+report,Choose Save as PDF in Print. A dash means unavailable. Verify with a local agricultural expert.,Choose Save as PDF in Print. A dash means unavailable. Verify with a local agricultural expert.,پرنٹ میں پی ڈی ایف محفوظ کریں۔ لکیر کا مطلب معلومات دستیاب نہیں۔ مقامی زرعی ماہر سے تصدیق کریں۔,پرنٹ وچ PDF محفوظ کرو چنو۔ لکیر دا مطلب معلومات نئیں۔ مقامی زرعی ماہر توں پکا کرو۔,پرنٽ ۾ PDF محفوظ ڪريو چونڊيو۔ ليڪ معنيٰ ڄاڻ ناهي۔ مقامي زرعي ماهر کان پڪ ڪريو۔,په چاپ کې PDF ساتل وټاکئ۔ کرښه د معلوماتو نشتوالی ښيي۔ له ځايي کرنیز کارپوه سره یې تایید کړئ۔,پرنٹ وچ PDF محفوظ کرو چُݨو۔ لکیر یعنی ڄاڻ کائنی۔ مقامی زرعی ماہر توں پکا کرو۔,پرنٹ ءَ PDF محفوظ بکن۔ لکیر یعنی مالومات نیست۔ مقامی زرعی ماہر ءَ پرسان بکن۔,,,unverified
+report,Choose a crop,Choose a crop,فصل منتخب کریں,فصل چنو,فصل چونڊيو,فصل وټاکئ,فصل چُݨو,کشت گچین کن,,,unverified
+report,Clay · fine particles,Clay · fine particles,چکنی مٹی · باریک ذرات,چکنی مٹی · باریک ذرے,چيڪي مٽي · سنها ذرڙا,خټه · نرۍ ذرې,چکنی مٹی · باریک ذرے,گل · باریکیں ذرہ,,,unverified
+report,Climate fit,Climate fit,موسمی موزونیت,موسمی موزونیت,موسم جي مناسبت,اقلیمي مناسبت,موسمی موزونیت,موسم ءِ موزونیت,,,unverified
+report,Climate fit · 100 minus mean stage risk (%),Climate fit · 100 minus mean stage risk (%),موسمی موزونیت · سو منفی مراحل کا اوسط خطرہ,موسمی موزونیت · سو وچوں اوسط خطرہ گھٹاؤ,مناسبت · سؤ مان سراسري خطرو گھٽايو,مناسبت · له سلو د منځني خطر کمښت,موسمی موزونیت · سو وچوں اوسط خطرہ گھٹاؤ,موزونیت · سد ءَ چہ اوسط خطرہ کم کن,,,unverified
+report,Climate history & similar seasons,Climate history & similar seasons,موسمی تاریخ اور ملتے جلتے موسم,موسم دی تاریخ تے ملدے موسم,موسم جي تاريخ ۽ ملندڙ موسمون,د اقلیم تاریخ او ورته موسمونه,موسم دی تاریخ تے رلدے موسم,موسم ءِ تاریخ ءُ ہم رنگیں موسم,,,unverified
+report,Coarse fragments · gravel volume,Coarse fragments · gravel volume,کنکریوں کا حجمی تناسب,موٹے ذرے · بجری دا حجم,ٿلها ذرڙا · بجري جو مقدار,غټې ذرې · د جغل حجم,وݙے ذرے · بجری دا حجم,مزنین ذرہ · بجری ءِ حجم,,,unverified
+report,Complete calendar years,Complete calendar years,مکمل سال,پورے سال,پورا سال,بشپړ کلونه,پورے سال,پُریں سال,,,unverified
+report,Confirm these results with a local agricultural expert.,Confirm these results with a local agricultural expert.,ان نتائج کو مقامی زرعی ماہر سے ضرور جانچیں۔,مقامی کھیتی ماہر نال صلاح کرو۔,مقامي زرعي ماهر سان صلاح ڪريو.,له ځایي کرنیز متخصص سره مشوره وکړئ.,مقامی زرعی ماہر نال صلاح کرو۔,مقامی زرعی ماہر ءَ گوں مشورہ کن۔,,,unverified
+report,Coordinates,Coordinates,مقام,مقامی نقاط,هنڌ جا انگ,همغږي,مقامی نقطے,جاگہ ءِ نقطہ,,,unverified
+report,Copy this link now,Copy this link now,ابھی رابطہ نقل کریں,ہن ایہہ لنک نقل کرو,هاڻي هي لنڪ نقل ڪريو,دا تړونی اوس کاپي کړئ,ہݨ ایہ لنک نقل کرو,نوں اے لنک کاپی بکن,,,unverified
+report,Create read-only link,Create read-only link,صرف دیکھنے کا رابطہ بنائیں,صرف پڑھنے دا لنک بناؤ,رڳو پڙهڻ لاءِ لنڪ ٺاهيو,یوازې د لوستلو لینک جوړ کړئ,صرف پڑھݨ دا لنک بݨاؤ,بس وانگ ءِ لنک جوڑ کن,,,unverified
+report,Crop outlook,Crop outlook,فصل کا جائزہ,فصل دا جائزہ,فصل جو جائزو,د فصل ارزونه,فصل دا جائزہ,کشت ءِ حال,,,unverified
+report,Crop season,Crop season,فصل کا موسم,فصل دا موسم,فصل جي موسم,د فصل موسم,فصل دا موسم,کشت ءِ موسم,,,unverified
+report,Crop suitability · climate only,Crop suitability · climate only,فصل کی موزونیت · صرف موسم,فصل دی موزونیت · صرف موسم,فصل جي مناسبت · رڳو موسم,د فصل مناسبت · یوازې اقلیم,فصل دی موزونیت · صرف موسم,کشت ءِ موزونیت · بس موسم,,,unverified
+report,Crop-specific soil limits not verified. Confirm with a soil test.,Crop-specific soil limits not verified. Confirm with a soil test.,فصل کی مخصوص حدود دستیاب نہیں۔ مٹی کا ٹیسٹ کرائیں۔,فصل لئی مٹی دیاں حداں پکی نئیں۔ مٹی دا ٹیسٹ کراؤ۔,فصل لاءِ مٽي جون حدون پڪ ناهن۔ مٽي جي جاچ ڪرايو۔,د فصل د خاورې حدونه تایید نه دي۔ خاوره وازمویئ۔,فصل کیتے مٹی دیاں حداں پکیاں کائنی۔ مٹی دا ٹیسٹ کراؤ۔,کشت ءِ گل ءِ حد پدّر نہ انت۔ گل ءِ ٹیسٹ بکن۔,,,unverified
+report,Current crops,Current crops,موجودہ فصلیں,موجودہ فصلاں,موجوده فصل,اوسني فصلونه,ہݨ دیاں فصلاں,نوں ءِ کشت,,,unverified
+report,Days above 35°C,Days above 35°C,۳۵ ڈگری سے گرم دن,35°C توں اُتے دن,35°C کان مٿي ڏينهن,تر 35°C پورته ورځې,35°C توں اُتے ݙینہ,35°C ءَ سرتر روچ,,,unverified
+report,Days at or below 0°C,Days at or below 0°C,صفر یا کم درجہ حرارت,0°C یا تھلے دن,0°C يا گهٽ ڏينهن,0°C یا ټیټې ورځې,0°C یا تلے ݙینہ,0°C یا کمتر روچ,,,unverified
+report,Depth order,Depth order,گہرائی کی ترتیب,ڈونگھ دی ترتیب,اونهائي جي ترتيب,د ژوروالي ترتیب,ڈونگھ دی ترتیب,گہرائی ءِ ترتیب,,,unverified
+report,Drought is historical,Drought is historical,خشک سالی کا خطرہ تاریخی ہے,سوکا پچھلا ریکارڈ اے,ڏڪار تاريخي آهي,وچکالي تاریخي ده,سوکا پچھلا ریکارڈ ہے,ہشکی پیشی ریکارڈ انت,,,unverified
+report,Each plan maximizes its own priority. Check the sequence for your chosen crop.,Each plan maximizes its own priority. Check the sequence for your chosen crop.,ہر منصوبہ اپنی ترجیح کے مطابق ہے۔ منتخب فصل کی شمولیت دیکھیں۔,ہر منصوبہ اپنی ترجیح ودھاؤندا اے۔ چنی فصل دی ترتیب ویکھو۔,هر رٿ پنهنجي ترجيح وڌائي ٿي۔ چونڊيل فصل جي ترتيب ڏسو۔,هر پلان خپل لومړیتوب زیاتوي۔ د ټاکلي فصل ترتیب وګورئ۔,ہر منصوبہ اپݨی ترجیح ودھیندا اے۔ چُݨی فصل دی ترتیب ݙیکھو۔,ہر منصوبہ وتی ترجیح ءَ گیش کنت۔ گچین کشت ءِ ترتیب بچار۔,,,unverified
+report,Estimated depletion,Estimated depletion,پانی کی تخمینی کمی,اندازے نال کمی,اندازي موجب کوٽ,اټکلی کمښت,اندازے نال کمی,اندازہ ءِ کمی,,,unverified
+report,Estimated profit,Estimated profit,متوقع منافع,اندازے دا منافع,اندازي وارو نفعو,اټکلي ګټه,اندازے دا نفع,اندازگ ءِ سود,,,unverified
+report,Export as PDF,Export as PDF,پی ڈی ایف محفوظ کریں,PDF محفوظ کرو,PDF محفوظ ڪريو,PDF خوندي کړئ,PDF محفوظ کرو,PDF محفوظ کن,,,unverified
+report,Field Intelligence Report,Field Intelligence Report,کھیت کی تجزیاتی رپورٹ,کھیت دی تجزیاتی رپورٹ,ٻنيءَ جي تجزياتي رپورٽ,د پټي تحلیلي راپور,کھیت دی تجزیاتی رپورٹ,زمین ءِ تجزیاتی رپورٹ,,,unverified
+report,Field summary,Field summary,کھیت کا خلاصہ,کھیت دا خلاصہ,ٻنيءَ جو خلاصو,د پټي لنډیز,کھیت دا خلاصہ,زمین ءِ خلاصہ,,,unverified
+report,Forecast limitation,Forecast limitation,پیش گوئی کی حد,پیش گوئی دی حد,اڳڪٿي جي حد,د وړاندوینې حد,پیش گوئی دی حد,پیش بینی ءِ حد,,,unverified
+report,Forecast retrieved,Forecast retrieved,پیش گوئی کا حصول,پیش گوئی ملی,اڳڪٿي ملي,وړاندوینه ترلاسه شوه,پیش گوئی ملی,پیش بینی رست,,,unverified
+report,Four-year demand,Four-year demand,چار سال کی ضرورت,چار سال دی لوڑ,چئن سالن جي گهرج,د څلورو کلونو اړتیا,چار سال دی لوڑ,چار سال ءِ لوٹ,,,unverified
+report,Full field report in Crop Guide,Full field report in Crop Guide,فصل گائیڈ میں مکمل رپورٹ,فصلاں دی رہنمائی وچ پوری رپورٹ,فصلن جي رهنمائي ۾ پوري رپورٽ,په لارښود کې بشپړ راپور,فصلاں دی رہنمائی وچ پوری رپورٹ,کشت ءِ رہشونی ءَ پُریں رپورٹ,,,unverified
+report,GA · gap to exhaustive best,GA · gap to exhaustive best,بہترین نتیجے سے فرق,GA · سب توں چنگے نال فرق,GA · بهترين کان فرق,GA · له غوره سره توپیر,GA · ساریاں توں چنگے نال فرق,GA · بہترین ءِ فرق,,,unverified
+report,Growing months,Growing months,نشوونما کے مہینے,وادھے دے مہینے,واڌ جا مهينا,د ودې میاشتې,وادھے دے مہینے,رُست ءِ ماہ,,,unverified
+report,Heap · best objective,Heap · best objective,بہترین مقصد کا اسکور,Heap · بہترین مقصد,Heap · بهترين مقصد,Heap · غوره موخه,Heap · بہترین مقصد,Heap · بہترین مقصد,,,unverified
+report,Heat / frost / drought tolerance,Heat / frost / drought tolerance,گرمی، پالا اور خشک سالی کی برداشت,گرمی، کورا تے سوکا برداشت,گرمي، پارو ۽ ڏڪار جي سهپ,د تودوخې، یخ او وچکالۍ زغم,گرمی، کورا تے سوکا برداشت,گرمی، یخ ءُ ہشکی ءِ برداشت,,,unverified
+report,Historical flags,Historical flags,تاریخی خطرات,پچھلیاں نشانیاں,اڳيون نشانيون,تاریخي نښې,پچھلیاں نشانیاں,پیشی نشان,,,unverified
+report,Historical flags · drought is historical,Historical flags · drought is historical,تاریخی خطرات · خشک سالی تاریخی ہے,پچھلیاں نشانیاں · سوکا تاریخی اے,اڳيون نشانيون · ڏڪار تاريخي آهي,تاریخي نښې · وچکالي تاریخي ده,پچھلیاں نشانیاں · سوکا تاریخی ہے,پیشی نشان · ہشکی پیشی انت,,,unverified
+report,Incomplete year,Incomplete year,نامکمل سال,ادھورا سال,اڻپورو سال,نیمګړی کال,ادھورا سال,ناتمام سال,,,unverified
+report,K-Means separation,K-Means separation,گروہوں کی تفریق,K-Means وکھراوا,K-Means جدائي,د K-Means بېلوالی,K-Means وکھریوا,K-Means جدائی,,,unverified
+report,KNN · observed through,KNN · observed through,مشاہدے کی آخری تاریخ,KNN · ایتھوں تک مشاہدہ,KNN · هتي تائين مشاهدو,KNN · تر دې مشاهدې,KNN · اتھاں تائیں مشاہدہ,KNN · مشاہدہ تاں,,,unverified
+report,Last decade mean minus first,Last decade mean minus first,آخری دہائی کا اوسط منفی پہلی دہائی,آخری دس سالاں دی اوسط منفی پہلے دس دی,آخري ڏهاڪي جو سراسري ڪاٽو پهريون,د وروستۍ لسیزې اوسط منفي لومړی,آخری ݙہہ سالاں دی اوسط منفی پہلے ݙہہ دی,آخری دہ سال ءِ اوسط منفی اولی,,,unverified
+report,"Link expired, revoked or unavailable.","Link expired, revoked or unavailable.",رابطہ ختم ہو گیا یا دستیاب نہیں۔,لنک مک گیا، ہٹایا یا دستیاب نئیں۔,لنڪ ختم، رد يا موجود ناهي۔,تړونی پای ته رسېدلی، لغوه شوی یا نشته۔,لنک مُک ڳیا، ہٹایا یا موجود کائنی۔,لنک خلاص، رد یا دسترس ءَ نیست۔,,,unverified
+report,Longest dry spell per year · rain below 1 mm,Longest dry spell per year · rain below 1 mm,سالانہ طویل ترین خشک دورانیہ,سال دا سب توں لمّا سوکا · مینہ 1 mm توں گھٹ,سال جي ڊگهي خشڪي · مينهن 1 mm کان گهٽ,د کال اوږده وچکالي · باران تر 1 mm کم,سال دا لمبا سوکا · مینہ 1 mm توں گھٹ,سال ءِ دراجیں خشکی · وارش 1 mm ءَ کم,,,unverified
+report,Low / expected / high per acre,Low / expected / high per acre,فی ایکڑ کم، متوقع، زیادہ,فی ایکڑ گھٹ / متوقع / ودھ,في ايڪڙ گهٽ / امڪاني / وڌ,پر ایکړ ټیټ / تمه / لوړ,فی ایکڑ گھٹ / متوقع / ودھ,فی ایکڑ کم / متوقع / باز,,,unverified
+report,Low · manual assumptions,Low · manual assumptions,کم اعتماد، ذاتی مفروضے,گھٹ · دستی اندازے,گهٽ · هٿ سان اندازا,ټیټ · لاسي اټکلونه,گھٹ · دستی اندازے,کم · دستی اندازگ,,,unverified
+report,Lowest variable coverage,Lowest variable coverage,کم ترین موسمی کوریج,سب توں گھٹ دستیابی,گهٽ ۾ گهٽ موجودگي,لږ تر لږه پوښښ,سب توں گھٹ دستیابی,کم ترین دستیابی,,,unverified
+report,Mean temperature,Mean temperature,اوسط درجہ حرارت,اوسط درجہ حرارت,سراسري گرمي پد,منځنۍ تودوخه,اوسط درجہ حرارت,گرمی ءِ اوسط,,,unverified
+report,Missing tree inputs,Missing tree inputs,نامکمل معلومات,درخت دی نامکمل معلومات,وڻ جي اڻپوري ڄاڻ,د ونې نیمګړي معلومات,درخت دی اڻ پوری ڄاڻ,درخت ءِ ناکامل مالومات,,,unverified
+report,Month,Month,مہینہ,مہینہ,مهينو,میاشت,مہینہ,ماہ,,,unverified
+report,Next steps,Next steps,اگلے اقدامات,اگلے قدم,ايندڙ قدم,راتلونکي ګامونه,اڳلے قدم,دومی گام,,,unverified
+report,Only sensitive stages count. This is not a yield estimate.,Only sensitive stages count. This is not a yield estimate.,صرف حساس مراحل شامل ہیں۔ یہ پیداوار کا تخمینہ نہیں۔,صرف حساس مرحلے گنے نیں۔ ایہہ پیداوار دا اندازہ نئیں۔,رڳو حساس مرحلا ڳڻيا آهن۔ هي پيداوار جو اندازو ناهي۔,یوازې حساس پړاوونه شمېرل کېږي۔ دا د حاصل اټکل نه دی۔,صرف حساس مرحلے ڳݨے ہن۔ ایہ پیداوار دا اندازہ کائنی۔,بس حساسیں مرحلہ شمار بنت۔ اے پیداوار ءِ اندازگ نہ انت۔,,,unverified
+report,Open-Meteo · current forecast,Open-Meteo · current forecast,موجودہ پیش گوئی,Open-Meteo · ہن دا موسم,Open-Meteo · هاڻوڪي اڳڪٿي,Open-Meteo · اوسنۍ وړاندوینه,Open-Meteo · ہݨ دی پیش گوئی,Open-Meteo · نوں ءِ پیش بینی,,,unverified
+report,Organic carbon · stored carbon,Organic carbon · stored carbon,نامیاتی کاربن · ذخیرہ شدہ کاربن,نامیاتی کاربن · جمع کاربن,نامياتي ڪاربان · گڏ ٿيل ڪاربان,عضوي کاربن · زېرمه شوی کاربن,نامیاتی کاربن · جمع تھیا کاربن,نامیاتی کاربن · جمع بوتگیں کاربن,,,unverified
+report,Private estimate in PDF only,Private estimate in PDF only,صرف ذاتی پی ڈی ایف میں تخمینہ,نجی اندازہ صرف PDF وچ,ذاتي اندازو رڳو PDF ۾,شخصي اټکل یوازې په PDF کې,ذاتی اندازہ صرف PDF وچ,ذاتی اندازگ بس PDF ءَ,,,unverified
+report,"Private estimate · verify locally. Actual yields, costs and prices vary.","Private estimate · verify locally. Actual yields, costs and prices vary.",نجی تخمینہ، مقامی تصدیق کریں۔ پیداوار، لاگت اور قیمت مختلف ہو سکتی ہے۔,نجی اندازہ · مقامی تصدیق کرو۔ پیداوار، خرچ تے بھاؤ بدل سکدے نیں۔,ذاتي اندازو · مقامي پڪ ڪريو۔ پيداوار، خرچ ۽ اگهه بدلجن ٿا۔,شخصي اټکل · ځايي تایید وکړئ۔ حاصل، لګښت او بیې بدلېږي۔,ذاتی اندازہ · مقامی تصدیق کرو۔ پیداوار، خرچ تے بھا بدل سڳدن۔,ذاتی اندازگ · مقامی تصدیق بکن۔ پیداوار، خرچ و نرخ بدل بنت۔,,,unverified
+report,Profit / water / soil weights,Profit / water / soil weights,منافع، پانی، زمین کے وزن,منافع / پانی / مٹی دے وزن,نفعي / پاڻي / مٽي جا وزن,د ګټې / اوبو / خاورې وزنونه,نفع / پاݨی / مٹی دے وزن,سود / آپ / گل ءِ وزن,,,unverified
+report,Rain and reference ET are not an irrigation prescription.,Rain and reference ET are not an irrigation prescription.,بارش اور تبخیر آبپاشی کی ہدایت نہیں۔,مینہ تے ET آبپاشی دی ہدایت نئیں۔,مينهن ۽ ET آبپاشي جي هدايت ناهن۔,باران او ET د اوبو لګولو لارښوونه نه ده۔,مینہ تے ET آبپاشی دا حکم کائنی۔,وارش و ET آپ دئیگ ءِ حکم نہ انت۔,,,unverified
+report,Read-only · expires,Read-only · expires,صرف مطالعہ · اختتام,صرف پڑھو · میعاد,رڳو پڙهو · مدو,یوازې لوستل · پای,صرف پڑھو · میعاد,بس وانگ · میعاد,,,unverified
+report,Reference ET₀,Reference ET₀,حوالہ جاتی تبخیر,حوالہ ET₀,حوالہ ET₀,مرجع ET₀,حوالہ ET₀,حوالہ ET₀,,,unverified
+report,Refresh missing climate data before comparing crops.,Refresh missing climate data before comparing crops.,فصلوں کے موازنے سے پہلے موسمی معلومات مکمل کریں۔,فصلاں دے مقابلے توں پہلاں موسم دی نامکمل معلومات تازہ کرو۔,فصلن جي ڀيٽ کان اڳ اڻپوري موسمي ڄاڻ تازي ڪريو۔,له پرتله مخکې ورک اقلیمي معلومات تازه کړئ۔,فصلاں دے مقابلے توں پہلے موسم دی اڻ پوری ڄاڻ تازہ کرو۔,کشت ءِ پرتل ءَ پیش موسم ءِ کمیں مالومات نوک بکن۔,,,unverified
+report,Report crop,Report crop,رپورٹ کی فصل,رپورٹ دی فصل,رپورٽ جو فصل,د راپور فصل,رپورٹ دی فصل,رپورٹ ءِ کشت,,,unverified
+report,Review the highest stage risk before planting.,Review the highest stage risk before planting.,کاشت سے پہلے سب سے زیادہ خطرے والا مرحلہ دیکھیں۔,بیجن توں پہلاں وڈا خطرہ ویکھو۔,پوک کان اڳ وڏو خطرو ڏسو.,له کرلو مخکې تر ټولو لوی خطر وګورئ.,بیجݨ توں پہلے وݙا خطرہ ݙیکھو۔,کشت ءَ پیش گیشتریں خطرہ بہ چار۔,,,unverified
+report,Revoke,Revoke,منسوخ کریں,واپس لو,واپس وٺو,لغوه کړئ,واپس گھنو,پس بگیر,,,unverified
+report,Risks & tree decisions,Risks & tree decisions,خطرات اور فیصلوں کی وجہ,خطرے تے درخت دے فیصلے,خطرا ۽ وڻ جا فيصلا,خطرونه او د ونې پرېکړې,خطرے تے درخت دے فیصلے,خطرہ ءُ درچک ءِ فیصلہ,,,unverified
+report,Rotation choices,Rotation choices,فصلوں کی گردش,واری دیاں چوناں,ڦيرگهير جون چونڊون,د نوبت ټاکنې,واری دیاں چوݨاں,وار ءِ گچین,,,unverified
+report,Rotation starts,Rotation starts,گردش کا آغاز,واری دا شروع,ڦيرگهير جي شروعات,د نوبت پیل,واری دا شروع,وار ءِ بندات,,,unverified
+report,Run a comparison for this field to see its report,Run a comparison for this field to see its report,رپورٹ کے لیے اس کھیت کا موازنہ کریں,رپورٹ لئی کھیت دا موازنہ کرو,رپورٽ لاءِ ٻنيءَ جي ڀيٽ ڪريو,د راپور لپاره پرتله وکړئ,رپورٹ کیتے موازنہ کرو,رپورٹ ءِ واستہ موازنہ کن,,,unverified
+report,Sand · coarse particles,Sand · coarse particles,ریت · موٹے ذرات,ریت · موٹے ذرے,واري · ٿلها ذرڙا,شګه · غټې ذرې,ریت · وݙے ذرے,ریگ · مزنین ذرہ,,,unverified
+report,Seasonal water & irrigation,Seasonal water & irrigation,موسمی پانی اور آبپاشی,موسمی پانی تے آبپاشی,موسمي پاڻي ۽ آبپاشي,موسمي اوبه او اوبولګول,موسمی پاݨی تے آبپاشی,موسم ءِ آپ ءُ آبپاشی,,,unverified
+report,Selected crop,Selected crop,منتخب فصل,چُنی فصل,چونڊيل فصل,ټاکل شوی فصل,چُݨی فصل,گچین کتگیں کشت,,,unverified
+report,Selected crop appearances,Selected crop appearances,منتخب فصل کی تعداد,چُنی فصل دیاں واریاں,چونڊيل فصل جا ڀيرا,د ټاکلي فصل شمېر,چُݨی فصل دیاں واریاں,گچین کتگیں کشت ءِ وار,,,unverified
+report,Sensitivity / price date / cost date,Sensitivity / price date / cost date,حساسیت، قیمت اور لاگت کی تاریخ,حساسیت / بھاؤ دی تاریخ / خرچ دی تاریخ,حساسيت / اگهه جي تاريخ / خرچ جي تاريخ,حساسیت / د بیې نېټه / د لګښت نېټه,حساسیت / بھا دی تاریخ / خرچ دی تاریخ,حساسیت / نرخ ءِ تاریخ / خرچ ءِ تاریخ,,,unverified
+report,Share link,Share link,رابطہ شیئر کریں,لنک ونڈو,لنڪ ونڊيو,لینک شریک کړئ,لنک ونڈو,لنک بہر کن,,,unverified
+report,Shared priorities · comparison score,Shared priorities · comparison score,مشترکہ ترجیحات کا اسکور,سانجھیاں ترجیحاں · مقابلے دے نمبر,گڏيل ترجيحون · ڀيٽ جا انگ,ګډ لومړیتوبونه · د پرتلې نمرې,سانجھیاں ترجیحاں · مقابلے دے نمبر,شریکیں ترجیح · پرتل ءِ نمبر,,,unverified
+report,Silt · medium particles,Silt · medium particles,گاد · درمیانے ذرات,گاد · درمیانے ذرے,لٽ · وچولا ذرڙا,لای · منځنۍ ذرې,گاد · درمیانے ذرے,لای · میانگین ذرہ,,,unverified
+report,Similar seasons,Similar seasons,مماثل موسم,ملدے موسم,ملندڙ موسمون,ورته موسمونه,رلدے موسم,ہم رنگیں موسم,,,unverified
+report,Soil by depth,Soil by depth,گہرائی کے لحاظ سے مٹی,ڈونگھ نال مٹی,اونهائي موجب مٽي,د ژورتیا له مخې خاوره,ڈونگھ دے حساب نال مٹی,گہرائی ءِ حساب ءَ زیم,,,unverified
+report,Soil data unavailable. Obtain a local soil test.,Soil data unavailable. Obtain a local soil test.,مٹی کی معلومات دستیاب نہیں۔ مقامی جانچ کرائیں۔,مٹی دی معلومات نئیں۔ مٹی پرکھاؤ۔,مٽيءَ جي ڄاڻ ناهي. مٽي جاچايو.,د خاورې معلومات نشته. خاوره وازمویئ.,مٹی دی معلومات کائنی۔ مٹی پرکھاؤ۔,زیم ءِ معلومات نیست۔ زیم ءَ آزمایش کن۔,,,unverified
+report,Temperature evidence uses heat and frost exposure. No verified optimum temperature range.,Temperature evidence uses heat and frost exposure. No verified optimum temperature range.,درجہ حرارت کا جائزہ گرمی اور پالے کی بنیاد پر ہے۔ مثالی حد کی تصدیق نہیں ہوئی۔,گرمی تے کورے دا ریکارڈ اے۔ بہترین درجہ حرارت پکا نئیں۔,گرمي ۽ پاري جو رڪارڊ آهي۔ بهترين گرمي پد پڪو ناهي۔,د ګرمۍ او کنګل ریکارډ شته۔ غوره تودوخه تایید نه ده۔,گرمی تے کورے دا ریکارڈ اے۔ بہترین درجہ حرارت پکا کائنی۔,گرمی و سردی ءِ ریکارڈ انت۔ بہترین درجہ حرارت پدّر نہ انت۔,,,unverified
+report,Today · Open-Meteo + field log,Today · Open-Meteo + field log,آج · موسم اور کھیت کا ریکارڈ,اج · Open-Meteo تے کھیت دا ریکارڈ,اڄ · Open-Meteo ۽ ٻني جو رڪارڊ,نن · Open-Meteo او د پټي ثبت,اڄ · Open-Meteo تے کھیت دا ریکارڈ,مرچی · Open-Meteo و زمین ءِ ریکارڈ,,,unverified
+report,Total nitrogen · not plant availability,Total nitrogen · not plant availability,کل نائٹروجن · فصل کو دستیابی نہیں,کل نائٹروجن · بوٹے نوں ملن والی نئیں,ڪل نائٽروجن · ٻوٽي لاءِ موجود مقدار ناهي,ټول نایتروجن · د بوټي د لاسرسي اندازه نه ده,کل نائٹروجن · ٻوٹے کوں ملݨ والی کائنی,کل نائٹروجن · بوٹگ ءِ دسترس ءِ مقدار نہ انت,,,unverified
+report,"Tree tests · ✓ true, × false. Stage flags use 1 for yes.","Tree tests · ✓ true, × false. Stage flags use 1 for yes.",درخت کی شرائط · ✓ درست، × غلط۔ مرحلے کے لیے ۱ کا مطلب ہاں ہے۔,درخت · ✓ ہاں، x ناں۔ مرحلے لئی 1 ہاں۔,وڻ · ✓ ها، x نه۔ مرحلي لاءِ 1 ها۔,ونه · ✓ هو، x نه۔ پړاو کې 1 هو۔,درخت · ✓ ہاں، x ناں۔ مرحلے کیتے 1 ہاں۔,درخت · ✓ بلے، x نہ۔ مرحلہ ءَ 1 بلے۔,,,unverified
+report,Typical seasonal rainfall,Typical seasonal rainfall,موسم کی اوسط بارش,عام موسمی مینہ,عام موسمي مينهن,عادي موسمي باران,عام موسمی مینہ,عام موسمی وارش,,,unverified
+report,Whole field,Whole field,پورا کھیت,سارا کھیت,سڄي ٻني,ټول پټی,سارا کھیت,درست زمین,,,unverified
+report,Yield / price / cost changes,Yield / price / cost changes,پیداوار، قیمت، لاگت میں تبدیلی,پیداوار / بھاؤ / خرچ دی تبدیلی,پيداوار / اگهه / خرچ ۾ تبديليون,د حاصل / بیې / لګښت بدلون,پیداوار / بھا / خرچ دی تبدیلی,پیداوار / نرخ / خرچ ءِ بدلی,,,unverified
+report,"pH in water · below 7 acidic, above 7 alkaline","pH in water · below 7 acidic, above 7 alkaline",پی ایچ · سات سے کم تیزابی، زیادہ الکلائن,پانی وچ pH · 7 تھلے تیزابی، اُتے کھاری,پاڻي ۾ pH · 7 کان گهٽ تيزابي، مٿي کارو,په اوبو کې pH · تر 7 کم تیزابي، پورته القلي,پاݨی وچ pH · 7 تلے تیزابی، اُتے کھارا,آپ ءَ pH · 7 ءَ کم تیزابی، سرتر الکلی,,,unverified
+report,KNN · requested through,KNN · requested through,KNN · مطلوبہ آخری تاریخ,KNN · منگی آخری تاریخ,KNN · گهريل آخري تاريخ,KNN · غوښتل شوې وروستۍ نېټه,KNN · منگی آخری تاریخ,KNN · لوٹگیں آخری تاریخ,,,unverified
+settings,A dash on the heatmap means insufficient data. Download the English report beside the heatmap.,A dash on the heatmap means insufficient data. Download the English report beside the heatmap.,نقشے پر لکیر کا مطلب ناکافی ڈیٹا ہے۔ ساتھ موجود انگریزی رپورٹ ڈاؤن لوڈ کریں۔,,,,,,,,unverified
+settings,Browser reminders,Browser reminders,براؤزر کی یاد دہانیاں,,,,,,,,unverified
+settings,Choose a farm and save your location using the map or coordinates.,Choose a farm and save your location using the map or coordinates.,فارم منتخب کریں اور نقشے یا نقاط سے مقام محفوظ کریں۔,,,,,,,,unverified
+settings,Choose a reply language and plan. Check the citations before acting.,Choose a reply language and plan. Check the citations before acting.,جواب کی زبان اور منصوبہ منتخب کریں۔ عمل سے پہلے حوالے دیکھیں۔,,,,,,,,unverified
+settings,Enter actual sales and costs to calculate profit. Manual Market prices stay separate.,Enter actual sales and costs to calculate profit. Manual Market prices stay separate.,منافع کے لیے اصل فروخت اور اخراجات درج کریں۔ منڈی کی قیمتیں الگ رہیں گی۔,,,,,,,,unverified
+settings,Keep a field journal,Keep a field journal,کھیت کی ڈائری رکھیں,,,,,,,,unverified
+settings,NASA POWER describes past seasons. Open-Meteo supplies forecasts. SoilGrids estimates soil properties. Drought is historical and What-If is a scenario.,NASA POWER describes past seasons. Open-Meteo supplies forecasts. SoilGrids estimates soil properties. Drought is historical and What-If is a scenario.,ناسا پاور سابقہ موسموں کا ریکارڈ، اوپن میٹیو پیش گوئی اور سوائل گرڈز مٹی کا تخمینہ دیتے ہیں۔ خشک سالی تاریخی ہے اور واٹ اف فرضی صورت ہے۔,,,,,,,,unverified
+settings,Photograph,Photograph,تصویر,,,,,,,,unverified
+settings,Read the evidence,Read the evidence,شواہد پڑھیں,,,,,,,,unverified
+settings,Retrieve the 20-year climate history.,Retrieve the 20-year climate history.,گزشتہ بیس سال کا موسمی ریکارڈ حاصل کریں۔,,,,,,,,unverified
+settings,Set eight water tiers and a cycle cap. Compare the three plans and open How this works.,Set eight water tiers and a cycle cap. Compare the three plans and open How this works.,آٹھ موسموں کے لیے پانی کی سطح اور کل حد منتخب کریں۔ تین منصوبوں کا موازنہ کریں اور طریقۂ کار دیکھیں۔,,,,,,,,unverified
+settings,Water tiers screen crop demand. Check local conditions before using an irrigation estimate.,Water tiers screen crop demand. Check local conditions before using an irrigation estimate.,پانی کی سطح فصل کی ضرورت کی جانچ کرتی ہے۔ آبپاشی کا تخمینہ استعمال کرنے سے پہلے مقامی حالات دیکھیں۔,,,,,,,,unverified
+studio,All goals,All goals,تمام مقاصد,,,,,,,,unverified
+studio,Build a plan,Build a plan,منصوبہ بنائیں,منصوبہ بناؤ,رٿ ٺاهيو,پلان جوړ کړئ,منصوبہ بݨاؤ,منصوبہ جوڑ بکن,,,unverified
+studio,Compare,Compare,موازنہ,مقابلہ کرو,ڀيٽيو,پرتله کړئ,موازنہ کرو,پرتل بکن,,,unverified
+studio,Favorites,Favorites,پسندیدہ,من پسند,پسنديده,خوښې,من پسند,دلپسند,,,unverified
+studio,Goal,Goal,مقصد,مقصد,مقصد,موخه,مقصد,مقصد,,,unverified
+studio,Reference templates,Reference templates,نمونہ منصوبے,,,,,,,,unverified
+studio,Remove,Remove,ہٹائیں,,,,,,,,unverified
+studio,Save a comparison in the planner to see it here.,Save a comparison in the planner to see it here.,یہاں دیکھنے کے لیے منصوبہ ساز میں موازنہ محفوظ کریں۔,,,,,,,,unverified
+studio,Saved plans,Saved plans,محفوظ منصوبے,,,,,,,,unverified
+studio,Templates have not been evaluated for this field.,Templates have not been evaluated for this field.,ان نمونوں کو اس کھیت کے لیے ابھی جانچا نہیں گیا۔,,,,,,,,unverified
+studio,Use template,Use template,نمونہ استعمال کریں,,,,,,,,unverified
+timeline,April,April,اپریل,اپریل,اپريل,اپرېل,اپریل,اپریل,,,unverified
+timeline,August,August,اگست,اگست,آگسٽ,اګست,اگست,اگست,,,unverified
+timeline,Boll opening,Boll opening,ٹینڈے کھلنا,ٹینڈے کھلن,ٽينڊا کلڻ,د غوټیو پرانیستل,ٹینڈے کھلݨ,ٹینڈگ پچ بیگ,,,unverified
+timeline,Bolls split open and expose the fibre.,Bolls split open and expose the fibre.,ٹینڈے کھلتے ہیں اور روئی نظر آتی ہے۔,ٹینڈے کھلدے تے روئی نظر آؤندی اے۔,ٽينڊا کلن ٿا ۽ ڪپهه ڏسجي ٿي۔,غوټۍ خلاصېږي او پنبه ښکاري۔,ٹینڈے کھلدن تے روئی ݙسدی اے۔,ٹینڈگ پچ بنت و پنبه پدّر بیت۔,,,unverified
+timeline,Cutting season,Cutting season,کٹائی کا موسم,کٹائی دا ویلا,لڻڻ جي مند,د رېبلو موسم,لُݨائی دی رُت,لُرگ ءِ موسم,,,unverified
+timeline,December,December,دسمبر,دسمبر,ڊسمبر,دسمبر,دسمبر,دسمبر,,,unverified
+timeline,Developing grains gain weight.,Developing grains gain weight.,بنتے ہوئے دانوں کا وزن بڑھتا ہے۔,دانیاں دا وزن ودھدا اے۔,داڻن جو وزن وڌي ٿو۔,د دانو وزن زیاتېږي۔,داݨیاں دا وزن ودھدا اے۔,دانگانی وزن گیش بیت۔,,,unverified
+timeline,Establishment,Establishment,ابتدائی نشوونما,مڈھلا واڌا,شروعاتي واڌ,لومړنۍ وده,مُڈھلا واڌا,بنداتی روئگ,,,unverified
+timeline,February,February,فروری,فروری,فيبروري,فبروري,فروری,فروری,,,unverified
+timeline,Flowering,Flowering,پھول آنا,پھل لگن,گل اچڻ,ګل کول,پھُل آوݨ,پُل کنگ,,,unverified
+timeline,Flowering boll set,Flowering and boll set,پھول اور ٹینڈے بننا,پھل تے ٹینڈے,گل ۽ ٽينڊا,ګل او غوټۍ,پھُل تے ٹینڈے,پُل و ٹینڈگ,,,unverified
+timeline,Flowering pod fill,Flowering and pod fill,پھول اور پھلی بھرنا,پھل تے پھلی بھرنا,گل ۽ ڦري ڀرجڻ,ګل او د پلي ډکېدل,پھُل تے پھلی بھرݨ,پُل و پلی پُر بیگ,,,unverified
+timeline,Flowers give way to pods and developing seeds.,Flowers give way to pods and developing seeds.,پھولوں کے بعد پھلیاں اور بیج بنتے ہیں۔,پھلاں مگروں پھلیاں تے بیج بن دے نیں۔,گلن کان پوءِ ڦريون ۽ ٻج ٺهن ٿا۔,له ګلونو وروسته پلي او تخمونه جوړېږي۔,پھُلاں بعد پھلیاں تے ٻج بݨدن۔,پُل ءَ پد پلی و دانگ جوڑ بنت۔,,,unverified
+timeline,Flowers give way to young cotton bolls.,Flowers give way to young cotton bolls.,پھولوں کے بعد کپاس کے ٹینڈے بنتے ہیں۔,پھلاں مگروں کپاہ دے ٹینڈے بن دے نیں۔,گلن کان پوءِ ڪپهه جا ٽينڊا ٺهن ٿا۔,له ګلونو وروسته د پنبې غوټۍ جوړېږي۔,پھُلاں بعد کپاہ دے ٹینڈے بݨدن۔,پُل ءَ پد پنبه ءِ ٹینڈگ جوڑ بنت۔,,,unverified
+timeline,Flowers open on the plant.,Flowers open on the plant.,پودے پر پھول کھلتے ہیں۔,بوٹے تے پھل کھلدے نیں۔,ٻوٽي تي گل کلن ٿا۔,پر بوټي ګلونه غوړېږي۔,ٻوٹے تے پھُل کھلدن۔,بوٹگ ءَ پُل پچ بنت۔,,,unverified
+timeline,Forage grows back between cuts.,Forage grows back between cuts.,کٹائیوں کے درمیان چارہ دوبارہ اگتا ہے۔,کٹائیاں وچکار چارہ فیر اگدا اے۔,ڪٽائين وچ ۾ چارو وري اڀري ٿو۔,د رېبلو تر منځ واښه بیا راشنه کېږي۔,کٹائیاں دے وچ چارہ ول اُڳدا اے۔,لُرگ ءِ میان ءَ چارگ پدا روئیت۔,,,unverified
+timeline,Grain fill,Grain fill,دانہ بھرنا,دانہ بھرنا,داڻو ڀرجڻ,د دانې ډکېدل,داݨہ بھرݨ,دانگ پُر بیگ,,,unverified
+timeline,Growth cuts,Growth and cutting,بڑھوتری اور کٹائی,واڌا تے کٹائی,واڌ ۽ لابارو,وده او رېبل,واڌا تے لُݨائی,روئگ و لُرگ,,,unverified
+timeline,Heading,Heading,بالیاں نکلنا,سٹے نکلن,سنگ نڪرڻ,د وږو راوتل,سٹے نکلݨ,خوشہ درکپگ,,,unverified
+timeline,January,January,جنوری,جنوری,جنوري,جنوري,جنوری,جنوری,,,unverified
+timeline,July,July,جولائی,جولائی,جولاءِ,جولای,جولائی,جولائی,,,unverified
+timeline,June,June,جون,جون,جون,جون,جون,جون,,,unverified
+timeline,Leaves and stems expand.,Leaves and stems expand.,پتے اور تنے بڑھتے ہیں۔,پتے تے تنے ودھدے نیں۔,پن ۽ ٿڙ وڌن ٿا۔,پاڼې او ډډونه وده کوي۔,پتے تے تنے ودھدن۔,پان و تن روئنت۔,,,unverified
+timeline,March,March,مارچ,مارچ,مارچ,مارچ,مارچ,مارچ,,,unverified
+timeline,May,May,مئی,مئی,مئي,مې,مئی,مئی,,,unverified
+timeline,New shoots form at the base of the plant.,New shoots form at the base of the plant.,پودے کی بنیاد سے نئی شاخیں نکلتی ہیں۔,بوٹے دے تھلوں نویاں شاخاں نکلدیاں نیں۔,ٻوٽي جي پاڙ وٽ نيون شاخون نڪرن ٿيون۔,د بوټي له بېخه نوې څانګې راځي۔,ٻوٹے دے مُڈھ توں نویاں شاخاں نکلدیاں ہن۔,بوٹگ ءِ بن ءَ نوکیں شاخ درکپنت۔,,,unverified
+timeline,November,November,نومبر,نومبر,نومبر,نومبر,نومبر,نومبر,,,unverified
+timeline,October,October,اکتوبر,اکتوبر,آڪٽوبر,اکتوبر,اکتوبر,اکتوبر,,,unverified
+timeline,Pod fill,Pod fill,پھلی بھرنا,پھلی بھرنا,ڦري ڀرجڻ,د پلي ډکېدل,پھلی بھرݨ,پلی پُر بیگ,,,unverified
+timeline,Seedlings take root and develop their first leaves.,Seedlings take root and develop their first leaves.,ننھے پودوں کی جڑیں اور پہلے پتے بنتے ہیں۔,بوٹیاں دیاں جڑاں تے پہلے پتے بن دے نیں۔,ٻوٽن جون پاڙون ۽ پهريان پن نڪرن ٿا۔,ریښې او لومړۍ پاڼې جوړېږي۔,ٻوٹیاں دیاں جڑاں تے پہلے پتے بݨدن۔,بوٹگ ءِ بیخ و اولی پان درکپنت۔,,,unverified
+timeline,Seeds develop inside the pods.,Seeds develop inside the pods.,پھلیوں کے اندر بیج بنتے ہیں۔,پھلیاں وچ بیج بن دے نیں۔,ڦرين ۾ ٻج ٺهن ٿا۔,په پلیو کې تخمونه جوړېږي۔,پھلیاں وچ ٻج بݨدن۔,پلی ءَ دانگ جوڑ بنت۔,,,unverified
+timeline,September,September,ستمبر,ستمبر,سيپٽمبر,سپتمبر,ستمبر,ستمبر,,,unverified
+timeline,Stage photos not available yet,Stage photos not available yet,مرحلے کی تصاویر ابھی دستیاب نہیں,ہن مرحلے دیاں تصویراں نئیں,مرحلي جون تصويرون اڃا ناهن,د پړاو انځورونه لا نشته,ہݨ مرحلے دیاں تصویراں کائنی,مرحلہ ءِ عکس نوں نیست,,,unverified
+timeline,The calendar covers repeated forage cuts.,The calendar covers repeated forage cuts.,اس عرصے میں چارے کی کئی کٹائیاں ہوتی ہیں۔,ایس ویلے چارہ کئی وار کٹیا جاندا اے۔,هن عرصي ۾ چارو ڪيترائي ڀيرا ڪٽجي ٿو۔,په دې موده کې واښه څو ځله رېبل کېږي۔,ایں عرصے وچ چارہ کئی واری کپیندا اے۔,اے وخت ءَ چارگ باز رند لُرگ بیت۔,,,unverified
+timeline,The grain head emerges from the stem.,The grain head emerges from the stem.,تنے سے بالی نکلتی ہے۔,تنے وچوں سٹا نکلدا اے۔,ٿڙ مان سنگ نڪري ٿو۔,وږی له ډډ څخه راووځي۔,تنے وچوں سٹا نکلدا اے۔,تن ءَ خوشہ درکپیت۔,,,unverified
+timeline,The typical growing window ends this month.,The typical growing window ends this month.,اس ماہ فصل کی عمومی مدت پوری ہوتی ہے۔,ایس مہینے فصل دا عام ویلا مکدا اے۔,هن مهيني فصل جو عام مدو پورو ٿئي ٿو۔,د فصل عادي موده په دې میاشت کې پای ته رسېږي۔,ایں مہینے فصل دی عام مدت پوری تھیندی اے۔,اے ماہ ءَ کشت ءِ عام مدت پورا بیت۔,,,unverified
+timeline,Tillering,Tillering,شاخیں نکلنا,شاخاں نکلن,شاخون نڪرڻ,د څانګو راختل,شاخاں نکلݨ,شاخ درکپگ,,,unverified
+timeline,Transplant establishment,Transplant establishment,پنیری کی جڑ بندی,پنیری دیاں جڑاں,پوکيل ٻوٽن جون پاڙون,د نیالګیو ریښې,پنیری دیاں جڑاں,نہال ءِ بیخ,,,unverified
+timeline,Transplanted seedlings settle into the field.,Transplanted seedlings settle into the field.,منتقل کی گئی پنیری کھیت میں جڑ پکڑتی ہے۔,پنیری کھیت وچ جڑ پھڑدی اے۔,پوکيل ٻوٽا پاڙون هڻن ٿا۔,نیالګي په پټي کې ریښې نیسي۔,پنیری کھیت وچ جڑ پھڑدی اے۔,نہال زمین ءَ بیخ گیرنت۔,,,unverified
+timeline,Typical crop calendar · illustrative photos,Typical crop calendar · illustrative photos,فصل کی عمومی تقویم · مثالی تصاویر,فصل دا عام کیلنڈر · مثالی تصویراں,فصل جو عام ڪئلينڊر · مثالي تصويرون,د فصل عادي کلیزه · بېلګه انځورونه,فصل دا عام کیلنڈر · مثالی تصویراں,کشت ءِ عام کیلنڈر · مثالی عکس,,,unverified
+timeline,Vegetative,Vegetative,پتوں اور تنوں کی بڑھوتری,پتیاں تے تنیاں دا واڌا,پنن ۽ ٿڙ جي واڌ,د پاڼو او ډډ وده,پتیاں تے تنیاں دا واڌا,پان و تَن ءِ روئگ,,,unverified
+water,Canal turn,Canal turn,نہری باری,,,,,,,,unverified
+water,Duration (min),Duration (min),دورانیہ (منٹ),,,,,,,,unverified
+water,Irrigation estimate,Irrigation estimate,آبپاشی کا تخمینہ,آبپاشی دا اندازہ,آبپاشي جو اندازو,د اوبو لګولو اټکل,پاݨی دا اندازہ,آپ دئیگ ءِ اندازگ,,,unverified
+water,Last watering,Last watering,آخری آبپاشی,پچھلا پانی,پويون پاڻي,وروستۍ اوبه,پچھلا پاݨی,پیشیں آپ,,,unverified
+water,Record watering,Record watering,آبپاشی درج کریں,,,,,,,,unverified
+water,Reminder before (min),Reminder before (min),پیشگی یاد دہانی (منٹ),,,,,,,,unverified
+water,Save preferences,Save preferences,ترجیحات محفوظ کریں,,,,,,,,unverified
+water,Save schedule,Save schedule,شیڈول محفوظ کریں,,,,,,,,unverified
+water,Start time,Start time,آغاز کا وقت,,,,,,,,unverified
+water,Weekday,Weekday,ہفتے کا دن,,,,,,,,unverified
+whatif,30% less rain,30% less rain,۳۰ فیصد کم بارش,30% گھٹ مینہ,30% گهٽ مينهن,30% لږ باران,30% گھٹ مینہ,30% کم وارش,,,unverified
+whatif,Apply scenario,Apply scenario,منظرنامہ چلائیں,حالت لاگو کرو,حالت لاڳو ڪريو,حالت پلي کړئ,حالت لاگو کرو,حالت لاگو بکن,,,unverified
+whatif,Baseline,Baseline,اصل منصوبہ,بنیادی حالت,بنيادي حالت,بنسټیز حالت,بنیادی حالت,بنیادی حالت,,,unverified
+whatif,Monthly rainfall,Monthly rainfall,ماہانہ بارش,مہینے دا مینہ,ماهانه مينهن,میاشتنی باران,مہینے دا مینہ,ماہ ءِ وارش,,,unverified
+whatif,Scenario,Scenario,منظرنامہ,حالت,حالت,حالت,حالت,حالت,,,unverified
+whatif,Scenario scores,Scenario scores,ممکنہ صورت حال کے اسکور,حالت دے نمبر,حالت جا انگ,د حالت نمرې,حالت دے نمبر,حالت ءِ نمبر,,,unverified
+glossary,%,%,%,%,%,%,%,%,,,unverified
+glossary,Alfalfa,Alfalfa,لوسرن,لوسرن,لوسڻ گاهه,رشقه,لوسرݨ,رشکە,,,unverified
+glossary,Berseem,Berseem,برسیم,برسیم,برسيم,برسیم,برسیم,برسیم,,,unverified
+glossary,Chickpea,Chickpea,چنا,چھولے,چڻا,نخود,چھولے,نخود,,,unverified
+glossary,Cotton,Cotton,کپاس,کپاہ,ڪپهه,پنبه,کپاہ,کپاس,,,unverified
+glossary,Drought,Drought,خشک سالی,سوکا,ڏڪار,وچکالي,سوکا,ہشکی,,,unverified
+glossary,Dry,Dry,خشک,خشک,سڪل,وچ,خشک,ہشک,,,unverified
+glossary,Frost,Frost,پالا,کورا,پارو,یخ وهنه,کورا,یخ,,,unverified
+glossary,Heat,Heat,گرمی,گرمی,گرمي,تودوخه,گرمی,گرمی,,,unverified
+glossary,Kharif,Kharif,خریف,ساونی,خريف,خریف,ساوݨی,خریف,,,unverified
+glossary,Maize,Maize,مکئی,مکئی,مڪئي,جوار,مکئی,مکئی,,,unverified
+glossary,Mungbean,Mungbean,مونگ,مونگی,مڱ,ماش,مُونگ,مونگ,,,unverified
+glossary,Mustard,Mustard,سرسوں,سرھوں,سرنهن,شړشم,سرہویں,سرسوں,,,unverified
+glossary,Normal,Normal,معمول,عام,عام,عادي,عام,عام,,,unverified
+glossary,Oats,Oats,جئی,جئی,جئي,اوربشک,جئی,جئی,,,unverified
+glossary,PKR,PKR,PKR,PKR,PKR,PKR,PKR,PKR,,,unverified
+glossary,Rabi,Rabi,ربیع,ہاڑی,ربيع,ربیع,ہاڑی,ربیع,,,unverified
+glossary,Rain,Rain,بارش,مینہ,مينهن,باران,مینہ,باران,,,unverified
+glossary,Rice,Rice,چاول,جھونا,چانور,وریجې,مونجی,برنج,,,unverified
+glossary,Season,Season,موسم,موسم,موسم,موسم,موسم,موسم,,,unverified
+glossary,Soil,Soil,مٹی,مٹی,مٽي,خاوره,مٹی,زیم,,,unverified
+glossary,Sorghum,Sorghum,جوار,جوار,جوئر,ږدن,جوار,جوار,,,unverified
+glossary,Water,Water,پانی,پانی,پاڻي,اوبه,پاݨی,آپ,,,unverified
+glossary,Water demand,Water demand,پانی کی ضرورت,پانی دی لوڑ,پاڻي جي گهرج,د اوبو اړتیا,پاݨی دی لوڑ,آپ ءِ لوٹ,,,unverified
+glossary,Wet,Wet,مرطوب,گِلا,آلو,لوند,گِلا,تَر,,,unverified
+glossary,Wheat,Wheat,گندم,کنک,ڪڻڪ,غنم,کڻک,گندم,,,unverified
+glossary,ac,ac,ac,ac,ac,ac,ac,ac,,,unverified
+glossary,kg,kg,kg,kg,kg,kg,kg,kg,,,unverified
+glossary,km/h,km/h,km/h,km/h,km/h,km/h,km/h,km/h,,,unverified
+glossary,mm,mm,mm,mm,mm,mm,mm,mm,,,unverified
+glossary,°C,°C,°C,°C,°C,°C,°C,°C,,,unverified
