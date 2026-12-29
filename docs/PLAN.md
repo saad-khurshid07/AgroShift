@@ -3,10 +3,11 @@
 ## GitHub and Vercel publication · 2026-12-29 · In progress
 
 - Done · Reviewed current deployment needs and provider documentation. User selected free services only. See [deployment preparation](DEPLOYMENT.md).
-- Done · Initialized local Git `main`, expanded secret/runtime exclusions and added README and line-ending rules. Source snapshot staged and reviewed; remote publication awaits the visibility choice.
+- Done · Initialized local Git `main`, expanded secret/runtime exclusions and added README and line-ending rules. Initial source commit 06ea5e9 prepared and scanned.
 - Done · Publication preflight checked 776 candidates (132.2 MiB), finding no configured secret values, recognized credential patterns, private environment files or files at/above 100 MiB. Verified backend/.env and .runtime are ignored. This is a narrow automated check; review the final staged diff before push. Preserve verified data locally; publish only source, permitted assets, seed catalogs and reference fixtures.
 - Done · GitHub CLI device authorization verified saad-khurshid07; AgroShift name available. Commit identity uses the account's GitHub noreply address.
-- Blocked · Repository visibility; Vercel account and new free PostgreSQL selection. No existing Android/Neon database changes.
+- Done · User chose public visibility. Created https://github.com/saad-khurshid07/AgroShift. Source push in progress.
+- Blocked · Vercel account and new free PostgreSQL selection. No existing Android/Neon database changes.
 - Not started · Confirm account capabilities, implement and test final deployment packaging, create `AgroShift`, push, deploy and verify full public workflows. Free Vercel worker limits preclude a promise of continuous month-long operation. No paid upgrades.
 
 ## Interaction repairs and performance · 2026-12-28

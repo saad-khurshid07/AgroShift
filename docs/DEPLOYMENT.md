@@ -1,10 +1,10 @@
 # GitHub and Vercel deployment preparation
 
-Status: **In progress — not published**, 29 December 2026. User requested a new GitHub repository named **AgroShift**, a shareable Vercel application and **free services only**. Repository visibility has not been answered. No paid plan, remote database migration or production deployment is authorized by this document alone.
+Status: **Repository created; application not deployed**, 29 December 2026. User requested a new public GitHub repository named **AgroShift**, a shareable Vercel application and **free services only**. Repository: https://github.com/saad-khurshid07/AgroShift. No paid plan, remote database migration or production deployment is authorized by this document alone.
 
 ## Prepared locally
 
-- Initialized a local Git repository on `main`; source snapshot staged and reviewed. No remote yet.
+- Initialized a local Git repository on `main`; initial source commit 06ea5e9 reviewed. Remote origin is the new public repository above; push in progress.
 - Added the project README and line-ending rules.
 - Expanded `.gitignore` for environment variants, Vercel metadata, credentials, logs and database backups. Keep `.env.example` without secrets.
 - Retain seed catalogs, attribution, source code and reference fixtures. Do not upload the local PostgreSQL database, private chat history or the local demo password.
@@ -29,7 +29,7 @@ The [Vercel Daemon limits](https://vercel.com/docs/daemons/limits) checked on 29
 ## Publication and acceptance gates
 
 - Done: official GitHub CLI device authorization verified saad-khurshid07 (ID 193162102). AgroShift name available. Use the account's GitHub noreply commit identity. Credentials remain in ignored local runtime storage.
-- Blocked: repository visibility remains unanswered. Never ask the user to paste passwords or access tokens into chat.
+- Done: user approved public visibility and the empty repository was created. Never ask the user to paste passwords or access tokens into chat.
 - Blocked: Vercel account access and free database selection. No deployment account was verified.
 - In progress: candidate scan passed; review the final staged files, then commit under the intended Git identity and create/push the empty `AgroShift` repository without overwriting another repository.
 - Not started: validate deployment configuration and build, connect the repository, configure environment secrets privately and initialize the confirmed new database.
