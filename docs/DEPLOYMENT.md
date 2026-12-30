@@ -1,10 +1,11 @@
 # GitHub and Vercel deployment preparation
 
-Status: **Vercel daemon path correction prepared; deployment not verified**, 30 December 2026. The initial source is at https://github.com/saad-khurshid07/AgroShift; latest deployment commit is local only. No paid plan or migration of existing Android/Neon data.
+Status: **Vercel daemon path correction published; deployment build pending**, 30 December 2026. GitHub: https://github.com/saad-khurshid07/AgroShift. Latest commit cf10b8c is verified on `main`, including `vercel.json`. No paid plan or migration of existing Android/Neon data.
 
-## Prepared locally
+## Repository and local folder status
 
-- The initial source commit 06ea5e9 is published on `main` and verified using GitHub's API. Vercel deployment-package/docs commit is staged; awaiting push.
+- The public GitHub repository is `https://github.com/saad-khurshid07/AgroShift`. Local `main` and GitHub `main` share application/configuration commit cf10b8c. Follow-up deployment documentation changes are currently local and need a documentation-only push.
+- The local folder can run on this Windows machine with its separately installed `AgroShiftRuntime`, PostgreSQL data and ignored local environment. A fresh clone does not include those machine-specific dependencies, database contents, credentials or environment files; follow README setup and provide local values.
 - Added the project README and line-ending rules.
 - Expanded `.gitignore` for environment variants, Vercel metadata, credentials, logs and database backups. Keep `.env.example` without secrets.
 - Retain seed catalogs, attribution, source code and reference fixtures. Do not upload the local PostgreSQL database, private chat history or the local demo password.
@@ -30,12 +31,20 @@ The [Vercel Daemon limits](https://vercel.com/docs/daemons/limits) checked on 29
 ## Publication and acceptance gates
 
 - Done: GitHub account and public repository creation authorized by user; initial `main` branch and README verified on GitHub after an HTTP/2 reset. Keep local secret and chat keys private.
-- Blocked: deployment commit 35178e6 is local. GitHub API confirms `main` remains at 06ea5e9 and `vercel.json` is absent. Git could not invoke the credential helper.
-- Blocked: Vercel device authorization and creation of a separate free PostgreSQL project. Existing Android/Neon database remains untouched.
+- Done: Vercel deployment configuration and worker-root fix are published at cf10b8c. Source and local folder configuration agree.
+- Blocked: separate PostgreSQL project and production environment variables are not configured. Existing Android/Neon database remains untouched.
 - Not started: Vercel remote build, isolated database initialization, environment configuration, production-domain CSRF/session tests and complete HTTPS smoke test.
 - Not started: test the actual HTTPS URL for registration/login, ownership isolation, place search, Faisalabad data retrieval, comparison, scenario, Gemini safety/fallback, report PDF and records. Verify the worker heartbeat and stream delivery. Do not call the full app deployed after only a static build succeeds.
 - Not started: record the repository URL, public application URL, commit ID, actual quota constraints and smoke-test results in both living documents.
 
+## Current deployment failure · 30 December 2026
+
+The latest user-reported Vercel error is `DJANGO_SETTINGS_FAILED` while loading `backend/manage.py`. Production settings reject a missing `DJANGO_SECRET_KEY`; verify this variable in the Vercel API service first. The detailed nested exception and dashboard environment are unavailable here, so this is a likely configuration cause, not a confirmed diagnosis. A separate PostgreSQL database and exact Django host/CSRF settings are also required before full-stack startup. Do not commit or paste secrets into GitHub or chat. The repository is prepared for a new build, but it is not an operational public deployment yet.
+
 ## Vercel folder-drop daemon root correction · 30 December 2026
 
-The user's Vercel folder-drop log showed 380 files and `[INVALID_DAEMON_ROOT]`: it looked for `backend/Dockerfile.worker`. Inspection found the actual local config still had daemon `root: backend/`; an earlier edit affected the API root instead. Correct config is API service `root: backend/`; worker daemon `root: .`, `entrypoint: Dockerfile.worker`. Local check confirms the file exists at that resolved path and `.vercelignore` doesn't match it. User must drop the corrected project folder, or the corrected commit must be pushed and deployed from GitHub. A successful remote build is still required.
+The user's Vercel folder-drop log showed 380 files and `[INVALID_DAEMON_ROOT]`: it looked for `backend/Dockerfile.worker`. The earlier local edit had changed API root accidentally. Correct config is API `root: backend/`; worker daemon `root: .`, `entrypoint: Dockerfile.worker`. Local resolution and `.vercelignore` checks passed. Commit cf10b8c containing this fix is published and verified by GitHub API. Redeploy the GitHub `main` commit (or redrop the corrected root project folder) and check that the worker error disappears; a successful Vercel build is not yet observed.
+
+## Django settings discovery · 30 December 2026
+
+After the root fix, Vercel reported `DJANGO_SETTINGS_FAILED` reading `backend/manage.py`. Production settings explicitly fail with `Set DJANGO_SECRET_KEY.` if Vercel doesn't supply it while Django discovers the WSGI app. Add a newly generated secret in Vercel Project Settings → Environment Variables for the API/web runtime; never add it to Git. Also configure a separate PostgreSQL database with POSTGRES_DB, POSTGRES_USER, POSTGRES_PASSWORD, POSTGRES_HOST and POSTGRES_PORT. The current project settings do not read DATABASE_URL. Set `POSTGRES_SSLMODE=require` when supported by the chosen managed PostgreSQL service. Set `DJANGO_DEBUG=0`, `DJANGO_ALLOWED_HOSTS` and `DJANGO_CSRF_TRUSTED_ORIGINS` to the exact deployment host(s). Set `DJANGO_TRUST_PROXY=1` only after confirming Vercel forwards the expected `X-Forwarded-Proto` value. Set the same database and worker-relevant environment variables on both API and worker. Environment state and detailed underlying exception were not visible here; these are configuration requirements to check, not proof that a specific variable was omitted.

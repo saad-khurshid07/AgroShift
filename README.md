@@ -56,7 +56,7 @@ See [verification guidance](docs/VERIFICATION.md), [the course mapping](docs/TOP
 
 ## Hosting status
 
-GitHub publication and Vercel deployment are being prepared. No public application URL is verified yet. See [deployment preparation and remaining requirements](docs/DEPLOYMENT.md). Publishing only the static frontend does not run the API, PostgreSQL or worker.
+The source is published at [saad-khurshid07/AgroShift](https://github.com/saad-khurshid07/AgroShift). The Vercel configuration is included, but no working public application URL is verified yet. A separate PostgreSQL database and production environment variables still need configuration. See [deployment status and remaining requirements](docs/DEPLOYMENT.md). Publishing only the static frontend does not run the API, PostgreSQL or worker.
 
 ## Data and attribution
 

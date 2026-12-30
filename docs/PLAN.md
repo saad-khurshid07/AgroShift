@@ -1,17 +1,18 @@
 # AgroShift delivery plan
 
-## GitHub and Vercel publication · 2026-12-30 · In progress
+## GitHub and Vercel publication · 2026-12-30 · Source ready; hosting setup blocked
 
 - Done · Reviewed current deployment needs and provider documentation. User selected free services only. See [deployment preparation](DEPLOYMENT.md).
 - Done · Initialized local Git `main`, expanded secret/runtime exclusions and added README and line-ending rules. Initial source commit 06ea5e9 prepared and scanned.
 - Done · Publication preflight checked 776 candidates (132.2 MiB), finding no configured secret values, recognized credential patterns, private environment files or files at/above 100 MiB. Verified backend/.env and .runtime are ignored. This is a narrow automated check; review the final staged diff before push. Preserve verified data locally; publish only source, permitted assets, seed catalogs and reference fixtures.
 - Done · GitHub CLI authorization and public repository `https://github.com/saad-khurshid07/AgroShift`. `main` and README verified through API; initial push connection recovered using HTTP/1.1.
-- Done · Prepared and locally committed Vercel React and Django services, same-origin rewrites, packaged seeds, Python worker daemon, TLS and trusted proxy opt-ins, environment sample and ignores (35178e6).
-- Blocked · Publish 35178e6: Git could not invoke the expiring GitHub credential helper. GitHub API confirms `main` remains at 06ea5e9 and `vercel.json` is absent.
-- Changed · User uploaded a Vercel folder drop that still used daemon root `backend/`. Rechecked actual config, restored Django API root to `backend/`, and set worker daemon root to `.`. Confirmed `./Dockerfile.worker` exists and is not ignored. User needs to redrop the corrected folder; a successful remote build remains pending.
-- In progress · Vercel CLI authorization and config validation. No deployment URL or database yet.
+- Done · User's 380-file folder drop still used `backend/Dockerfile.worker`. Corrected Django API root `backend/`, worker root `.` and entrypoint `Dockerfile.worker`. Local path and ignore checks passed. Published commit cf10b8c and verified `main` and `vercel.json` through GitHub API. Fresh Vercel build still needs verification.
+- Blocked · New deployment reports `DJANGO_SETTINGS_FAILED` reading `backend/manage.py`. Likely first check: configure `DJANGO_SECRET_KEY` in the Vercel API service because production settings explicitly require it. Also check isolated PostgreSQL variables; settings do not consume DATABASE_URL. Never share secrets in chat or source. A successful Vercel build is not yet verified.
+- Blocked · Vercel reports `DJANGO_SETTINGS_FAILED` while reading `backend/manage.py`. Check `DJANGO_SECRET_KEY` first because production settings require it. This remains a configuration hypothesis until the detailed Vercel log is available.
 - Blocked · Select and create an isolated free PostgreSQL project. Existing Android/Neon database remains untouched.
-- Not started · Build on Vercel, initialize the separate database, deploy worker and app, then smoke-test all critical public workflows. Free worker quotas rule out continuous operation guarantees. No paid upgrades.
+- Not started · Build on Vercel after environment and isolated database setup, deploy worker and app, then smoke-test critical workflows. Free worker quotas rule out continuous operation guarantees. No paid upgrades.
+- Done · Local `main` contains application/configuration commit cf10b8c, previously verified on GitHub `main`. The folder has a machine-specific launcher and runtime/database; a fresh clone or another computer needs dependencies and its own environment/database as described in README.
+- Blocked · This session's sandbox cannot connect to GitHub or localhost, so it cannot independently push the documentation closeout or confirm the local server is currently running. No application changes are pending; only README and deployment-status documentation differ locally.
 
 ## Interaction repairs and performance · 2026-12-28
 
