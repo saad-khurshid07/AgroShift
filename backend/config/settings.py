@@ -31,13 +31,19 @@ AUTH_PASSWORD_VALIDATORS = [
     for name in ("UserAttributeSimilarityValidator", "MinimumLengthValidator",
                  "CommonPasswordValidator", "NumericPasswordValidator")
 ]
+def _first_env(*names, default):
+    return next((os.environ[name] for name in names if os.getenv(name)), default)
+
+
 DATABASES = {"default": {
     "ENGINE": "django.db.backends.postgresql",
-    "NAME": os.getenv("POSTGRES_DB", "agroshift"),
-    "USER": os.getenv("POSTGRES_USER", "agroshift"),
-    "PASSWORD": os.getenv("POSTGRES_PASSWORD", ""),
-    "HOST": os.getenv("POSTGRES_HOST", "localhost"),
-    "PORT": os.getenv("POSTGRES_PORT", "5432"),
+    # Vercel's Neon integration exposes both POSTGRES_* and libpq-style
+    # POSTGRES_PG* names. Keep the existing local POSTGRES_DB contract first.
+    "NAME": _first_env("POSTGRES_DB", "POSTGRES_DATABASE", "POSTGRES_PGDATABASE", default="agroshift"),
+    "USER": _first_env("POSTGRES_USER", "POSTGRES_PGUSER", default="agroshift"),
+    "PASSWORD": _first_env("POSTGRES_PASSWORD", "POSTGRES_PGPASSWORD", default=""),
+    "HOST": _first_env("POSTGRES_HOST", "POSTGRES_PGHOST", default="localhost"),
+    "PORT": _first_env("POSTGRES_PORT", "POSTGRES_PGPORT", default="5432"),
 }}
 # Production PostgreSQL providers require TLS. Local development keeps its
 # existing connection settings unless the operator supplies this option.

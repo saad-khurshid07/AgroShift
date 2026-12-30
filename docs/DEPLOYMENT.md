@@ -1,10 +1,10 @@
 # GitHub and Vercel deployment preparation
 
-Status: **Vercel daemon path correction published; deployment build pending**, 30 December 2026. GitHub: https://github.com/saad-khurshid07/AgroShift. Latest commit cf10b8c is verified on `main`, including `vercel.json`. No paid plan or migration of existing Android/Neon data.
+Status: **Free Neon Postgres connected to Production; Django integration fix in progress**, 30 December 2026. GitHub: https://github.com/saad-khurshid07/AgroShift. Latest source commit 183b865 was on `main` before the current settings change. No paid plan or migration of existing Android/Render data.
 
 ## Repository and local folder status
 
-- The public GitHub repository is `https://github.com/saad-khurshid07/AgroShift`. Local `main` and GitHub `main` share application/configuration commit cf10b8c. Follow-up deployment documentation changes are currently local and need a documentation-only push.
+- The public GitHub repository is `https://github.com/saad-khurshid07/AgroShift`. Local `main` and GitHub `main` were synchronized at 183b865 before the current deployment fix. Current code/docs changes must be tested and pushed before redeploying.
 - The local folder can run on this Windows machine with its separately installed `AgroShiftRuntime`, PostgreSQL data and ignored local environment. A fresh clone does not include those machine-specific dependencies, database contents, credentials or environment files; follow README setup and provide local values.
 - Added the project README and line-ending rules.
 - Expanded `.gitignore` for environment variants, Vercel metadata, credentials, logs and database backups. Keep `.env.example` without secrets.
@@ -39,7 +39,11 @@ The [Vercel Daemon limits](https://vercel.com/docs/daemons/limits) checked on 29
 
 ## Current deployment failure · 30 December 2026
 
-The latest user-reported Vercel error is `DJANGO_SETTINGS_FAILED` while loading `backend/manage.py`. Production settings reject a missing `DJANGO_SECRET_KEY`; verify this variable in the Vercel API service first. The detailed nested exception and dashboard environment are unavailable here, so this is a likely configuration cause, not a confirmed diagnosis. A separate PostgreSQL database and exact Django host/CSRF settings are also required before full-stack startup. Do not commit or paste secrets into GitHub or chat. The repository is prepared for a new build, but it is not an operational public deployment yet.
+Vercel's exact latest error was `Set DJANGO_SECRET_KEY.` while loading `backend/manage.py`. The project had no environment variables. User approved generation and storage of a Django secret in Vercel. The environment is now being configured; no key is stored in source control or chat. Full deployment remains pending until a new build succeeds.
+
+## Neon database integration · 30 December 2026
+
+The user approved the marketplace terms/data-sharing notice and the free plan. Created `neon-copper-engine` in `iad1`, disabled Managed Better Auth and Realtime, and linked it to the `agroshift` project for Production only. Neon integration variables are Vercel secrets, including `POSTGRES_DATABASE`, `POSTGRES_PGDATABASE`, `POSTGRES_USER`, `POSTGRES_PGUSER`, `POSTGRES_PASSWORD`, `POSTGRES_PGPASSWORD`, `POSTGRES_HOST`, `POSTGRES_PGHOST`, and `POSTGRES_URL`. Database name/user/password/host values were not copied into docs. Django needs `POSTGRES_DATABASE`/`POSTGRES_PGDATABASE` aliases; port defaults to 5432. Set `POSTGRES_SSLMODE=require` in Vercel and deploy only after the settings update is pushed. The database is empty until Django migrations and `agroshift_catalog_v1` fixture are applied.
 
 ## Vercel folder-drop daemon root correction · 30 December 2026
 

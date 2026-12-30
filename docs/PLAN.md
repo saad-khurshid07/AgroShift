@@ -1,18 +1,19 @@
 # AgroShift delivery plan
 
-## GitHub and Vercel publication · 2026-12-30 · Source ready; hosting setup blocked
+## GitHub and Vercel publication · 2026-12-30 · In progress
 
 - Done · Reviewed current deployment needs and provider documentation. User selected free services only. See [deployment preparation](DEPLOYMENT.md).
 - Done · Initialized local Git `main`, expanded secret/runtime exclusions and added README and line-ending rules. Initial source commit 06ea5e9 prepared and scanned.
 - Done · Publication preflight checked 776 candidates (132.2 MiB), finding no configured secret values, recognized credential patterns, private environment files or files at/above 100 MiB. Verified backend/.env and .runtime are ignored. This is a narrow automated check; review the final staged diff before push. Preserve verified data locally; publish only source, permitted assets, seed catalogs and reference fixtures.
 - Done · GitHub CLI authorization and public repository `https://github.com/saad-khurshid07/AgroShift`. `main` and README verified through API; initial push connection recovered using HTTP/1.1.
 - Done · User's 380-file folder drop still used `backend/Dockerfile.worker`. Corrected Django API root `backend/`, worker root `.` and entrypoint `Dockerfile.worker`. Local path and ignore checks passed. Published commit cf10b8c and verified `main` and `vercel.json` through GitHub API. Fresh Vercel build still needs verification.
-- Blocked · New deployment reports `DJANGO_SETTINGS_FAILED` reading `backend/manage.py`. Likely first check: configure `DJANGO_SECRET_KEY` in the Vercel API service because production settings explicitly require it. Also check isolated PostgreSQL variables; settings do not consume DATABASE_URL. Never share secrets in chat or source. A successful Vercel build is not yet verified.
-- Blocked · Vercel reports `DJANGO_SETTINGS_FAILED` while reading `backend/manage.py`. Check `DJANGO_SECRET_KEY` first because production settings require it. This remains a configuration hypothesis until the detailed Vercel log is available.
-- Blocked · Select and create an isolated free PostgreSQL project. Existing Android/Neon database remains untouched.
-- Not started · Build on Vercel after environment and isolated database setup, deploy worker and app, then smoke-test critical workflows. Free worker quotas rule out continuous operation guarantees. No paid upgrades.
-- Done · Local `main` contains application/configuration commit cf10b8c, previously verified on GitHub `main`. The folder has a machine-specific launcher and runtime/database; a fresh clone or another computer needs dependencies and its own environment/database as described in README.
-- Blocked · This session's sandbox cannot connect to GitHub or localhost, so it cannot independently push the documentation closeout or confirm the local server is currently running. No application changes are pending; only README and deployment-status documentation differ locally.
+- Done · Vercel log inspected directly. Exact build error is `Set DJANGO_SECRET_KEY.` and project variables were empty before setup; no guess remains about the immediate failure.
+- Done · User approved Neon terms and free-tier setup. Created `neon-copper-engine` in `iad1`, disabled optional Better Auth/Realtime, and connected its generated `POSTGRES_*` values to the AgroShift Production environment only. Existing mobile/Render database remains separate.
+- In progress · Adapt Django settings to Neon’s generated `POSTGRES_DATABASE` and `POSTGRES_PG*` variables. Added a focused regression test; verification is underway.
+- In progress · Configure an approved, generated `DJANGO_SECRET_KEY` plus exact host/CSRF, TLS and trusted-proxy settings as Vercel secrets/config. User has explicitly authorized secret generation and storage. No credential goes in Git or chat.
+- Not started · Deploy the updated commit, initialize migrations and catalog fixture in this new isolated database, and smoke-test signup/login, field data, run comparison, report, alerts and worker queue. Confirm live Gemini only if its key is configured; fallback remains honest otherwise.
+- Done · Local folder and GitHub `main` were verified at 183b865 before current deployment changes. The local machine-specific launcher/runtime/database are not included in Git; a fresh clone needs its own dependencies and database as described in README.
+- In progress · Update deployment status in both living docs as the config and hosted environment are completed. The existing free worker limits still apply.
 
 ## Interaction repairs and performance · 2026-12-28
 
