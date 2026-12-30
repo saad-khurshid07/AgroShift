@@ -42,3 +42,31 @@ def test_neon_vercel_postgres_environment_names_are_supported():
     assert database["HOST"] == "ep-test.neon.tech"
     assert database["PORT"] == "5432"
 
+
+def test_vercel_generated_hostname_is_allowed_for_host_and_csrf_checks():
+    env = os.environ.copy()
+    env.update({
+        "DJANGO_DEBUG": "0",
+        "DJANGO_SECRET_KEY": "test-only-secret",
+        "DJANGO_ALLOWED_HOSTS": "agroshift-sooty.vercel.app",
+        "DJANGO_CSRF_TRUSTED_ORIGINS": "https://agroshift-sooty.vercel.app",
+        "VERCEL_URL": "agroshift-test-abc123.vercel.app",
+    })
+    result = subprocess.run(
+        [
+            sys.executable,
+            "-c",
+            "import json,os,sys;sys.path.insert(0,os.getcwd());"
+            "from config.settings import ALLOWED_HOSTS,CSRF_TRUSTED_ORIGINS;"
+            "print(json.dumps({'hosts':ALLOWED_HOSTS,'origins':CSRF_TRUSTED_ORIGINS}))",
+        ],
+        cwd=BACKEND,
+        env=env,
+        capture_output=True,
+        check=True,
+        text=True,
+    )
+    settings = json.loads(result.stdout)
+    assert "agroshift-test-abc123.vercel.app" in settings["hosts"]
+    assert "https://agroshift-test-abc123.vercel.app" in settings["origins"]
+

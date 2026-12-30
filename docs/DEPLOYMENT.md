@@ -1,6 +1,6 @@
 # GitHub and Vercel deployment preparation
 
-Status: **Production deployment Ready; login database failure fixed**, 30 December 2026. GitHub: https://github.com/saad-khurshid07/AgroShift. Latest source commit `32d6b10` is on `main`. No paid plan or migration of existing Android/Render data.
+Status: **Production API packaging fix in progress**, 30 December 2026. The earlier login-table failure is fixed. GitHub: https://github.com/saad-khurshid07/AgroShift. Latest deployed source commit before this fix is `32d6b10`. No paid plan or migration of existing Android/Render data.
 
 ## Repository and local folder status
 
@@ -10,7 +10,7 @@ Status: **Production deployment Ready; login database failure fixed**, 30 Decemb
 - Expanded `.gitignore` for environment variants, Vercel metadata, credentials, logs and database backups. Keep `.env.example` without secrets.
 - Retain seed catalogs, attribution, source code and reference fixtures. Do not upload the local PostgreSQL database, private chat history or the local demo password.
 - `scripts/check_publication.py` passed for 776 candidate files (132.2 MiB): no recognized credentials, configured local secret values, private environment files or files at/above 100 MiB. This targeted check does not replace final staged review.
-- Root `vercel.json` configures the Vite frontend and Django API with same-origin rewrites and a one-instance 1 GiB worker. The daemon's root is `.` because `Dockerfile.worker` is in the repository root. Worker startup applies Django migrations, loads `agroshift_catalog_v1`, then runs `manage.py run_data_worker`. Commit `32d6b10` is deployed Ready.
+- Root `vercel.json` configures the Vite frontend and Django API with same-origin rewrites and a one-instance 1 GiB worker. The daemon's root is `.` because `Dockerfile.worker` is in the repository root. Worker startup applies Django migrations, loads `agroshift_catalog_v1`, then runs `manage.py run_data_worker`. API seed inclusion now uses `../data/seeds/v1/**` relative to the backend service root. This packaging correction and exact generated Vercel host trust are pending deployment verification.
 
 ## Current hosting layout
 
@@ -34,10 +34,10 @@ The [Vercel Daemon limits](https://vercel.com/docs/daemons/limits) checked on 29
 - Done: Vercel deployment configuration and worker-root fix are published. Current production `https://agroshift-sooty.vercel.app` is Ready at commit `32d6b10`.
 - Done: separate free PostgreSQL project and production environment are configured. Existing Android/Render database remains untouched.
 - Done: live CSRF returned HTTP 200. Before the fix, login returned HTTP 500 because `accounts_user` was missing. After deployment, a same-origin nonexistent-account login returned the expected HTTP 401 `invalid_credentials`, confirming auth now reaches the database. No user was created by this probe.
-- In progress: smoke-test signup, ownership isolation, place search, Faisalabad data, comparison, scenario, report PDF, records, alerts and worker queue. Live Gemini still depends on a separately configured provider key.
+- Blocked pending deploy: runtime logs show API failures because seed JSON files were absent from the function bundle (`FileNotFoundError` for `/var/data/seeds/v1/...`). A generated deployment hostname also raised `DisallowedHost`. `vercel.json` now includes seeds relative to the backend service root; Django now trusts only the exact `VERCEL_URL` host and its HTTPS CSRF origin in addition to configured stable hosts. Two focused settings tests pass. Recheck data-dependent pages after deployment.
 - Done: recorded repository URL, public application URL, current source deployment commit, free-worker quota and live authentication smoke-check result in both living documents.
 
-## Current deployment failure · 30 December 2026
+## Earlier deployment failure · 30 December 2026
 
 Vercel's initial error was `Set DJANGO_SECRET_KEY.` while loading `backend/manage.py`. The user approved generation and storage of a Django secret in Vercel. This was corrected; no key is stored in source control or chat.
 
@@ -61,3 +61,4 @@ The live `/api/v1/auth/csrf` returned HTTP 200. Vercel logs showed the sign-in P
 
 - 2026-12-30 — Diagnosed deployed sign-in failure as an uninitialized Neon database and added worker startup migration plus catalog loading. Affected: `Dockerfile.worker`, deployment initialization and smoke-test steps.
 - 2026-12-30 — Deployed commit `32d6b10` and confirmed Vercel Ready; live login now returns expected HTTP 401 for a nonexistent account instead of HTTP 500. Updated hosting status and remaining smoke-test gates.
+- 2026-12-30 — Runtime logs showed data-dependent API failures because versioned seed JSON was absent from the Django bundle, plus generated Vercel hostnames outside `ALLOWED_HOSTS`. Changed the include glob and added exact `VERCEL_URL` host/CSRF support with regression tests. Deploy and feature checks pending.

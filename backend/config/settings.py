@@ -10,7 +10,14 @@ DEBUG = os.getenv("DJANGO_DEBUG") == "1"
 SECRET_KEY = os.getenv("DJANGO_SECRET_KEY") or ("local-development-only" if DEBUG else None)
 if not SECRET_KEY:
     raise ImproperlyConfigured("Set DJANGO_SECRET_KEY.")
-ALLOWED_HOSTS = os.getenv("DJANGO_ALLOWED_HOSTS", "localhost,127.0.0.1").split(",")
+ALLOWED_HOSTS = [host.strip() for host in os.getenv(
+    "DJANGO_ALLOWED_HOSTS", "localhost,127.0.0.1"
+).split(",") if host.strip()]
+# Every Vercel deployment has a generated hostname. Trust only the exact host
+# Vercel supplies for this deployment, alongside the configured stable domain.
+VERCEL_HOST = os.getenv("VERCEL_URL", "").strip().lower()
+if VERCEL_HOST and VERCEL_HOST not in ALLOWED_HOSTS:
+    ALLOWED_HOSTS.append(VERCEL_HOST)
 ROOT_URLCONF = "config.urls"
 WSGI_APPLICATION = "config.wsgi.application"
 INSTALLED_APPS = [
@@ -64,6 +71,8 @@ SESSION_COOKIE_SAMESITE = "Lax"
 CSRF_TRUSTED_ORIGINS = [
     origin for origin in os.getenv("DJANGO_CSRF_TRUSTED_ORIGINS", "").split(",") if origin
 ]
+if VERCEL_HOST:
+    CSRF_TRUSTED_ORIGINS.append(f"https://{VERCEL_HOST}")
 if DEBUG:
     CSRF_TRUSTED_ORIGINS += ["http://localhost:5173", "http://127.0.0.1:5173"]
 
