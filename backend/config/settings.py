@@ -12,6 +12,7 @@ if not SECRET_KEY:
     raise ImproperlyConfigured("Set DJANGO_SECRET_KEY.")
 ALLOWED_HOSTS = os.getenv("DJANGO_ALLOWED_HOSTS", "localhost,127.0.0.1").split(",")
 ROOT_URLCONF = "config.urls"
+WSGI_APPLICATION = "config.wsgi.application"
 INSTALLED_APPS = [
     "django.contrib.auth", "django.contrib.contenttypes", "django.contrib.sessions",
     "rest_framework", "drf_spectacular", "accounts", "farms", "climate", "rotation", "coreui", "chat", "records",
@@ -38,6 +39,10 @@ DATABASES = {"default": {
     "HOST": os.getenv("POSTGRES_HOST", "localhost"),
     "PORT": os.getenv("POSTGRES_PORT", "5432"),
 }}
+# Production PostgreSQL providers require TLS. Local development keeps its
+# existing connection settings unless the operator supplies this option.
+if os.getenv("POSTGRES_SSLMODE"):
+    DATABASES["default"]["OPTIONS"] = {"sslmode": os.environ["POSTGRES_SSLMODE"]}
 DEFAULT_AUTO_FIELD = "django.db.models.BigAutoField"
 USE_TZ = True
 TIME_ZONE = "UTC"
@@ -45,6 +50,9 @@ SESSION_COOKIE_SECURE = CSRF_COOKIE_SECURE = not DEBUG
 SESSION_COOKIE_HTTPONLY = True
 # Opt in only once HTTPS and proxy scheme forwarding have been verified.
 SECURE_SSL_REDIRECT = not DEBUG and os.getenv("DJANGO_SSL_REDIRECT") == "1"
+# Enable only behind a trusted proxy that replaces X-Forwarded-Proto.
+if os.getenv("DJANGO_TRUST_PROXY") == "1":
+    SECURE_PROXY_SSL_HEADER = ("HTTP_X_FORWARDED_PROTO", "https")
 SECURE_HSTS_SECONDS = 0 if DEBUG else int(os.getenv("DJANGO_HSTS_SECONDS", "0"))
 SESSION_COOKIE_SAMESITE = "Lax"
 CSRF_TRUSTED_ORIGINS = [

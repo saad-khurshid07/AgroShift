@@ -1,14 +1,15 @@
 # GitHub and Vercel deployment preparation
 
-Status: **Repository created; application not deployed**, 29 December 2026. User requested a new public GitHub repository named **AgroShift**, a shareable Vercel application and **free services only**. Repository: https://github.com/saad-khurshid07/AgroShift. No paid plan, remote database migration or production deployment is authorized by this document alone.
+Status: **Initial source published; application not deployed**, 30 December 2026. User requested public GitHub, a Vercel demo and free services only. Repository: https://github.com/saad-khurshid07/AgroShift. No paid plan or migration of the existing Android/Neon data.
 
 ## Prepared locally
 
-- Initialized a local Git repository on `main`; initial source commit 06ea5e9 reviewed. Remote origin is the new public repository above; push in progress.
+- The initial source commit 06ea5e9 is published on `main` and verified using GitHub's API. Vercel deployment-package/docs commit is staged; awaiting push.
 - Added the project README and line-ending rules.
 - Expanded `.gitignore` for environment variants, Vercel metadata, credentials, logs and database backups. Keep `.env.example` without secrets.
 - Retain seed catalogs, attribution, source code and reference fixtures. Do not upload the local PostgreSQL database, private chat history or the local demo password.
 - `scripts/check_publication.py` passed for 776 candidate files (132.2 MiB): no recognized credentials, configured local secret values, private environment files or files at/above 100 MiB. This targeted check does not replace final staged review.
+- Root `vercel.json` configures the Vite frontend and Django API with same-origin rewrites and a one-instance 1 GiB worker. `Dockerfile.worker` copies `backend/` and its shared `data/seeds/v1` and runs `manage.py run_data_worker`. Production TLS and HTTPS proxy handling use explicit environment settings. Remote build acceptance is pending.
 
 ## Proposed hosting layout
 
@@ -28,10 +29,9 @@ The [Vercel Daemon limits](https://vercel.com/docs/daemons/limits) checked on 29
 
 ## Publication and acceptance gates
 
-- Done: official GitHub CLI device authorization verified saad-khurshid07 (ID 193162102). AgroShift name available. Use the account's GitHub noreply commit identity. Credentials remain in ignored local runtime storage.
-- Done: user approved public visibility and the empty repository was created. Never ask the user to paste passwords or access tokens into chat.
-- Blocked: Vercel account access and free database selection. No deployment account was verified.
-- In progress: candidate scan passed; review the final staged files, then commit under the intended Git identity and create/push the empty `AgroShift` repository without overwriting another repository.
-- Not started: validate deployment configuration and build, connect the repository, configure environment secrets privately and initialize the confirmed new database.
+- Done: GitHub account and public repository creation authorized by user; initial `main` branch and README verified on GitHub after an HTTP/2 reset. Keep local secret and chat keys private.
+- In progress: commit and push the deployment settings and current handoff docs.
+- Blocked: Vercel device authorization and creation of a separate free PostgreSQL project. Existing Android/Neon database remains untouched.
+- Not started: Vercel remote build, isolated database initialization, environment configuration, production-domain CSRF/session tests and complete HTTPS smoke test.
 - Not started: test the actual HTTPS URL for registration/login, ownership isolation, place search, Faisalabad data retrieval, comparison, scenario, Gemini safety/fallback, report PDF and records. Verify the worker heartbeat and stream delivery. Do not call the full app deployed after only a static build succeeds.
 - Not started: record the repository URL, public application URL, commit ID, actual quota constraints and smoke-test results in both living documents.
