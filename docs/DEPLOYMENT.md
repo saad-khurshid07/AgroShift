@@ -1,10 +1,10 @@
 # GitHub and Vercel deployment preparation
 
-Status: **Production API seed-bundle fix in progress**, 30 December 2026. The earlier login-table failure is fixed. GitHub: https://github.com/saad-khurshid07/AgroShift. Latest deployed source before this fix is `32d6b10`. No paid plan or migration of existing Android/Render data.
+Status: **Production API seed-bundle fix deployed and core features verified**, 30 December 2026. GitHub: https://github.com/saad-khurshid07/AgroShift. Deployed source commit: `2e2e4dc`. No paid plan or migration of existing Android/Render data.
 
 ## Repository and local folder status
 
-- The public GitHub repository is `https://github.com/saad-khurshid07/AgroShift`. Local `main` and GitHub `main` are synchronized at `32d6b10`.
+- The public GitHub repository is `https://github.com/saad-khurshid07/AgroShift`. Local `main` and GitHub `main` are synchronized at `2e2e4dc` before this docs-only closeout.
 - The local folder can run on this Windows machine with its separately installed `AgroShiftRuntime`, PostgreSQL data and ignored local environment. A fresh clone does not include those machine-specific dependencies, database contents, credentials or environment files; follow README setup and provide local values.
 - Added the project README and line-ending rules.
 - Expanded `.gitignore` for environment variants, Vercel metadata, credentials, logs and database backups. Keep `.env.example` without secrets.
@@ -31,10 +31,12 @@ The [Vercel Daemon limits](https://vercel.com/docs/daemons/limits) checked on 29
 ## Publication and acceptance gates
 
 - Done: GitHub account and public repository creation authorized by user; initial `main` branch and README verified on GitHub after an HTTP/2 reset. Keep local secret and chat keys private.
-- Done: Vercel deployment configuration and worker-root fix are published. Current production `https://agroshift-sooty.vercel.app` is Ready at commit `32d6b10`.
+- Done: Vercel deployment configuration and worker-root fix are published. Current production `https://agroshift-sooty.vercel.app` is Ready at commit `2e2e4dc`.
 - Done: separate free PostgreSQL project and production environment are configured. Existing Android/Render database remains untouched.
 - Done: live CSRF returned HTTP 200. Before the fix, login returned HTTP 500 because `accounts_user` was missing. After deployment, a same-origin nonexistent-account login returned the expected HTTP 401 `invalid_credentials`, confirming auth now reaches the database. No user was created by this probe.
-- Blocked pending deploy: runtime logs show API failures because seed JSON files were absent from the function bundle (`FileNotFoundError` for `/var/data/seeds/v1/...`). A generated deployment hostname also raised `DisallowedHost`. `vercel.json` now includes seeds relative to the backend service root; Django now trusts only the exact `VERCEL_URL` host and its HTTPS CSRF origin in addition to configured stable hosts. Two focused settings tests pass. Recheck data-dependent pages after deployment.
+- Done: runtime logs identified missing API seed JSON and generated-host validation. Commit `2e2e4dc` deploys the backend-local seed mirror and trusts only the exact `VERCEL_URL` host plus its HTTPS CSRF origin. Three focused tests and Django system check passed.
+- Done: Crop Guide loaded the catalog and complete NASA coverage; Planner loaded crop choices and approved water tiers; Dashboard rendered NASA plus fresh Open-Meteo data; Alerts queued and completed an Open-Meteo refresh with no thresholds exceeded. Corrected the Faisalabad demo field to `31.42000, 73.08000`, preserved other settings and queued a climate refresh. No API runtime errors appeared in the follow-up window.
+- In progress: verify remaining Records, report, Market and chatbot flows. SoilGrids is currently unavailable and is labeled as such; live Gemini still needs a production provider key.
 - Done: recorded repository URL, public application URL, current source deployment commit, free-worker quota and live authentication smoke-check result in both living documents.
 
 ## Earlier deployment failure · 30 December 2026
@@ -62,4 +64,5 @@ The live `/api/v1/auth/csrf` returned HTTP 200. Vercel logs showed the sign-in P
 - 2026-12-30 — Diagnosed deployed sign-in failure as an uninitialized Neon database and added worker startup migration plus catalog loading. Affected: `Dockerfile.worker`, deployment initialization and smoke-test steps.
 - 2026-12-30 — Deployed commit `32d6b10` and confirmed Vercel Ready; live login now returns expected HTTP 401 for a nonexistent account instead of HTTP 500. Updated hosting status and remaining smoke-test gates.
 - 2026-12-30 — Runtime logs showed data-dependent API failures because versioned seed JSON was absent from the Django bundle, plus generated Vercel hostnames outside `ALLOWED_HOSTS`. Changed the include glob and added exact `VERCEL_URL` host/CSRF support with regression tests. Deploy and feature checks pending.
-- 2026-12-30 — Vercel rejected the `../data/seeds/v1/**` glob because traversal outside the function directory is invalid. Superseded that include-path choice with a backend-local seed mirror; a regression test requires byte equality with canonical seed files. Deploy and feature checks pending.
+- 2026-12-30 — Vercel rejected the `../data/seeds/v1/**` glob because traversal outside the function directory is invalid. Superseded that include-path choice with a backend-local seed mirror; a regression test requires byte equality with canonical seed files.
+- 2026-12-30 — Deployed `2e2e4dc` Ready. Verified Crop Guide, Planner, Dashboard NASA/Open-Meteo and a completed forecast refresh. Corrected the Faisalabad demo pin to `31.42000, 73.08000`; field save queued fresh climate data. Updated core feature status and remaining external-data/chat limitations.
