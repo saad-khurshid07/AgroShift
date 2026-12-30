@@ -1,6 +1,6 @@
 # GitHub and Vercel deployment preparation
 
-Status: **Initial source published; application not deployed**, 30 December 2026. User requested public GitHub, a Vercel demo and free services only. Repository: https://github.com/saad-khurshid07/AgroShift. No paid plan or migration of the existing Android/Neon data.
+Status: **Vercel daemon path correction prepared; deployment not verified**, 30 December 2026. The initial source is at https://github.com/saad-khurshid07/AgroShift; latest deployment commit is local only. No paid plan or migration of existing Android/Neon data.
 
 ## Prepared locally
 
@@ -9,7 +9,7 @@ Status: **Initial source published; application not deployed**, 30 December 2026
 - Expanded `.gitignore` for environment variants, Vercel metadata, credentials, logs and database backups. Keep `.env.example` without secrets.
 - Retain seed catalogs, attribution, source code and reference fixtures. Do not upload the local PostgreSQL database, private chat history or the local demo password.
 - `scripts/check_publication.py` passed for 776 candidate files (132.2 MiB): no recognized credentials, configured local secret values, private environment files or files at/above 100 MiB. This targeted check does not replace final staged review.
-- Root `vercel.json` configures the Vite frontend and Django API with same-origin rewrites and a one-instance 1 GiB worker. `Dockerfile.worker` copies `backend/` and its shared `data/seeds/v1` and runs `manage.py run_data_worker`. Production TLS and HTTPS proxy handling use explicit environment settings. Remote build acceptance is pending.
+- Root `vercel.json` configures the Vite frontend and Django API with same-origin rewrites and a one-instance 1 GiB worker. The daemon's root is `.` because `Dockerfile.worker` is in the repository root; this resolves the reported `INVALID_DAEMON_ROOT`. `Dockerfile.worker` copies `backend/` and shared `data/seeds/v1` and runs `manage.py run_data_worker`. Remote build acceptance is pending.
 
 ## Proposed hosting layout
 
@@ -21,7 +21,7 @@ Preserve React/Vite, Django, PostgreSQL and the existing `run_data_worker` consu
 4. Use a new free PostgreSQL project for the web demo, subject to account availability and its quota. Keep the existing Android/Neon database untouched. Obtain explicit target confirmation before migrations or fixtures are applied remotely.
 5. Configure production environment values through the hosting service. Disable debug. Set a fresh secret, exact allowed hosts, CSRF origins, verified HTTPS forwarding, database TLS and backend-only Gemini credentials. Confirm free Gemini quota before enabling live chat.
 
-Deployment integration may require `vercel.json`, a worker Dockerfile, a production entrypoint, environment-based PostgreSQL TLS/proxy configuration and packaging tests. These are deployment additions; do not change domain schemas or algorithm behavior. A new production-server library or alternate hosting arrangement must be recorded and reviewed under the living-docs rule.
+Deployment integration uses root `vercel.json`, a worker Dockerfile, the configured Django WSGI entrypoint, environment-based PostgreSQL TLS/proxy configuration and packaging tests. These are deployment additions; domain schemas and algorithm behavior are unchanged. A new production-server library or alternate hosting arrangement must be recorded and reviewed under the living-docs rule.
 
 ## Free-tier limit
 
@@ -30,8 +30,12 @@ The [Vercel Daemon limits](https://vercel.com/docs/daemons/limits) checked on 29
 ## Publication and acceptance gates
 
 - Done: GitHub account and public repository creation authorized by user; initial `main` branch and README verified on GitHub after an HTTP/2 reset. Keep local secret and chat keys private.
-- In progress: commit and push the deployment settings and current handoff docs.
+- Blocked: deployment commit 35178e6 is local. GitHub API confirms `main` remains at 06ea5e9 and `vercel.json` is absent. Git could not invoke the credential helper.
 - Blocked: Vercel device authorization and creation of a separate free PostgreSQL project. Existing Android/Neon database remains untouched.
 - Not started: Vercel remote build, isolated database initialization, environment configuration, production-domain CSRF/session tests and complete HTTPS smoke test.
 - Not started: test the actual HTTPS URL for registration/login, ownership isolation, place search, Faisalabad data retrieval, comparison, scenario, Gemini safety/fallback, report PDF and records. Verify the worker heartbeat and stream delivery. Do not call the full app deployed after only a static build succeeds.
 - Not started: record the repository URL, public application URL, commit ID, actual quota constraints and smoke-test results in both living documents.
+
+## Vercel folder-drop daemon root correction · 30 December 2026
+
+The user's Vercel folder-drop log showed 380 files and `[INVALID_DAEMON_ROOT]`: it looked for `backend/Dockerfile.worker`. Inspection found the actual local config still had daemon `root: backend/`; an earlier edit affected the API root instead. Correct config is API service `root: backend/`; worker daemon `root: .`, `entrypoint: Dockerfile.worker`. Local check confirms the file exists at that resolved path and `.vercelignore` doesn't match it. User must drop the corrected project folder, or the corrected commit must be pushed and deployed from GitHub. A successful remote build is still required.

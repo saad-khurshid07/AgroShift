@@ -6,9 +6,11 @@
 - Done · Initialized local Git `main`, expanded secret/runtime exclusions and added README and line-ending rules. Initial source commit 06ea5e9 prepared and scanned.
 - Done · Publication preflight checked 776 candidates (132.2 MiB), finding no configured secret values, recognized credential patterns, private environment files or files at/above 100 MiB. Verified backend/.env and .runtime are ignored. This is a narrow automated check; review the final staged diff before push. Preserve verified data locally; publish only source, permitted assets, seed catalogs and reference fixtures.
 - Done · GitHub CLI authorization and public repository `https://github.com/saad-khurshid07/AgroShift`. `main` and README verified through API; initial push connection recovered using HTTP/1.1.
-- Done · Prepared Vercel React and Django services, same-origin rewrites, packaged seeds, Python worker daemon, TLS and trusted proxy opt-ins, environment sample, ignores. Latest docs and deployment package are staged for the second push.
-- In progress · Validate remote configuration and authenticate Vercel CLI. No deployment URL or database yet.
-- Blocked · Select and create a new free PostgreSQL service within the authorized Vercel account. Do not change Android/Neon data.
+- Done · Prepared and locally committed Vercel React and Django services, same-origin rewrites, packaged seeds, Python worker daemon, TLS and trusted proxy opt-ins, environment sample and ignores (35178e6).
+- Blocked · Publish 35178e6: Git could not invoke the expiring GitHub credential helper. GitHub API confirms `main` remains at 06ea5e9 and `vercel.json` is absent.
+- Changed · User uploaded a Vercel folder drop that still used daemon root `backend/`. Rechecked actual config, restored Django API root to `backend/`, and set worker daemon root to `.`. Confirmed `./Dockerfile.worker` exists and is not ignored. User needs to redrop the corrected folder; a successful remote build remains pending.
+- In progress · Vercel CLI authorization and config validation. No deployment URL or database yet.
+- Blocked · Select and create an isolated free PostgreSQL project. Existing Android/Neon database remains untouched.
 - Not started · Build on Vercel, initialize the separate database, deploy worker and app, then smoke-test all critical public workflows. Free worker quotas rule out continuous operation guarantees. No paid upgrades.
 
 ## Interaction repairs and performance · 2026-12-28
