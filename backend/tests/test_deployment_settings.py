@@ -6,6 +6,15 @@ from pathlib import Path
 
 
 BACKEND = Path(__file__).resolve().parents[1]
+CANONICAL_SEEDS = BACKEND.parent / "data" / "seeds" / "v1"
+API_SEEDS = BACKEND / "data" / "seeds" / "v1"
+
+
+def test_api_seed_bundle_matches_the_canonical_versioned_catalog():
+    canonical = {path.name: path.read_bytes() for path in CANONICAL_SEEDS.glob("*.json")}
+    bundled = {path.name: path.read_bytes() for path in API_SEEDS.glob("*.json")}
+    assert canonical
+    assert bundled == canonical
 
 
 def test_neon_vercel_postgres_environment_names_are_supported():

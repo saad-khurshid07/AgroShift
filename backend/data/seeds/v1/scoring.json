@@ -1,0 +1,1 @@
+{"goal_weights":{"neutral":3,"selected":5,"other":2},"climate_weight_rule":"mean_water_and_soil_weights","equipment_penalty_max":10,"water_fit_weights":{"supply":0.4,"tolerance":0.3,"demand":0.3},"erosion_weights":{"protection":0.4,"cover":0.3,"bare_soil":0.3},"family_fit_weights":{"diversity":0.65,"transitions":0.35}}

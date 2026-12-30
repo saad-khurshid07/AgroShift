@@ -14,7 +14,7 @@
       "functions": {
         "config/wsgi.py": {
           "maxDuration": 300,
-          "includeFiles": "../data/seeds/v1/**",
+          "includeFiles": "data/seeds/v1/**",
           "excludeFiles": "tests/**"
         }
       }

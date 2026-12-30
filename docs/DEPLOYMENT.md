@@ -1,6 +1,6 @@
 # GitHub and Vercel deployment preparation
 
-Status: **Production API packaging fix in progress**, 30 December 2026. The earlier login-table failure is fixed. GitHub: https://github.com/saad-khurshid07/AgroShift. Latest deployed source commit before this fix is `32d6b10`. No paid plan or migration of existing Android/Render data.
+Status: **Production API seed-bundle fix in progress**, 30 December 2026. The earlier login-table failure is fixed. GitHub: https://github.com/saad-khurshid07/AgroShift. Latest deployed source before this fix is `32d6b10`. No paid plan or migration of existing Android/Render data.
 
 ## Repository and local folder status
 
@@ -10,7 +10,7 @@ Status: **Production API packaging fix in progress**, 30 December 2026. The earl
 - Expanded `.gitignore` for environment variants, Vercel metadata, credentials, logs and database backups. Keep `.env.example` without secrets.
 - Retain seed catalogs, attribution, source code and reference fixtures. Do not upload the local PostgreSQL database, private chat history or the local demo password.
 - `scripts/check_publication.py` passed for 776 candidate files (132.2 MiB): no recognized credentials, configured local secret values, private environment files or files at/above 100 MiB. This targeted check does not replace final staged review.
-- Root `vercel.json` configures the Vite frontend and Django API with same-origin rewrites and a one-instance 1 GiB worker. The daemon's root is `.` because `Dockerfile.worker` is in the repository root. Worker startup applies Django migrations, loads `agroshift_catalog_v1`, then runs `manage.py run_data_worker`. API seed inclusion now uses `../data/seeds/v1/**` relative to the backend service root. This packaging correction and exact generated Vercel host trust are pending deployment verification.
+- Root `vercel.json` configures the Vite frontend and Django API with same-origin rewrites and a one-instance 1 GiB worker. The daemon's root is `.` because `Dockerfile.worker` is in the repository root. Worker startup applies Django migrations, loads `agroshift_catalog_v1`, then runs `manage.py run_data_worker`. Vercel rejected an include glob traversing outside the backend service root. The backend now carries a byte-for-byte mirror of canonical `data/seeds/v1`; the API bundles `backend/data/seeds/v1/**` and reads that path.
 
 ## Current hosting layout
 
@@ -62,3 +62,4 @@ The live `/api/v1/auth/csrf` returned HTTP 200. Vercel logs showed the sign-in P
 - 2026-12-30 — Diagnosed deployed sign-in failure as an uninitialized Neon database and added worker startup migration plus catalog loading. Affected: `Dockerfile.worker`, deployment initialization and smoke-test steps.
 - 2026-12-30 — Deployed commit `32d6b10` and confirmed Vercel Ready; live login now returns expected HTTP 401 for a nonexistent account instead of HTTP 500. Updated hosting status and remaining smoke-test gates.
 - 2026-12-30 — Runtime logs showed data-dependent API failures because versioned seed JSON was absent from the Django bundle, plus generated Vercel hostnames outside `ALLOWED_HOSTS`. Changed the include glob and added exact `VERCEL_URL` host/CSRF support with regression tests. Deploy and feature checks pending.
+- 2026-12-30 — Vercel rejected the `../data/seeds/v1/**` glob because traversal outside the function directory is invalid. Superseded that include-path choice with a backend-local seed mirror; a regression test requires byte equality with canonical seed files. Deploy and feature checks pending.

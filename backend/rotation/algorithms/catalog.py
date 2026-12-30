@@ -4,7 +4,9 @@ import json
 from functools import lru_cache
 from pathlib import Path
 
-SEEDS = Path(__file__).resolve().parents[3] / "data" / "seeds" / "v1"
+# The backend-local copy is included by the Vercel API service. Keep it in
+# byte-for-byte sync with the repository's canonical data/seeds/v1 catalog.
+SEEDS = Path(__file__).resolve().parents[2] / "data" / "seeds" / "v1"
 
 
 @lru_cache

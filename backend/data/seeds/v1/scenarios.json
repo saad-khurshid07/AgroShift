@@ -1,0 +1,1 @@
+[{"key":"normal","temperature_delta_c":0,"rainfall_delta_pct":0},{"key":"hotter","temperature_delta_c":2,"rainfall_delta_pct":0},{"key":"less_rain","temperature_delta_c":0,"rainfall_delta_pct":-30},{"key":"hotter_and_drier","temperature_delta_c":2,"rainfall_delta_pct":-30}]

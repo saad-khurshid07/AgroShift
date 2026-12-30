@@ -1,0 +1,68 @@
+{
+  "version": "1",
+  "status": "approved",
+  "budget_basis": "catalog_crop_water_demand_proxy_mm",
+  "limits_mm": {
+    "rabi": {
+      "low": 450,
+      "medium": 500,
+      "high": 700
+    },
+    "kharif": {
+      "low": 500,
+      "medium": 650,
+      "high": 1200
+    }
+  },
+  "eligible_by_water_only": {
+    "rabi": {
+      "low": [
+        "chickpea",
+        "mustard",
+        "oats"
+      ],
+      "medium": [
+        "wheat",
+        "chickpea",
+        "mustard",
+        "oats"
+      ],
+      "high": [
+        "wheat",
+        "chickpea",
+        "berseem",
+        "mustard",
+        "oats"
+      ]
+    },
+    "kharif": {
+      "low": [
+        "sorghum",
+        "mungbean"
+      ],
+      "medium": [
+        "sorghum",
+        "mungbean",
+        "maize"
+      ],
+      "high": [
+        "cotton",
+        "rice",
+        "sorghum",
+        "mungbean",
+        "maize"
+      ]
+    }
+  },
+  "cycle_cap": "farm_user_input_mm",
+  "sources": [
+    "https://www.mdpi.com/2073-4395/11/10/2006",
+    "https://pcrwr.gov.pk/wp-content/uploads/2020/Water-Management-Reports/Solar%20Powered%20Pumping.pdf#page=47",
+    "https://file.pide.org.pk/pdf/thesis/mphil-environmental-economics-2017-muhammad-ashfaq--agriculture-policies-and-cropping-pattern-in-punjab-province-of-pakistan.pdf#page=64"
+  ],
+  "soil_builders": [
+    "mungbean",
+    "chickpea",
+    "berseem"
+  ]
+}
