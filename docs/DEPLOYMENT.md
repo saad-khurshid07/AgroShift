@@ -43,7 +43,7 @@ Vercel's exact latest error was `Set DJANGO_SECRET_KEY.` while loading `backend/
 
 ## Neon database integration · 30 December 2026
 
-The user approved the marketplace terms/data-sharing notice and the free plan. Created `neon-copper-engine` in `iad1`, disabled Managed Better Auth and Realtime, and linked it to the `agroshift` project for Production only. Neon integration variables are Vercel secrets, including `POSTGRES_DATABASE`, `POSTGRES_PGDATABASE`, `POSTGRES_USER`, `POSTGRES_PGUSER`, `POSTGRES_PASSWORD`, `POSTGRES_PGPASSWORD`, `POSTGRES_HOST`, `POSTGRES_PGHOST`, and `POSTGRES_URL`. Database name/user/password/host values were not copied into docs. Django needs `POSTGRES_DATABASE`/`POSTGRES_PGDATABASE` aliases; port defaults to 5432. Set `POSTGRES_SSLMODE=require` in Vercel and deploy only after the settings update is pushed. The database is empty until Django migrations and `agroshift_catalog_v1` fixture are applied.
+The user approved the marketplace terms/data-sharing notice and the free plan. Created `neon-copper-engine` in `iad1`, disabled Managed Better Auth and Realtime, and linked it to the `agroshift` project for Production only. Neon integration variables are Vercel secrets, including `POSTGRES_DATABASE`, `POSTGRES_PGDATABASE`, `POSTGRES_USER`, `POSTGRES_PGUSER`, `POSTGRES_PASSWORD`, `POSTGRES_PGPASSWORD`, `POSTGRES_HOST`, `POSTGRES_PGHOST`, and `POSTGRES_URL`. Database name/user/password/host values were not copied into docs. Django needs `POSTGRES_DATABASE`/`POSTGRES_PGDATABASE` aliases; port defaults to 5432. Set `POSTGRES_SSLMODE=require` in Vercel. The worker startup now applies Django migrations and loads the versioned catalog fixture before it accepts jobs. This is limited to the separate web-demo database.
 
 ## Vercel folder-drop daemon root correction · 30 December 2026
 
@@ -51,4 +51,12 @@ The user's Vercel folder-drop log showed 380 files and `[INVALID_DAEMON_ROOT]`: 
 
 ## Django settings discovery · 30 December 2026
 
-After the root fix, Vercel reported `DJANGO_SETTINGS_FAILED` reading `backend/manage.py`. Production settings explicitly fail with `Set DJANGO_SECRET_KEY.` if Vercel doesn't supply it while Django discovers the WSGI app. Add a newly generated secret in Vercel Project Settings → Environment Variables for the API/web runtime; never add it to Git. Also configure a separate PostgreSQL database with POSTGRES_DB, POSTGRES_USER, POSTGRES_PASSWORD, POSTGRES_HOST and POSTGRES_PORT. The current project settings do not read DATABASE_URL. Set `POSTGRES_SSLMODE=require` when supported by the chosen managed PostgreSQL service. Set `DJANGO_DEBUG=0`, `DJANGO_ALLOWED_HOSTS` and `DJANGO_CSRF_TRUSTED_ORIGINS` to the exact deployment host(s). Set `DJANGO_TRUST_PROXY=1` only after confirming Vercel forwards the expected `X-Forwarded-Proto` value. Set the same database and worker-relevant environment variables on both API and worker. Environment state and detailed underlying exception were not visible here; these are configuration requirements to check, not proof that a specific variable was omitted.
+After the root fix, Vercel reported `DJANGO_SETTINGS_FAILED` reading `backend/manage.py`; production settings require `DJANGO_SECRET_KEY`. The user approved generating and storing it in Vercel. Database aliases were added and tested. Exact values remain out of Git and docs.
+
+## Sign-in database failure · 30 December 2026
+
+The live `/api/v1/auth/csrf` returns HTTP 200. Vercel logs show the sign-in POST returned HTTP 500 because `accounts_user` did not exist in the isolated production database. `Dockerfile.worker` now runs migrations and loads `agroshift_catalog_v1` before starting the queue consumer. Deployment and live verification remain pending.
+
+## Change Log
+
+- 2026-12-30 — Diagnosed deployed sign-in failure as an uninitialized Neon database and added worker startup migration plus catalog loading. Affected: `Dockerfile.worker`, deployment initialization and smoke-test steps.

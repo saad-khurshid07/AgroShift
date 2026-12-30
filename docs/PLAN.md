@@ -9,11 +9,12 @@
 - Done · User's 380-file folder drop still used `backend/Dockerfile.worker`. Corrected Django API root `backend/`, worker root `.` and entrypoint `Dockerfile.worker`. Local path and ignore checks passed. Published commit cf10b8c and verified `main` and `vercel.json` through GitHub API. Fresh Vercel build still needs verification.
 - Done · Vercel log inspected directly. Exact build error is `Set DJANGO_SECRET_KEY.` and project variables were empty before setup; no guess remains about the immediate failure.
 - Done · User approved Neon terms and free-tier setup. Created `neon-copper-engine` in `iad1`, disabled optional Better Auth/Realtime, and connected its generated `POSTGRES_*` values to the AgroShift Production environment only. Existing mobile/Render database remains separate.
-- In progress · Adapt Django settings to Neon’s generated `POSTGRES_DATABASE` and `POSTGRES_PG*` variables. Added a focused regression test; verification is underway.
-- In progress · Configure an approved, generated `DJANGO_SECRET_KEY` plus exact host/CSRF, TLS and trusted-proxy settings as Vercel secrets/config. User has explicitly authorized secret generation and storage. No credential goes in Git or chat.
-- Not started · Deploy the updated commit, initialize migrations and catalog fixture in this new isolated database, and smoke-test signup/login, field data, run comparison, report, alerts and worker queue. Confirm live Gemini only if its key is configured; fallback remains honest otherwise.
+- Done · Adapt Django settings to Neon’s generated `POSTGRES_DATABASE` and `POSTGRES_PG*` variables; focused regression test and Django settings check passed.
+- Done · Configure the approved generated `DJANGO_SECRET_KEY`, exact host/CSRF, TLS and trusted-proxy settings as Vercel secrets/config. No credential is in Git or chat.
+- In progress · Live login failed with HTTP 500. Vercel logs confirmed missing `accounts_user` in the isolated database. Added worker startup migrations and catalog fixture loading before job processing. Push, deploy and verify signup/login, field data, comparison, report, alerts and worker queue. Gemini remains dependent on a separately configured provider key; fallback stays honest.
 - Done · Local folder and GitHub `main` were verified at 183b865 before current deployment changes. The local machine-specific launcher/runtime/database are not included in Git; a fresh clone needs its own dependencies and database as described in README.
 - In progress · Update deployment status in both living docs as the config and hosted environment are completed. The existing free worker limits still apply.
+- Changed · Database initialization is performed on worker startup because production environment secrets cannot be pulled locally: run `migrate --noinput`, load `agroshift_catalog_v1`, then execute the existing queue consumer. See CONTEXT D57 and DEPLOYMENT.md.
 
 ## Interaction repairs and performance · 2026-12-28
 

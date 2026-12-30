@@ -6,4 +6,5 @@ RUN pip install --no-cache-dir -r /app/backend/requirements.txt
 COPY backend /app/backend
 COPY data/seeds /app/data/seeds
 WORKDIR /app/backend
-CMD ["python", "manage.py", "run_data_worker"]
+# Initialize the isolated web-demo database before the worker accepts jobs.
+CMD ["sh", "-c", "python manage.py migrate --noinput && python manage.py loaddata agroshift_catalog_v1 && exec python manage.py run_data_worker"]
